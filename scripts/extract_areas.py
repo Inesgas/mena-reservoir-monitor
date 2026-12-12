@@ -1,0 +1,90 @@
+"""Monthly water-surface area of the region's major reservoirs, 2002 to the latest month.
+
+Each reservoir's outline is taken from the JRC Global Surface Water occurrence layer (Pekel et al.,
+2016): pixels that were water in at least 5% of observations, vectorised at 90 m, keeping the water
+body that contains the reservoir's reference point, then widened by 500 m so that high stands are
+not cut off. Inside that outline, water area is counted month by month from two records:
+
+  JRC Monthly Water History (Landsat), 2002-2021: water and no-data pixels at 30 m
+  Sentinel-2 surface reflectance, 2017 onwards: cloud, shadow and snow masked with the scene
+  classification; water where MNDWI (green vs. SWIR-1) is above zero; at 20 m
+
+Each month also records the share of the outline actually observed, so that partly cloudy or partly
+missing months can be screened later (scripts/build_series.py). Output: data/areas_monthly.csv
+"""
+import sys
+from pathlib import Path
+
+import ee
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from check_inputs import connect  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def outline(r):
+    pt = ee.Geometry.Point([r.lon, r.lat])
+    box = ee.Geometry.Rectangle([r.lon - r.half_width_deg, r.lat - r.half_width_deg,
+                                 r.lon + r.half_width_deg, r.lat + r.half_width_deg])
+    occ = ee.Image("JRC/GSW1_4/GlobalSurfaceWater").select("occurrence")
+    vec = occ.gte(5).selfMask().reduceToVectors(geometry=box, scale=90, geometryType="polygon",
+                                                 eightConnected=True, maxPixels=1e10, bestEffort=True)
+    body = vec.filterBounds(pt.buffer(3000)).union(100).geometry()
+    return body.buffer(500, 100)
+
+
+def jrc_months(geom, scale):
+    col = ee.ImageCollection("JRC/GSW1_4/MonthlyHistory").filterDate("2002-01-01", "2022-01-01")
+    def one(img):
+        w = img.select("water")
+        a = ee.Image.cat([w.eq(2).rename("water"), w.gte(1).rename("seen"), ee.Image(1).rename("all")]).multiply(ee.Image.pixelArea())
+        s = a.reduceRegion(ee.Reducer.sum(), geom, scale, maxPixels=1e11, tileScale=4)
+        return ee.Feature(None, {"date": img.date().format("YYYY-MM-01"), "water_km2": ee.Number(s.get("water")).divide(1e6),
+                                 "seen_share": ee.Number(s.get("seen")).divide(s.get("all"))})
+    return col.map(one)
+
+
+def s2_months(geom, scale, start, end):
+    s2 = ee.ImageCollection("COPERNICUS/S2_SR_HARMONIZED").filterBounds(geom)
+    def clean(img):
+        scl = img.select("SCL")
+        # keep vegetation, bare soil, water, unclassified and dark areas; drop no-data, saturated,
+        # cloud shadow, cloud, cirrus and snow
+        ok = scl.remap([2, 4, 5, 6, 7], [1, 1, 1, 1, 1], 0)
+        return img.normalizedDifference(["B3", "B11"]).rename("mndwi").updateMask(ok)
+    months = pd.date_range(start, end, freq="MS")
+    feats = []
+    for m in months:
+        s, e = m.strftime("%Y-%m-%d"), (m + pd.offsets.MonthBegin(1)).strftime("%Y-%m-%d")
+        med = s2.filterDate(s, e).map(clean).median()
+        water = med.gt(0)
+        a = ee.Image.cat([water.rename("water"), water.mask().rename("seen"), ee.Image(1).rename("all")]).unmask(0).multiply(ee.Image.pixelArea())
+        st = a.reduceRegion(ee.Reducer.sum(), geom, scale, maxPixels=1e11, tileScale=4)
+        feats.append(ee.Feature(None, {"date": s, "water_km2": ee.Number(st.get("water")).divide(1e6),
+                                       "seen_share": ee.Number(st.get("seen")).divide(st.get("all"))}))
+    return ee.FeatureCollection(feats)
+
+
+def main():
+    connect()
+    res = pd.read_csv(ROOT / "data" / "reservoirs.csv")
+    end = (pd.Timestamp.today().to_period("M") - 1).to_timestamp()
+    out, shapes = [], []
+    for r in res.itertuples():
+        geom = outline(r)
+        big = r.half_width_deg > 1
+        shapes.append({"name": r.name, "outline_km2": round(geom.area(100).divide(1e6).getInfo(), 1)})
+        for source, fc in (("JRC", jrc_months(geom, 60 if big else 30)),
+                           ("Sentinel-2", s2_months(geom, 60 if big else 20, "2017-04-01", end))):
+            rows = [f["properties"] for f in fc.getInfo()["features"]]
+            out.append(pd.DataFrame(rows).assign(name=r.name, source=source))
+        print(r.name, shapes[-1]["outline_km2"], flush=True)
+    t = pd.concat(out, ignore_index=True)[["name", "source", "date", "water_km2", "seen_share"]]
+    t.round(3).to_csv(ROOT / "data" / "areas_monthly.csv", index=False)
+    pd.DataFrame(shapes).to_csv(ROOT / "data" / "outlines.csv", index=False)
+
+
+if __name__ == "__main__":
+    main()
