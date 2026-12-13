@@ -14,6 +14,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
+(ROOT / "outputs" / "tables").mkdir(parents=True, exist_ok=True)
 MIN_SEEN = 0.9
 
 a = pd.read_csv(ROOT / "data" / "areas_monthly.csv", parse_dates=["date"])

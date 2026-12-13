@@ -9,9 +9,12 @@ not cut off. Inside that outline, water area is counted month by month from two 
   Sentinel-2 surface reflectance, 2017 onwards: cloud, shadow and snow masked with the scene
   classification; water where MNDWI (green vs. SWIR-1) is above zero; at 20 m
 
-Each month also records the share of the outline actually observed, so that partly cloudy or partly
-missing months can be screened later (scripts/build_series.py). Output: data/areas_monthly.csv
+Each month also records the share of the outline actually observed and, for the gap correction of
+Zhao and Gao (2018), two area histograms over the long-term water occurrence (in 5% classes): one for
+the pixels seen as water and one for the pixels not seen at all. The correction itself is applied in
+scripts/build_series.py. Output: data/areas_monthly.csv
 """
+import json
 import sys
 import time
 from pathlib import Path
@@ -41,21 +44,40 @@ def fetch(fc, tries=6):
     """Rows of a feature collection, waiting and retrying while Earth Engine is busy."""
     for k in range(tries):
         try:
-            return [f["properties"] for f in fc.getInfo()["features"]]
+            rows = [f["properties"] for f in fc.getInfo()["features"]]
+            for r in rows:
+                for h in ("hist_water", "hist_unseen"):
+                    r[h] = json.dumps([[int(o), round(v, 4)] for o, v in r.get(h) or []])
+            return rows
         except ee.EEException as e:
             if k == tries - 1 or not any(w in str(e) for w in ("concurrent", "Too many", "timed out", "429", "503")):
                 raise
             time.sleep(20 * (k + 1))
 
 
+OCC = ee.Image("JRC/GSW1_4/GlobalSurfaceWater").select("occurrence").unmask(0).divide(5).floor().int().rename("occ")
+
+
+def month_stats(water, seen, geom, scale, date):
+    """Water, seen and total area, and the occurrence histograms of water and of unseen pixels."""
+    area = ee.Image.pixelArea()
+    a = ee.Image.cat([water.rename("water"), seen.rename("seen"), ee.Image(1).rename("all")]).multiply(area)
+    s = a.reduceRegion(ee.Reducer.sum(), geom, scale, maxPixels=1e11, tileScale=4)
+    def hist(mask):
+        g = area.updateMask(mask).addBands(OCC).reduceRegion(ee.Reducer.sum().group(1, "occ"), geom, scale,
+                                                             maxPixels=1e11, tileScale=4)
+        return ee.List(g.get("groups")).map(lambda d: ee.List([ee.Dictionary(d).get("occ"),
+                                                                ee.Number(ee.Dictionary(d).get("sum")).divide(1e6)]))
+    return ee.Feature(None, {"date": date, "water_km2": ee.Number(s.get("water")).divide(1e6),
+                             "seen_share": ee.Number(s.get("seen")).divide(s.get("all")),
+                             "hist_water": hist(water), "hist_unseen": hist(seen.Not())})
+
+
 def jrc_months(geom, scale, start, end):
     col = ee.ImageCollection("JRC/GSW1_4/MonthlyHistory").filterDate(start, end)
     def one(img):
-        w = img.select("water")
-        a = ee.Image.cat([w.eq(2).rename("water"), w.gte(1).rename("seen"), ee.Image(1).rename("all")]).multiply(ee.Image.pixelArea())
-        s = a.reduceRegion(ee.Reducer.sum(), geom, scale, maxPixels=1e11, tileScale=4)
-        return ee.Feature(None, {"date": img.date().format("YYYY-MM-01"), "water_km2": ee.Number(s.get("water")).divide(1e6),
-                                 "seen_share": ee.Number(s.get("seen")).divide(s.get("all"))})
+        w = img.select("water").unmask(0)
+        return month_stats(w.eq(2), w.gte(1), geom, scale, img.date().format("YYYY-MM-01"))
     return col.map(one)
 
 
@@ -75,11 +97,9 @@ def s2_months(geom, scale, start, end):
         scenes = s2.filterDate(s, e)
         empty = ee.Image.constant(0).toFloat().rename("mndwi").updateMask(ee.Image(0))
         med = ee.Image(ee.Algorithms.If(scenes.size().gt(0), scenes.map(clean).median(), empty))
-        water = med.gt(0)
-        a = ee.Image.cat([water.rename("water"), water.mask().rename("seen"), ee.Image(1).rename("all")]).unmask(0).multiply(ee.Image.pixelArea())
-        st = a.reduceRegion(ee.Reducer.sum(), geom, scale, maxPixels=1e11, tileScale=4)
-        feats.append(ee.Feature(None, {"date": s, "water_km2": ee.Number(st.get("water")).divide(1e6),
-                                       "seen_share": ee.Number(st.get("seen")).divide(st.get("all"))}))
+        water = med.gt(0).unmask(0)
+        seen = med.mask().reduce(ee.Reducer.min()).unmask(0).gt(0)
+        feats.append(month_stats(water, seen, geom, scale, s))
     return ee.FeatureCollection(feats)
 
 
@@ -88,10 +108,12 @@ def main():
     res = pd.read_csv(ROOT / "data" / "reservoirs.csv")
     end = (pd.Timestamp.today().to_period("M") - 1).to_timestamp()
     areas_f, shapes_f = ROOT / "data" / "areas_monthly.csv", ROOT / "data" / "outlines.csv"
-    cols = ["name", "source", "date", "water_km2", "seen_share"]
+    cols = ["name", "source", "date", "water_km2", "seen_share", "hist_water", "hist_unseen"]
     # earlier months are kept; the Landsat record is complete and Sentinel-2 is extended from the
     # last month on file, with the two latest months taken again in case scenes arrived late
     done = pd.read_csv(areas_f, parse_dates=["date"]) if areas_f.exists() else pd.DataFrame(columns=cols)
+    if not set(cols) <= set(done.columns):   # a record without the gap histograms is taken again in full
+        done = pd.DataFrame(columns=cols)
     shapes = pd.read_csv(shapes_f) if shapes_f.exists() else pd.DataFrame(columns=["name", "outline_km2"])
     for r in res.itertuples():
         mine = done[done.name == r.name]
