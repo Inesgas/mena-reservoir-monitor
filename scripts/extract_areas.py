@@ -6,8 +6,10 @@ body that contains the reservoir's reference point, then widened by 500 m so tha
 not cut off. Inside that outline, water area is counted month by month from two records:
 
   JRC Monthly Water History (Landsat), 2002-2021: water and no-data pixels at 30 m
-  Sentinel-2 surface reflectance, 2017 onwards: cloud, shadow and snow masked with the scene
-  classification; water where MNDWI (green vs. SWIR-1) is above zero; at 20 m
+  Sentinel-2, 2017 onwards, through Google's Dynamic World land-cover probabilities (Brown et al.,
+  2022): water where the month's mean water probability exceeds 0.5; at 20 m. Dynamic World
+  replaced an MNDWI threshold after the benchmark in scripts/method_check.py, in which it agreed
+  better with Landsat at 11 of 15 reservoirs
 
 Each month also records the share of the outline actually observed and, for the gap correction of
 Zhao and Gao (2018), two area histograms over the long-term water occurrence (in 5% classes): one for
@@ -26,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_inputs import connect  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
+S2_METHOD = "dynamic_world_water_probability_0.5"
 
 
 def outline(r):
@@ -82,23 +85,17 @@ def jrc_months(geom, scale, start, end):
 
 
 def s2_months(geom, scale, start, end):
-    s2 = ee.ImageCollection("COPERNICUS/S2_SR_HARMONIZED").filterBounds(geom)
-    def clean(img):
-        scl = img.select("SCL")
-        # keep vegetation, bare soil, water, unclassified and dark areas; drop no-data, saturated,
-        # cloud shadow, cloud, cirrus and snow
-        ok = scl.remap([2, 4, 5, 6, 7], [1, 1, 1, 1, 1], 0)
-        return img.normalizedDifference(["B3", "B11"]).rename("mndwi").updateMask(ok)
+    dw = ee.ImageCollection("GOOGLE/DYNAMICWORLD/V1").filterBounds(geom).select("water")
     months = pd.date_range(start, end, freq="MS")
     feats = []
     for m in months:
         s, e = m.strftime("%Y-%m-%d"), (m + pd.offsets.MonthBegin(1)).strftime("%Y-%m-%d")
         # a month with no scenes becomes a fully masked image, counted as unseen
-        scenes = s2.filterDate(s, e)
-        empty = ee.Image.constant(0).toFloat().rename("mndwi").updateMask(ee.Image(0))
-        med = ee.Image(ee.Algorithms.If(scenes.size().gt(0), scenes.map(clean).median(), empty))
-        water = med.gt(0).unmask(0)
-        seen = med.mask().reduce(ee.Reducer.min()).unmask(0).gt(0)
+        scenes = dw.filterDate(s, e)
+        empty = ee.Image.constant(0).toFloat().rename("water").updateMask(ee.Image(0))
+        p = ee.Image(ee.Algorithms.If(scenes.size().gt(0), scenes.mean(), empty))
+        water = p.gt(0.5).unmask(0)
+        seen = p.mask().unmask(0).gt(0)
         feats.append(month_stats(water, seen, geom, scale, s))
     return ee.FeatureCollection(feats)
 
@@ -114,6 +111,10 @@ def main():
     done = pd.read_csv(areas_f, parse_dates=["date"]) if areas_f.exists() else pd.DataFrame(columns=cols)
     if not set(cols) <= set(done.columns):   # a record without the gap histograms is taken again in full
         done = pd.DataFrame(columns=cols)
+    method_f = ROOT / "data" / "sentinel2_method.txt"
+    if not method_f.exists() or method_f.read_text().strip() != S2_METHOD:   # Sentinel-2 method changed
+        done = done[done.source != "Sentinel-2"]
+        method_f.write_text(S2_METHOD + "\n")
     shapes = pd.read_csv(shapes_f) if shapes_f.exists() else pd.DataFrame(columns=["name", "outline_km2"])
     for r in res.itertuples():
         mine = done[done.name == r.name]
