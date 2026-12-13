@@ -82,15 +82,16 @@ reservoirs to dominate GRACE storage changes in the lower Nile and to weigh heav
 Tigris–Euphrates, where a reservoir's effect on GRACE can be up to twice its true volume because
 the mass is concentrated in one place.
 
-For Iraq the share can be put in km³. Where a radar altimeter has followed a reservoir since 2002,
-area and water level together give the change in stored volume (area fitted to level explains 99%
-of the variance at Mosul and Tharthar). From the 2019 floods to the end of 2023, Mosul and Tharthar
-alone lost 41 km³, 33 km³ of it at Tharthar. Over the same years GRACE saw Iraq lose 96 km³. The two
-reservoirs therefore account for at least two-fifths of the loss; because GRACE can register a
-concentrated mass at up to twice its size, their part of what GRACE recorded may be larger still.
-Year by year over 2002–2024, their combined volume follows Iraq's GRACE storage with r = 0.85. The
-comparison stops in 2024, where the storage table
-of the companion study ends.
+For Iraq the share can be put in km³. Where a radar altimeter has followed a reservoir for most of
+the period, area and water level together give the change in stored volume (area fitted to level explains 99%
+of the variance at Mosul and Tharthar). On twelve-month averages, from the high after the 2019 floods
+to the low of 2023–24, Mosul and Tharthar alone lost 31 km³ while Iraq's total storage fell by 46
+km³: the two reservoirs account for about two-thirds of the decline, and since GRACE can register a
+concentrated mass at up to twice its size, possibly for most of what it recorded. This is a longer
+span, and a different measure, than the water bill's 15 km³ for the 2021–22 drought itself, which
+counts only the loss beyond the earlier trend. Year by year, over the years both reservoirs were
+measured (2002 and 2008–2024), their combined volume follows Iraq's GRACE storage with r = 0.85. The
+comparison stops in 2024, where the storage table of the companion study ends.
 
 ## Checked against satellite water levels
 
@@ -104,8 +105,8 @@ It does. Month by month, the rank correlation between area and level has a media
 14 pairs of reservoir and altimeter: 0.99 at Tharthar and Haditha, 0.98 at Mosul, 0.96 at
 Darbandikhan and Karkheh, 0.93 at Lake Assad, 0.91 at Lake Nasser. It is weaker at Dez with
 Sentinel-3 (0.81), a narrow reservoir in a steep valley where the radar footprint also takes in the
-banks, and at Beni Haroun (0.71), which is held almost full, so that its area barely changes. The Sentinel-2 years
-agree as closely as the Landsat years (median 0.96 and 0.93). The gap correction raises the
+banks, and at Beni Haroun (0.71), which is held almost full, so that its area barely changes. The
+Sentinel-2 years agree as closely as the Landsat years (median 0.96 and 0.93). The gap correction raises the
 agreement in 10 of the 13 Landsat comparisons, most at Tharthar (from 0.68 to 0.98) and Darbandikhan
 (0.84 to 0.96), and lowers it in two (Dez with Sentinel-3, Karkheh with Envisat, by 0.02 and 0.03).
 
@@ -122,13 +123,14 @@ and reservoirs by Schwatke et al. (2019), and harmonised Landsat–Sentinel-2 da
 area across the United States (Yadav et al., 2025). Where volume is needed, those products, or the
 altimetry-based volumes of DAHITI and Hydroweb, are the better source.
 
-None of the methods used here is new. This record does something narrower. It follows the reservoirs that matter most for drought in the
-Middle East and North Africa, one method for all of them, and keeps them current to last month, so
+None of the methods used here is new. This record does something narrower. It follows the
+reservoirs that matter most for drought in the Middle East and North Africa, one method for all of them, and keeps them current to last month, so
 that it covers the 2022–2025 crisis and the 2026 recovery that the long research archives end
 before. It joins Sentinel-2 to Landsat with a gap correction whose out-of-sample error is stated, sets
-each reservoir against GRACE water storage, tests the newer Dynamic World and Sentinel-1 water
-maps against the Landsat record for arid-zone reservoirs, and reads alongside the drought outlook and the water
-bill of the two companion studies.
+each reservoir against satellite water levels and GRACE water storage, turns area into volume where
+a long altimetry record allows, tests the newer Dynamic World and Sentinel-1 water maps against the
+Landsat record for arid-zone reservoirs, and reads alongside the drought outlook and the water bill
+of the two companion studies.
 
 ## How the record is built
 
@@ -162,9 +164,9 @@ reservoirs:
 Dynamic World followed Landsat more closely at 9 of the 15 reservoirs, most of all where the water
 index struggled: Lake Assad (r = 0.99 against 0.64), Tharthar (1.00 against 0.84) and Karkheh (0.98
 against 0.86). It did less well at Merowe and Beni Haroun. Radar added nothing that the optical
-records did not already give. Two cautions apply. Landsat is the reference here, not ground truth,
-so the comparison measures agreement with the long record, not accuracy. That is why the record is also checked against
-satellite water levels, below.
+records did not already give. Landsat is the reference here, not ground truth, so the comparison
+measures agreement with the long record, not accuracy; that is why the record is also checked
+against satellite water levels.
 
 **Filling the gaps.** Landsat 7 has had stripes of missing data since 2003, and clouds hide parts of
 many scenes. Leaving out every month that is not fully seen would throw away most of the record
@@ -200,7 +202,9 @@ water and regain it within weeks, and such months are scenes spoilt by haze, sha
 removes 57 months, under 2% of the record, most of them Landsat months at Al Massira when it was
 nearly empty and at Darbandikhan, in mountains with frequent cloud and deep shadow. At Merowe,
 drawn down each summer and refilled by the Nile flood within weeks, fast changes are real, so only
-months under half or over twice both neighbours are removed there. **Normal for the time of year.** Anomalies are measured against each reservoir's normal for the
+months under half or over twice both neighbours are removed there.
+
+**Normal for the time of year.** Anomalies are measured against each reservoir's normal for the
 calendar month over 2002–2021. Because cloudy winter months are missing more often in the early
 years, the normal is not a plain average by month: a level for every year and an offset for every
 month are fitted together, and the normal is the average year's level plus the month's offset. This

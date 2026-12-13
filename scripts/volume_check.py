@@ -4,8 +4,8 @@ Where an altimeter has followed a reservoir since 2002 (Jason series: Mosul, Tha
 area is fitted as a smooth function of level (a quadratic, after dropping months more than three
 robust deviations from the fit), and volume change is its integral over level. The result barely
 changes with a straight-line fit. For Iraq, the Mosul and Tharthar volumes are compared with the
-country's GRACE storage (companion study, data/country_storage_anomaly.csv) over 2002-2024 and over
-the drought that followed the 2019 floods.
+country's GRACE storage (companion study, data/country_storage_anomaly.csv) over 2002-2024 and, on
+twelve-month means, over the decline from the 2019-20 floods to 2023-24.
 
 Outputs: outputs/tables/volume_series.csv, outputs/tables/volume_check.csv
 """
@@ -48,13 +48,16 @@ j = pd.concat([iq, g], axis=1).dropna().loc["2002":"2024"]
 y = j.groupby(j.index.year).mean()
 rows.append({"check": "Iraq, annual means 2002-2024: correlation of Mosul + Tharthar volume with GRACE storage",
              "value": round((y.Mosul + y.Tharthar).corr(y.grace), 2)})
-w = j.loc["2019-01":"2023-12"]
-res_loss = (w.Mosul + w.Tharthar).max() - (w.Mosul + w.Tharthar).min()
-for label, val in [("Mosul + Tharthar volume lost, 2019 peak to 2023 low (km³)", res_loss),
-                   ("of which Tharthar (km³)", w.Tharthar.max() - w.Tharthar.min()),
-                   ("of which Mosul (km³)", w.Mosul.max() - w.Mosul.min()),
-                   ("GRACE storage lost in Iraq over the same years (km³)", w.grace.max() - w.grace.min()),
-                   ("Reservoir loss as a share of the GRACE loss", res_loss / (w.grace.max() - w.grace.min()))]:
+# The GRACE country series keeps its seasonal cycle, so losses are measured on twelve-month running
+# means of both records, from the high after the 2019-20 floods to the low of 2023-24.
+idx = pd.date_range("2002-04-01", "2024-12-01", freq="MS")
+r12 = (iq.Mosul + iq.Tharthar).reindex(idx).interpolate(limit=3).rolling(12, min_periods=10).mean()
+g12 = g.reindex(idx).interpolate(limit=3).rolling(12, min_periods=10).mean()
+rw, gw = r12.loc["2020-01":"2024-06"], g12.loc["2020-01":"2024-06"]
+res_loss, grace_loss = rw.max() - rw.min(), gw.max() - gw.min()
+for label, val in [("Mosul + Tharthar volume lost, 2020 high to 2023-24 low, 12-month means (km³)", res_loss),
+                   ("Iraq GRACE storage lost over the same years, 12-month means (km³)", grace_loss),
+                   ("Reservoir loss as a share of the GRACE loss", res_loss / grace_loss)]:
     rows.append({"check": label, "value": round(float(val), 2)})
 for n, r2 in fits.items():
     rows.append({"check": f"{n}: share of area variance explained by level (R²)", "value": round(r2, 3)})
