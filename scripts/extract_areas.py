@@ -8,8 +8,8 @@ not cut off. Inside that outline, water area is counted month by month from two 
   JRC Monthly Water History (Landsat), 2002-2021: water and no-data pixels at 30 m
   Sentinel-2, 2017 onwards, through Google's Dynamic World land-cover probabilities (Brown et al.,
   2022): water where the month's mean water probability exceeds 0.5; at 20 m. Dynamic World
-  replaced an MNDWI threshold after the benchmark in scripts/method_check.py, in which it agreed
-  better with Landsat at 11 of 15 reservoirs
+  replaced an MNDWI threshold after the benchmark in scripts/method_check.py, in which it followed
+  Landsat more closely at 9 of 15 reservoirs and as closely or nearly so at the rest
 
 Each month also records the share of the outline actually observed and, for the gap correction of
 Zhao and Gao (2018), two area histograms over the long-term water occurrence (in 5% classes): one for
