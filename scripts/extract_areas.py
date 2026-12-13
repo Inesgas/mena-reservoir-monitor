@@ -13,6 +13,7 @@ Each month also records the share of the outline actually observed, so that part
 missing months can be screened later (scripts/build_series.py). Output: data/areas_monthly.csv
 """
 import sys
+import time
 from pathlib import Path
 
 import ee
@@ -32,11 +33,23 @@ def outline(r):
     vec = occ.gte(5).selfMask().reduceToVectors(geometry=box, scale=90, geometryType="polygon",
                                                  eightConnected=True, maxPixels=1e10, bestEffort=True)
     body = vec.filterBounds(pt.buffer(3000)).union(100).geometry()
-    return body.buffer(500, 100)
+    # computed once and held as a fixed polygon, so the monthly sums do not rebuild it
+    return ee.Geometry(body.buffer(500, 100).simplify(30).getInfo())
 
 
-def jrc_months(geom, scale):
-    col = ee.ImageCollection("JRC/GSW1_4/MonthlyHistory").filterDate("2002-01-01", "2022-01-01")
+def fetch(fc, tries=6):
+    """Rows of a feature collection, waiting and retrying while Earth Engine is busy."""
+    for k in range(tries):
+        try:
+            return [f["properties"] for f in fc.getInfo()["features"]]
+        except ee.EEException as e:
+            if k == tries - 1 or not any(w in str(e) for w in ("concurrent", "Too many", "timed out", "429", "503")):
+                raise
+            time.sleep(20 * (k + 1))
+
+
+def jrc_months(geom, scale, start, end):
+    col = ee.ImageCollection("JRC/GSW1_4/MonthlyHistory").filterDate(start, end)
     def one(img):
         w = img.select("water")
         a = ee.Image.cat([w.eq(2).rename("water"), w.gte(1).rename("seen"), ee.Image(1).rename("all")]).multiply(ee.Image.pixelArea())
@@ -76,10 +89,16 @@ def main():
         geom = outline(r)
         big = r.half_width_deg > 1
         shapes.append({"name": r.name, "outline_km2": round(geom.area(100).divide(1e6).getInfo(), 1)})
-        for source, fc in (("JRC", jrc_months(geom, 60 if big else 30)),
-                           ("Sentinel-2", s2_months(geom, 60 if big else 20, "2017-04-01", end))):
-            rows = [f["properties"] for f in fc.getInfo()["features"]]
-            out.append(pd.DataFrame(rows).assign(name=r.name, source=source))
+        # one year per request keeps the number of parallel sums within Earth Engine's limit
+        for y in range(2002, 2022):
+            rows = fetch(jrc_months(geom, 60 if big else 30, f"{y}-01-01", f"{y + 1}-01-01"))
+            out.append(pd.DataFrame(rows).assign(name=r.name, source="JRC"))
+        for y in range(2017, end.year + 1):
+            a, b = max(pd.Timestamp(f"{y}-01-01"), pd.Timestamp("2017-04-01")), min(pd.Timestamp(f"{y}-12-01"), end)
+            if a > b:
+                continue
+            rows = fetch(s2_months(geom, 60 if big else 20, a, b))
+            out.append(pd.DataFrame(rows).assign(name=r.name, source="Sentinel-2"))
         print(r.name, shapes[-1]["outline_km2"], flush=True)
     t = pd.concat(out, ignore_index=True)[["name", "source", "date", "water_km2", "seen_share"]]
     t.round(3).to_csv(ROOT / "data" / "areas_monthly.csv", index=False)
