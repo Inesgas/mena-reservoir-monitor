@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
-      - run: pip install earthengine-api pandas numpy matplotlib pillow pytest
+      - run: pip install earthengine-api pandas numpy scipy matplotlib pillow pytest
       - run: python -m pytest -q tests
       - run: python scripts/extract_areas.py
       - run: python scripts/build_series.py
@@ -31,6 +31,7 @@ jobs:
       - run: python scripts/storage_check.py
       - run: python scripts/altimetry_check.py
       - run: python scripts/volume_check.py
+      - run: python scripts/trend_check.py
       - run: python scripts/make_figures.py
       - run: python scripts/status_page.py
       - name: Save

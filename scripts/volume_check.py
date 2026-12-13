@@ -55,7 +55,28 @@ r12 = (iq.Mosul + iq.Tharthar).reindex(idx).interpolate(limit=3).rolling(12, min
 g12 = g.reindex(idx).interpolate(limit=3).rolling(12, min_periods=10).mean()
 rw, gw = r12.loc["2020-01":"2024-06"], g12.loc["2020-01":"2024-06"]
 res_loss, grace_loss = rw.max() - rw.min(), gw.max() - gw.min()
+# uncertainty of the reservoir loss: the area-level fit refitted on months drawn with replacement,
+# and a straight-line fit in place of the quadratic
+rng = np.random.default_rng(1); draws = []
+for _ in range(500):
+    vv = []
+    for n in ("Mosul", "Tharthar"):
+        h = lv[(lv.name == n) & (lv.mission == "Jason (10-day)")].set_index("date").level_m
+        a = S[S.name == n].set_index("date").area_km2
+        j2 = pd.concat([h, a], axis=1, keys=["h", "A"]).dropna()
+        j2 = j2.iloc[rng.integers(0, len(j2), len(j2))]
+        c = np.polyfit(j2.h, j2.A, 2)
+        vv.append(pd.Series(np.polyval(np.polyint(c), h) / 1000, index=h.index))
+    tot = pd.concat(vv, axis=1).interpolate(limit=3).dropna().sum(axis=1)
+    t12 = tot.reindex(idx).interpolate(limit=3).rolling(12, min_periods=10).mean().loc["2020-01":"2024-06"]
+    draws.append(t12.max() - t12.min())
+lin = pd.concat([volume(n, 1)[0] for n in ("Mosul", "Tharthar")], axis=1).interpolate(limit=3).dropna().sum(axis=1)
+l12 = lin.reindex(idx).interpolate(limit=3).rolling(12, min_periods=10).mean().loc["2020-01":"2024-06"]
+lo, hi = np.percentile(draws, [5, 95])
 for label, val in [("Mosul + Tharthar volume lost, 2020 high to 2023-24 low, 12-month means (km³)", res_loss),
+                   ("  90% range from refitting the area-level relation, low (km³)", lo),
+                   ("  90% range, high (km³)", hi),
+                   ("  with a straight-line area-level fit (km³)", l12.max() - l12.min()),
                    ("Iraq GRACE storage lost over the same years, 12-month means (km³)", grace_loss),
                    ("Reservoir loss as a share of the GRACE loss", res_loss / grace_loss)]:
     rows.append({"check": label, "value": round(float(val), 2)})

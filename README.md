@@ -49,6 +49,27 @@ gaps from clouds and sensor faults filled by a tested correction. It is renewed 
 
 ![Where each reservoir stands now](outputs/figures/reservoirs_now.png)
 
+## Change over two decades
+
+Wet and dry years come in runs here, so a fall over a few years is not yet a trend. Tested over the
+complete years 2002–2025, with the significance corrected for those runs (Yue and Wang, 2004), four
+reservoirs have shrunk beyond their wet and dry spells and one has grown. Slopes are Theil–Sen
+estimates (Sen, 1968), in percentage points of the reservoir's normal area per decade:
+
+| Reservoir | Change per decade (90% range) | Significance after correction |
+|---|---|---|
+| Sidi Salem, Tunisia | −25 (−40 to −12) | p = 0.01 |
+| Mosul, Iraq | −15 (−23 to −5) | p = 0.01 |
+| Al Wahda, Morocco | −9 (−13 to −5) | p = 0.01 |
+| Lake Assad, Syria | −3 (−4 to −1) | p = 0.01 |
+| Merowe, Sudan | +5 (+2 to +8) | p = 0.01 |
+
+Al Massira (−67 per decade), Bin El Ouidane (−25), Tharthar (−6) and Lake Nasser (+11) moved as
+much or more, but in long wet and dry spells; once the runs are allowed for, their changes cannot be
+told from chance (p = 0.16 to 0.53). Al Massira's collapse was a drought, not yet a trend, and the
+2026 recovery, outside the test, is consistent with that; so is Al Wahda's record extent in 2026,
+which a test ending in 2025 does not see. The other six show no clear change.
+
 ## Reservoirs and the water bill
 
 The companion study, [Hidden drought and the water bill of the Middle East and North
@@ -61,16 +82,19 @@ together the reservoirs carry much of the swing that GRACE sees.
 Reservoir area anomalies, summed over a country's reservoirs, against its GRACE storage anomalies
 (2002–2024):
 
-| Country | Reservoirs | Years | Annual r | Annual r, trend removed | Monthly r |
+| Country | Reservoirs | Years | Annual r (90% range) | Annual r, trend removed | Monthly r |
 |---|---|---|---|---|---|
-| Morocco | 3 | 15 | 0.97 | 0.90 | 0.95 |
-| Iraq | 5 | 13 | 0.91 | 0.92 | 0.65 |
-| Egypt | 1 | 23 | 0.05 | 0.87 | 0.04 |
-| Algeria | 1 | 12 | 0.76 | 0.65 | 0.60 |
-| Tunisia | 1 | 18 | 0.78 | 0.64 | 0.77 |
-| Iran | 2 | 22 | 0.10 | 0.67 | 0.13 |
-| Syria | 1 | 22 | 0.55 | 0.37 | 0.46 |
-| Sudan | 1 | 16 | 0.51 | 0.15 | 0.10 |
+| Morocco | 3 | 15 | 0.97 (0.94 to 0.99) | 0.90 | 0.95 |
+| Iraq | 5 | 13 | 0.91 (0.71 to 0.96) | 0.92 | 0.65 |
+| Tunisia | 1 | 18 | 0.78 (0.58 to 0.92) | 0.64 | 0.77 |
+| Algeria | 1 | 12 | 0.76 (0.58 to 0.93) | 0.65 | 0.60 |
+| Syria | 1 | 22 | 0.55 (0.34 to 0.74) | 0.37 | 0.46 |
+| Sudan | 1 | 16 | 0.51 (0.06 to 0.79) | 0.15 | 0.10 |
+| Iran | 2 | 22 | 0.10 (−0.18 to 0.38) | 0.67 | 0.13 |
+| Egypt | 1 | 23 | 0.05 (−0.21 to 0.32) | 0.87 | 0.04 |
+
+The ranges come from resampling whole years. With 12 to 23 years per country they are wide: only
+Morocco and Iraq are firm, and Sudan's could be almost anything.
 
 In Morocco and Iraq the reservoirs and total storage move almost as one: the storage that the
 water bill counts in those countries rises and falls largely with their reservoirs. Egypt is the
@@ -85,7 +109,8 @@ the mass is concentrated in one place.
 For Iraq the share can be put in km³. Where a radar altimeter has followed a reservoir for most of
 the period, area and water level together give the change in stored volume (area fitted to level explains 99%
 of the variance at Mosul and Tharthar). On twelve-month averages, from the high after the 2019 floods
-to the low of 2023–24, Mosul and Tharthar alone lost 31 km³ while Iraq's total storage fell by 46
+to the low of 2023–24, Mosul and Tharthar alone lost 31 km³ (±0.1 km³ from refitting the area–level relation; offsets of a few centimetres
+between successive Jason altimeters add at most a few tenths) while Iraq's total storage fell by 46
 km³: the two reservoirs account for about two-thirds of the decline, and since GRACE can register a
 concentrated mass at up to twice its size, possibly for most of what it recorded. This is a longer
 span, and a different measure, than the water bill's 15 km³ for the 2021–22 drought itself, which
@@ -240,7 +265,10 @@ Merowe enters the record from 2009, once it was filled, and Beni Haroun from 201
 
 ## Data
 
-* `STATUS.md`: this month's status of every reservoir, in English and Arabic.
+* `STATUS.md`: this month's status of every reservoir, in English and Arabic. Each is classed by
+  where the month falls among the same month in 2002–2021 (under the 10th percentile well below
+  normal, 10th to 30th below, 30th to 70th near, and so on upwards), and any change smaller than
+  its measurement noise counts as near normal.
 * `data/reservoirs.csv`: the fifteen reservoirs, their reference points and the first year used.
 * `data/areas_monthly.csv`: water area, share seen and occurrence histograms per reservoir, source
   and month.
@@ -254,6 +282,7 @@ Merowe enters the record from 2009, once it was filled, and Beni Haroun from 201
   comparison with Iraq's GRACE storage.
 * `outputs/tables/method_check.csv`: the comparison of water-detection methods.
 * `outputs/tables/storage_check.csv`: the comparison with GRACE storage.
+* `outputs/tables/trend_check.csv`: change over 2002–2025 by reservoir.
 
 ## References
 
@@ -287,12 +316,18 @@ surface water and its long-term changes. *Nature*, 540, 418–422.
 Schwatke, C., Scherer, D., & Dettmering, D. (2019). Automated extraction of consistent time-variable
 water surfaces of lakes and reservoirs based on Landsat and Sentinel-2. *Remote Sensing*, 11, 1010.
 
+Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. *Journal of the
+American Statistical Association*, 63, 1379–1389.
+
 Watkins, M. M., Wiese, D. N., Yuan, D.-N., Boening, C., & Landerer, F. W. (2015). Improved methods for
 observing Earth's time variable mass distribution with GRACE using spherical cap mascons. *Journal
 of Geophysical Research: Solid Earth*, 120, 2648–2671.
 
 Xu, H. (2006). Modification of normalised difference water index (NDWI) to enhance open water
 features in remotely sensed imagery. *International Journal of Remote Sensing*, 27, 3025–3033.
+
+Yue, S., & Wang, C. (2004). The Mann-Kendall test modified by effective sample size to detect trend
+in serially correlated hydrological series. *Water Resources Management*, 18, 201–218.
 
 Yadav, A., Zhang, S., Zhao, B., Allen, G. H., Pearson, C., Huntington, J., Holman, K., McQuillan, K., &
 Gao, H. (2025). Mapping reservoir water surface area in the contiguous United States using the

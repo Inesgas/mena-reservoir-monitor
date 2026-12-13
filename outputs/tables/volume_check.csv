@@ -1,6 +1,9 @@
 check,value
 "Iraq, annual means 2002-2024: correlation of Mosul + Tharthar volume with GRACE storage",0.85
 "Mosul + Tharthar volume lost, 2020 high to 2023-24 low, 12-month means (km³)",31.44
+"  90% range from refitting the area-level relation, low (km³)",31.41
+"  90% range, high (km³)",31.52
+  with a straight-line area-level fit (km³),31.49
 "Iraq GRACE storage lost over the same years, 12-month means (km³)",46.55
 Reservoir loss as a share of the GRACE loss,0.68
 Mosul: share of area variance explained by level (R²),0.989
