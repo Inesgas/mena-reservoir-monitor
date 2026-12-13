@@ -71,9 +71,10 @@ def s2_months(geom, scale, start, end):
     feats = []
     for m in months:
         s, e = m.strftime("%Y-%m-%d"), (m + pd.offsets.MonthBegin(1)).strftime("%Y-%m-%d")
-        # a fully masked placeholder keeps a month with no scenes valid: it is counted as unseen
-        empty = ee.ImageCollection([ee.Image.constant(0).toFloat().rename("mndwi").updateMask(ee.Image(0))])
-        med = s2.filterDate(s, e).map(clean).merge(empty).median()
+        # a month with no scenes becomes a fully masked image, counted as unseen
+        scenes = s2.filterDate(s, e)
+        empty = ee.Image.constant(0).toFloat().rename("mndwi").updateMask(ee.Image(0))
+        med = ee.Image(ee.Algorithms.If(scenes.size().gt(0), scenes.map(clean).median(), empty))
         water = med.gt(0)
         a = ee.Image.cat([water.rename("water"), water.mask().rename("seen"), ee.Image(1).rename("all")]).unmask(0).multiply(ee.Image.pixelArea())
         st = a.reduceRegion(ee.Reducer.sum(), geom, scale, maxPixels=1e11, tileScale=4)
