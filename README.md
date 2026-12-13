@@ -77,7 +77,12 @@ water bill counts in those countries rises and falls largely with their reservoi
 instructive case. The long decline of its groundwater hides the link, and once that trend is
 removed, Lake Nasser follows the year-to-year swings of the country's storage (r = 0.87). Iran
 shows the same pattern more weakly. In Syria and Sudan a single reservoir on a river fed from
-upstream says little about national storage. The comparison stops in 2024, where the storage table
+upstream says little about national storage. This agrees with Longuevergne et al. (2013), who found
+reservoirs to dominate GRACE storage changes in the lower Nile and to weigh heavily in the
+Tigris–Euphrates, where a reservoir's effect on GRACE can be up to twice its true volume because
+the mass is concentrated in one place. The correlations here say the two records move together;
+they do not measure how many km³ of each country's loss the reservoirs account for. The comparison
+stops in 2024, where the storage table
 of the companion study ends.
 
 ## How this relates to existing records
@@ -87,14 +92,18 @@ Reservoir area from satellites is an established field. The Global Reservoir Sur
 same Landsat water maps and with the gap correction used here; storage has been derived from it with
 reservoir bathymetry (Li et al., 2023). Global Water Watch (Donchyts et al., 2022) publishes area and
 storage for tens of thousands of reservoirs worldwide, and NASA's VIIRS reservoir product (VJ128C3)
-gives monthly area, elevation and storage for 164 large reservoirs. Where volume is needed, those
-products are the better source.
+gives monthly area, elevation and storage for 164 large reservoirs. Joining Landsat and Sentinel-2
+into one monthly record, with gaps filled from the long-term water occurrence, was done for 32 lakes
+and reservoirs by Schwatke et al. (2019), and harmonised Landsat–Sentinel-2 data now give sub-weekly
+area across the United States (Yadav et al., 2025). Where volume is needed, those products, or the
+altimetry-based volumes of DAHITI and Hydroweb, are the better source.
 
-This record does something narrower. It follows the reservoirs that matter most for drought in the
+None of the methods used here is new. This record does something narrower. It follows the reservoirs that matter most for drought in the
 Middle East and North Africa, one method for all of them, and keeps them current to last month, so
 that it covers the 2022–2025 crisis and the 2026 recovery that the long research archives end
 before. It joins Sentinel-2 to Landsat with a gap correction whose out-of-sample error is stated, sets
-each reservoir against GRACE water storage, and reads alongside the drought outlook and the water
+each reservoir against GRACE water storage, tests the newer Dynamic World and Sentinel-1 water
+maps against the Landsat record for arid-zone reservoirs, and reads alongside the drought outlook and the water
 bill of the two companion studies.
 
 ## How the record is built
@@ -127,7 +136,9 @@ reservoirs:
 Dynamic World followed Landsat more closely at 9 of the 15 reservoirs, most of all where the water
 index struggled: Lake Assad (r = 0.99 against 0.64), Tharthar (1.00 against 0.84) and Karkheh (0.98
 against 0.86). It did less well at Merowe and Beni Haroun. Radar added nothing that the optical
-records did not already give.
+records did not already give. Two cautions apply. Landsat is the reference here, not ground truth,
+so the comparison measures agreement with the long record, not accuracy. And Dynamic World can label
+cloud and cloud shadow as water, which is one reason months are screened for spikes.
 
 **Filling the gaps.** Landsat 7 has had stripes of missing data since 2003, and clouds hide parts of
 many scenes. Leaving out every month that is not fully seen would throw away most of the record
@@ -181,7 +192,9 @@ months under half or over twice both neighbours are removed there. Merowe enters
   are somewhat smaller than the reservoir's own.
 * **Cloud and terrain.** The mountain reservoirs of Iraq and Iran are seen less often in winter, and
   their records are noisier.
-* **No gauge data.** The record uses no national measurements. Where reports exist, they agree: Al
+* **No gauge or altimetry data.** The record uses no national measurements and no satellite water
+  levels; a comparison with the altimetry-based volumes that DAHITI publishes for Mosul and other
+  reservoirs is the natural next test. Where reports exist, they agree: Al
   Massira was reported at about 2% of capacity at its low and about 42% after the recovery
   ([Le360](https://en.le360.ma/economy/moroccos-second-largest-dam-makes-a-strong-comeback-with-11-billion-cubic-meters-in-storage_PBXPBUY7TVBAZAH7EYR4MEN2IM/)),
   and Al Wahda close to its maximum level in June 2026.
@@ -217,11 +230,18 @@ mission for GMES operational services. *Remote Sensing of Environment*, 120, 25�
 Li, Y., Zhao, G., Allen, G. H., & Gao, H. (2023). Diminishing storage returns of reservoir
 construction. *Nature Communications*, 14, 3203.
 
+Longuevergne, L., Wilson, C. R., Scanlon, B. R., & Crétaux, J. F. (2013). GRACE water storage
+estimates for the Middle East and other regions with significant reservoir and lake storage.
+*Hydrology and Earth System Sciences*, 17, 4817–4830.
+
 Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for
 Sentinel-2. *Proceedings of SPIE*, 10427, 1042704.
 
 Pekel, J.-F., Cottam, A., Gorelick, N., & Belward, A. S. (2016). High-resolution mapping of global
 surface water and its long-term changes. *Nature*, 540, 418–422.
+
+Schwatke, C., Scherer, D., & Dettmering, D. (2019). Automated extraction of consistent time-variable
+water surfaces of lakes and reservoirs based on Landsat and Sentinel-2. *Remote Sensing*, 11, 1010.
 
 Watkins, M. M., Wiese, D. N., Yuan, D.-N., Boening, C., & Landerer, F. W. (2015). Improved methods for
 observing Earth's time variable mass distribution with GRACE using spherical cap mascons. *Journal
@@ -229,6 +249,11 @@ of Geophysical Research: Solid Earth*, 120, 2648–2671.
 
 Xu, H. (2006). Modification of normalised difference water index (NDWI) to enhance open water
 features in remotely sensed imagery. *International Journal of Remote Sensing*, 27, 3025–3033.
+
+Yadav, A., Zhang, S., Zhao, B., Allen, G. H., Pearson, C., Huntington, J., Holman, K., McQuillan, K., &
+Gao, H. (2025). Mapping reservoir water surface area in the contiguous United States using the
+high-temporal Harmonized Landsat and Sentinel (HLS) data at a sub-weekly time scale. *Geophysical
+Research Letters*, 52, e2024GL114046.
 
 Zhao, G., & Gao, H. (2018). Automatic correction of contaminated images for assessment of reservoir
 surface area dynamics. *Geophysical Research Letters*, 45, 6092–6099.
