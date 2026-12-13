@@ -1,0 +1,10 @@
+check,value
+"Iraq, annual means 2002-2024: correlation of Mosul + Tharthar volume with GRACE storage",0.85
+"Mosul + Tharthar volume lost, 2019 peak to 2023 low (km³)",40.91
+of which Tharthar (km³),33.37
+of which Mosul (km³),7.54
+GRACE storage lost in Iraq over the same years (km³),95.64
+Reservoir loss as a share of the GRACE loss,0.43
+Mosul: share of area variance explained by level (R²),0.989
+Tharthar: share of area variance explained by level (R²),0.995
+Lake Nasser: share of area variance explained by level (R²),0.822

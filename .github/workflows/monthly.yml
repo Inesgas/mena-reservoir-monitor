@@ -26,7 +26,11 @@ jobs:
       - run: python -m pytest -q tests
       - run: python scripts/extract_areas.py
       - run: python scripts/build_series.py
+      - name: Satellite water levels (a failure here keeps last month's levels)
+        run: python scripts/fetch_altimetry.py || true
       - run: python scripts/storage_check.py
+      - run: python scripts/altimetry_check.py
+      - run: python scripts/volume_check.py
       - run: python scripts/make_figures.py
       - run: python scripts/status_page.py
       - name: Save
@@ -34,7 +38,7 @@ jobs:
         run: |
           git config user.name "Inesgas"
           git config user.email "gasmi-ines@hotmail.fr"
-          for f in data/areas_monthly.csv data/outlines.csv data/sentinel2_method.txt outputs STATUS.md; do
+          for f in data/areas_monthly.csv data/outlines.csv data/sentinel2_method.txt data/altimetry_levels.csv outputs STATUS.md; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
           git diff --cached --quiet || git commit -m "Monthly update: reservoir areas"

@@ -1,4 +1,689 @@
 name,grealm_id,mission,date,level_m
+Beni Haroun,6168,Sentinel-3B,2018-11-01,0.76
+Beni Haroun,6168,Sentinel-3B,2019-01-01,2.17
+Beni Haroun,6168,Sentinel-3B,2019-02-01,0.76
+Beni Haroun,6168,Sentinel-3B,2019-03-01,2.07
+Beni Haroun,6168,Sentinel-3B,2019-06-01,2.33
+Beni Haroun,6168,Sentinel-3B,2019-08-01,0.19
+Beni Haroun,6168,Sentinel-3B,2019-11-01,0.33
+Beni Haroun,6168,Sentinel-3B,2019-12-01,1.66
+Beni Haroun,6168,Sentinel-3B,2020-01-01,1.36
+Beni Haroun,6168,Sentinel-3B,2020-03-01,0.65
+Beni Haroun,6168,Sentinel-3B,2020-06-01,-0.64
+Beni Haroun,6168,Sentinel-3B,2020-07-01,-1.36
+Beni Haroun,6168,Sentinel-3B,2020-08-01,0.78
+Beni Haroun,6168,Sentinel-3B,2020-09-01,0.65
+Beni Haroun,6168,Sentinel-3B,2020-10-01,-0.24
+Beni Haroun,6168,Sentinel-3B,2020-11-01,-1.34
+Beni Haroun,6168,Sentinel-3B,2020-12-01,-0.81
+Beni Haroun,6168,Sentinel-3B,2021-01-01,2.72
+Beni Haroun,6168,Sentinel-3B,2021-03-01,1.31
+Beni Haroun,6168,Sentinel-3B,2021-04-01,1.29
+Beni Haroun,6168,Sentinel-3B,2021-05-01,-0.98
+Beni Haroun,6168,Sentinel-3B,2021-06-01,1.52
+Beni Haroun,6168,Sentinel-3B,2021-07-01,-0.07
+Beni Haroun,6168,Sentinel-3B,2021-08-01,-2.2
+Beni Haroun,6168,Sentinel-3B,2021-09-01,0.11
+Beni Haroun,6168,Sentinel-3B,2021-10-01,-0.77
+Beni Haroun,6168,Sentinel-3B,2021-11-01,-0.71
+Beni Haroun,6168,Sentinel-3B,2021-12-01,-0.6
+Beni Haroun,6168,Sentinel-3B,2022-01-01,-0.19
+Beni Haroun,6168,Sentinel-3B,2022-02-01,-3.08
+Beni Haroun,6168,Sentinel-3B,2022-03-01,-1.71
+Beni Haroun,6168,Sentinel-3B,2022-04-01,-0.64
+Beni Haroun,6168,Sentinel-3B,2022-05-01,-1.9
+Beni Haroun,6168,Sentinel-3B,2022-07-01,-2.79
+Beni Haroun,6168,Sentinel-3B,2022-08-01,-3.21
+Beni Haroun,6168,Sentinel-3B,2022-09-01,-4.22
+Beni Haroun,6168,Sentinel-3B,2022-10-01,-4.54
+Beni Haroun,6168,Sentinel-3B,2022-11-01,-5.09
+Beni Haroun,6168,Sentinel-3B,2022-12-01,-6.47
+Beni Haroun,6168,Sentinel-3B,2023-01-01,-5.22
+Beni Haroun,6168,Sentinel-3B,2023-02-01,-2.96
+Beni Haroun,6168,Sentinel-3B,2023-03-01,-3.58
+Beni Haroun,6168,Sentinel-3B,2023-04-01,-5.63
+Beni Haroun,6168,Sentinel-3B,2023-05-01,-4.78
+Beni Haroun,6168,Sentinel-3B,2023-06-01,-3.24
+Beni Haroun,6168,Sentinel-3B,2023-07-01,-1.49
+Beni Haroun,6168,Sentinel-3B,2023-09-01,-2.67
+Beni Haroun,6168,Sentinel-3B,2023-12-01,-1.59
+Beni Haroun,6168,Sentinel-3B,2024-01-01,-1.21
+Beni Haroun,6168,Sentinel-3B,2024-02-01,-0.2
+Beni Haroun,6168,Sentinel-3B,2024-03-01,2.01
+Beni Haroun,6168,Sentinel-3B,2024-04-01,0.82
+Beni Haroun,6168,Sentinel-3B,2024-05-01,0.82
+Beni Haroun,6168,Sentinel-3B,2024-06-01,-1.05
+Beni Haroun,6168,Sentinel-3B,2024-07-01,1.11
+Beni Haroun,6168,Sentinel-3B,2024-09-01,-0.97
+Beni Haroun,6168,Sentinel-3B,2024-10-01,-1.53
+Beni Haroun,6168,Sentinel-3B,2024-12-01,-3.11
+Beni Haroun,6168,Sentinel-3B,2025-01-01,-1.47
+Beni Haroun,6168,Sentinel-3B,2025-02-01,-2.98
+Beni Haroun,6168,Sentinel-3B,2025-03-01,-1.08
+Beni Haroun,6168,Sentinel-3B,2025-04-01,0.31
+Beni Haroun,6168,Sentinel-3B,2025-05-01,-0.2
+Beni Haroun,6168,Sentinel-3B,2025-06-01,0.18
+Beni Haroun,6168,Sentinel-3B,2025-07-01,-0.19
+Beni Haroun,6168,Sentinel-3B,2025-08-01,-0.85
+Beni Haroun,6168,Sentinel-3B,2025-09-01,-1.24
+Beni Haroun,6168,Sentinel-3B,2025-11-01,-3.57
+Beni Haroun,6168,Sentinel-3B,2025-12-01,-2.2
+Beni Haroun,6168,Sentinel-3B,2026-01-01,-0.56
+Beni Haroun,6168,Sentinel-3B,2026-02-01,1.32
+Beni Haroun,6168,Sentinel-3B,2026-03-01,-1.31
+Beni Haroun,6168,Sentinel-3B,2026-04-01,1.45
+Beni Haroun,6168,Sentinel-3B,2026-05-01,1.28
+Beni Haroun,6168,Sentinel-3B,2026-06-01,1.51
+Beni Haroun,6168,Sentinel-3B,2026-07-01,1.38
+Beni Haroun,6168,Sentinel-3B,2026-08-01,0.36
+Beni Haroun,6168,Sentinel-3B,2026-09-01,-1.35
+Beni Haroun,6168,Sentinel-3B,2026-10-01,-1.56
+Darbandikhan,1579,Sentinel-3B,2018-12-01,-15.15
+Darbandikhan,1579,Sentinel-3B,2019-01-01,-11.93
+Darbandikhan,1579,Sentinel-3B,2019-02-01,-6.34
+Darbandikhan,1579,Sentinel-3B,2019-09-01,-7.28
+Darbandikhan,1579,Sentinel-3B,2019-10-01,-6.97
+Darbandikhan,1579,Sentinel-3B,2019-11-01,-6.6
+Darbandikhan,1579,Sentinel-3B,2019-12-01,-7.78
+Darbandikhan,1579,Sentinel-3B,2020-01-01,-9.06
+Darbandikhan,1579,Sentinel-3B,2020-02-01,-9.41
+Darbandikhan,1579,Sentinel-3B,2020-03-01,-5.89
+Darbandikhan,1579,Sentinel-3B,2020-06-01,0.0
+Darbandikhan,1579,Sentinel-3B,2020-09-01,-6.09
+Darbandikhan,1579,Sentinel-3B,2020-10-01,-8.03
+Darbandikhan,1579,Sentinel-3B,2020-11-01,-9.94
+Darbandikhan,1579,Sentinel-3B,2020-12-01,-10.29
+Darbandikhan,1579,Sentinel-3B,2021-01-01,-10.07
+Darbandikhan,1579,Sentinel-3B,2021-02-01,-9.11
+Darbandikhan,1579,Sentinel-3B,2021-03-01,-8.62
+Darbandikhan,1579,Sentinel-3B,2021-04-01,-9.15
+Darbandikhan,1579,Sentinel-3B,2021-05-01,-9.96
+Darbandikhan,1579,Sentinel-3B,2021-06-01,-10.47
+Darbandikhan,1579,Sentinel-3B,2021-07-01,-11.84
+Darbandikhan,1579,Sentinel-3B,2021-08-01,-12.53
+Darbandikhan,1579,Sentinel-3B,2021-10-01,-16.45
+Darbandikhan,1579,Sentinel-3B,2021-11-01,-17.53
+Darbandikhan,1579,Sentinel-3B,2021-12-01,-18.03
+Darbandikhan,1579,Sentinel-3B,2022-01-01,-17.15
+Darbandikhan,1579,Sentinel-3B,2022-09-01,-12.85
+Darbandikhan,1579,Sentinel-3B,2022-10-01,-14.9
+Darbandikhan,1579,Sentinel-3B,2022-11-01,-16.37
+Darbandikhan,1579,Sentinel-3B,2022-12-01,-16.73
+Darbandikhan,1579,Sentinel-3B,2023-01-01,-15.9
+Darbandikhan,1579,Sentinel-3B,2023-02-01,-13.45
+Darbandikhan,1579,Sentinel-3B,2023-03-01,-8.69
+Darbandikhan,1579,Sentinel-3B,2023-04-01,-1.89
+Darbandikhan,1579,Sentinel-3B,2023-05-01,1.34
+Darbandikhan,1579,Sentinel-3B,2023-06-01,2.17
+Darbandikhan,1579,Sentinel-3B,2023-07-01,0.75
+Darbandikhan,1579,Sentinel-3B,2023-08-01,0.98
+Darbandikhan,1579,Sentinel-3B,2023-09-01,-1.89
+Darbandikhan,1579,Sentinel-3B,2023-10-01,-5.06
+Darbandikhan,1579,Sentinel-3B,2023-11-01,-6.9
+Darbandikhan,1579,Sentinel-3B,2023-12-01,-7.22
+Darbandikhan,1579,Sentinel-3B,2024-01-01,-7.08
+Darbandikhan,1579,Sentinel-3B,2024-02-01,-2.48
+Darbandikhan,1579,Sentinel-3B,2024-03-01,4.25
+Darbandikhan,1579,Sentinel-3B,2024-04-01,5.08
+Darbandikhan,1579,Sentinel-3B,2024-06-01,5.47
+Darbandikhan,1579,Sentinel-3B,2024-07-01,4.37
+Darbandikhan,1579,Sentinel-3B,2024-08-01,5.89
+Darbandikhan,1579,Sentinel-3B,2024-09-01,3.92
+Darbandikhan,1579,Sentinel-3B,2024-10-01,0.52
+Darbandikhan,1579,Sentinel-3B,2024-11-01,-0.65
+Darbandikhan,1579,Sentinel-3B,2024-12-01,-2.27
+Darbandikhan,1579,Sentinel-3B,2025-01-01,-2.8
+Darbandikhan,1579,Sentinel-3B,2025-02-01,-1.77
+Darbandikhan,1579,Sentinel-3B,2025-03-01,-0.33
+Darbandikhan,1579,Sentinel-3B,2025-04-01,-0.41
+Darbandikhan,1579,Sentinel-3B,2025-05-01,0.03
+Darbandikhan,1579,Sentinel-3B,2025-06-01,-0.8
+Darbandikhan,1579,Sentinel-3B,2025-07-01,-3.16
+Darbandikhan,1579,Sentinel-3B,2025-08-01,-5.12
+Darbandikhan,1579,Sentinel-3B,2025-09-01,-7.88
+Darbandikhan,1579,Sentinel-3B,2025-10-01,-8.88
+Darbandikhan,1579,Sentinel-3B,2025-11-01,-10.03
+Darbandikhan,1579,Sentinel-3B,2025-12-01,-7.28
+Darbandikhan,1579,Sentinel-3B,2026-01-01,-4.43
+Darbandikhan,1579,Sentinel-3B,2026-02-01,-0.6
+Darbandikhan,1579,Sentinel-3B,2026-03-01,4.8
+Darbandikhan,1579,Sentinel-3B,2026-05-01,-1.69
+Darbandikhan,1579,Sentinel-3B,2026-06-01,6.17
+Darbandikhan,1579,Sentinel-3B,2026-07-01,5.93
+Darbandikhan,1579,Sentinel-3B,2026-08-01,4.24
+Darbandikhan,1579,Sentinel-3B,2026-09-01,0.87
+Darbandikhan,1579,Sentinel-3B,2026-10-01,-0.8
+Darbandikhan,1579,Sentinel-3B,2026-11-01,-2.17
+Dez,1922,Envisat,2002-07-01,3.11
+Dez,1922,Envisat,2002-08-01,-4.03
+Dez,1922,Envisat,2002-09-01,-16.33
+Dez,1922,Envisat,2002-10-01,-26.93
+Dez,1922,Envisat,2002-11-01,-35.56
+Dez,1922,Envisat,2003-01-01,-32.85
+Dez,1922,Envisat,2003-02-01,-29.03
+Dez,1922,Envisat,2003-03-01,-4.34
+Dez,1922,Envisat,2003-04-01,2.34
+Dez,1922,Envisat,2003-05-01,7.99
+Dez,1922,Envisat,2003-06-01,2.68
+Dez,1922,Envisat,2003-07-01,-3.76
+Dez,1922,Envisat,2003-09-01,-7.07
+Dez,1922,Envisat,2003-10-01,-14.7
+Dez,1922,Envisat,2003-11-01,-19.74
+Dez,1922,Envisat,2003-12-01,-32.39
+Dez,1922,Envisat,2004-01-01,-12.76
+Dez,1922,Envisat,2004-02-01,-11.42
+Dez,1922,Envisat,2004-03-01,-2.92
+Dez,1922,Envisat,2004-05-01,9.28
+Dez,1922,Envisat,2004-06-01,8.53
+Dez,1922,Envisat,2004-07-01,7.99
+Dez,1922,Envisat,2004-08-01,-2.36
+Dez,1922,Envisat,2004-09-01,-12.82
+Dez,1922,Envisat,2004-10-01,-30.11
+Dez,1922,Envisat,2004-12-01,-21.49
+Dez,1922,Envisat,2005-02-01,9.64
+Dez,1922,Envisat,2005-03-01,0.62
+Dez,1922,Envisat,2005-04-01,7.05
+Dez,1922,Envisat,2005-05-01,1.83
+Dez,1922,Envisat,2005-06-01,9.69
+Dez,1922,Envisat,2005-08-01,5.86
+Dez,1922,Envisat,2005-09-01,-8.39
+Dez,1922,Envisat,2005-10-01,-11.27
+Dez,1922,Envisat,2005-11-01,-14.68
+Dez,1922,Envisat,2005-12-01,-22.6
+Dez,1922,Envisat,2006-01-01,-31.05
+Dez,1922,Envisat,2006-03-01,-5.11
+Dez,1922,Envisat,2006-05-01,8.95
+Dez,1922,Envisat,2006-06-01,2.78
+Dez,1922,Envisat,2006-08-01,3.07
+Dez,1922,Envisat,2006-09-01,-4.01
+Dez,1922,Envisat,2006-11-01,-16.43
+Dez,1922,Envisat,2006-12-01,-20.73
+Dez,1922,Envisat,2007-01-01,-26.35
+Dez,1922,Envisat,2007-03-01,-24.72
+Dez,1922,Envisat,2007-05-01,9.25
+Dez,1922,Envisat,2007-07-01,-0.54
+Dez,1922,Envisat,2007-08-01,-7.94
+Dez,1922,Envisat,2007-09-01,-17.77
+Dez,1922,Envisat,2007-10-01,-25.72
+Dez,1922,Envisat,2007-11-01,-20.72
+Dez,1922,Envisat,2007-12-01,-15.4
+Dez,1922,Envisat,2008-01-01,-30.32
+Dez,1922,Envisat,2008-03-01,-36.48
+Dez,1922,Envisat,2008-04-01,-17.41
+Dez,1922,Envisat,2008-05-01,-17.82
+Dez,1922,Envisat,2008-06-01,-24.71
+Dez,1922,Envisat,2008-07-01,-22.66
+Dez,1922,Envisat,2008-08-01,-27.59
+Dez,1922,Envisat,2008-11-01,-36.59
+Dez,1922,Envisat,2008-12-01,-42.28
+Dez,1922,Envisat,2009-01-01,-21.74
+Dez,1922,Envisat,2009-02-01,-22.68
+Dez,1922,Envisat,2009-03-01,-33.87
+Dez,1922,Envisat,2009-04-01,-24.54
+Dez,1922,Envisat,2009-06-01,-17.21
+Dez,1922,Envisat,2009-07-01,-17.21
+Dez,1922,Envisat,2009-08-01,-20.36
+Dez,1922,Envisat,2009-09-01,-24.83
+Dez,1922,Envisat,2009-10-01,-33.39
+Dez,1922,Envisat,2009-11-01,-25.89
+Dez,1922,Envisat,2009-12-01,-15.07
+Dez,1922,Envisat,2010-02-01,-10.68
+Dez,1922,Envisat,2010-03-01,-5.58
+Dez,1922,Envisat,2010-04-01,0.0
+Dez,1922,Envisat,2010-05-01,3.68
+Dez,1922,Envisat,2010-06-01,1.69
+Dez,1922,Envisat,2010-07-01,3.41
+Dez,1922,Envisat,2010-09-01,-9.92
+Dez,1922,Envisat,2010-10-01,-19.37
+Dez,101922,Sentinel-3B,2020-07-01,1.82
+Dez,101922,Sentinel-3B,2020-08-01,7.42
+Dez,101922,Sentinel-3B,2020-09-01,0.17
+Dez,101922,Sentinel-3B,2020-10-01,-9.06
+Dez,101922,Sentinel-3B,2020-11-01,-15.85
+Dez,101922,Sentinel-3B,2020-12-01,-6.95
+Dez,101922,Sentinel-3B,2021-01-01,-3.87
+Dez,101922,Sentinel-3B,2021-02-01,-6.79
+Dez,101922,Sentinel-3B,2021-03-01,-0.42
+Dez,101922,Sentinel-3B,2021-04-01,1.3
+Dez,101922,Sentinel-3B,2021-05-01,1.74
+Dez,101922,Sentinel-3B,2021-06-01,1.29
+Dez,101922,Sentinel-3B,2021-07-01,-1.85
+Dez,101922,Sentinel-3B,2021-08-01,-7.1
+Dez,101922,Sentinel-3B,2021-09-01,-12.51
+Dez,101922,Sentinel-3B,2021-10-01,-20.27
+Dez,101922,Sentinel-3B,2021-11-01,-23.59
+Dez,101922,Sentinel-3B,2021-12-01,-13.46
+Dez,101922,Sentinel-3B,2022-01-01,-4.3
+Dez,101922,Sentinel-3B,2022-02-01,0.0
+Dez,101922,Sentinel-3B,2022-03-01,6.45
+Dez,101922,Sentinel-3B,2022-04-01,7.45
+Dez,101922,Sentinel-3B,2022-05-01,2.44
+Dez,101922,Sentinel-3B,2022-06-01,3.78
+Dez,101922,Sentinel-3B,2022-07-01,7.08
+Dez,101922,Sentinel-3B,2022-08-01,2.5
+Dez,101922,Sentinel-3B,2022-09-01,-3.68
+Dez,101922,Sentinel-3B,2022-10-01,-9.27
+Dez,101922,Sentinel-3B,2022-11-01,-13.18
+Dez,101922,Sentinel-3B,2022-12-01,-14.27
+Dez,101922,Sentinel-3B,2023-01-01,-9.38
+Dez,101922,Sentinel-3B,2023-02-01,0.87
+Dez,101922,Sentinel-3B,2023-03-01,6.04
+Dez,101922,Sentinel-3B,2023-04-01,3.44
+Dez,101922,Sentinel-3B,2023-05-01,6.39
+Dez,101922,Sentinel-3B,2023-06-01,6.97
+Dez,101922,Sentinel-3B,2023-08-01,3.36
+Dez,101922,Sentinel-3B,2023-09-01,3.52
+Dez,101922,Sentinel-3B,2023-10-01,-8.4
+Dez,101922,Sentinel-3B,2023-11-01,-13.35
+Dez,101922,Sentinel-3B,2023-12-01,-13.11
+Dez,101922,Sentinel-3B,2024-01-01,-12.25
+Dez,101922,Sentinel-3B,2024-02-01,-9.46
+Dez,101922,Sentinel-3B,2024-03-01,0.2
+Dez,101922,Sentinel-3B,2024-04-01,-2.2
+Dez,101922,Sentinel-3B,2024-06-01,6.09
+Dez,101922,Sentinel-3B,2024-07-01,-15.2
+Dez,101922,Sentinel-3B,2024-09-01,3.71
+Dez,101922,Sentinel-3B,2024-10-01,-4.67
+Dez,101922,Sentinel-3B,2024-11-01,-11.1
+Dez,101922,Sentinel-3B,2024-12-01,-11.1
+Dez,101922,Sentinel-3B,2025-01-01,-12.22
+Dez,101922,Sentinel-3B,2025-03-01,-0.93
+Dez,101922,Sentinel-3B,2025-04-01,7.21
+Dez,101922,Sentinel-3B,2025-05-01,2.01
+Dez,101922,Sentinel-3B,2025-06-01,4.73
+Dez,101922,Sentinel-3B,2025-08-01,6.3
+Dez,101922,Sentinel-3B,2025-09-01,1.48
+Dez,101922,Sentinel-3B,2025-10-01,-8.12
+Dez,101922,Sentinel-3B,2025-11-01,-17.55
+Dez,101922,Sentinel-3B,2025-12-01,-15.74
+Dez,101922,Sentinel-3B,2026-01-01,-13.29
+Dez,101922,Sentinel-3B,2026-02-01,-2.83
+Dez,101922,Sentinel-3B,2026-03-01,-1.2
+Dez,101922,Sentinel-3B,2026-04-01,1.75
+Dez,101922,Sentinel-3B,2026-07-01,7.02
+Dez,101922,Sentinel-3B,2026-09-01,2.29
+Dez,101922,Sentinel-3B,2026-10-01,-7.41
+Dez,101922,Sentinel-3B,2026-11-01,-1.33
+Dukan,526,Envisat,2002-06-01,5.85
+Dukan,526,Envisat,2002-08-01,4.49
+Dukan,526,Envisat,2002-10-01,0.0
+Dukan,526,Envisat,2002-11-01,-3.3
+Dukan,526,Envisat,2002-12-01,-2.44
+Dukan,526,Envisat,2003-03-01,0.45
+Dukan,526,Envisat,2003-04-01,7.33
+Dukan,526,Envisat,2003-05-01,12.01
+Dukan,526,Envisat,2003-06-01,12.21
+Dukan,526,Envisat,2003-07-01,10.26
+Dukan,526,Envisat,2003-08-01,6.87
+Dukan,526,Envisat,2003-09-01,3.84
+Dukan,526,Envisat,2003-11-01,0.02
+Dukan,526,Envisat,2004-01-01,-3.95
+Dukan,526,Envisat,2004-03-01,-2.64
+Dukan,526,Envisat,2004-04-01,0.44
+Dukan,526,Envisat,2004-05-01,3.31
+Dukan,526,Envisat,2004-07-01,1.32
+Dukan,526,Envisat,2004-08-01,-1.68
+Dukan,526,Envisat,2004-09-01,-7.17
+Dukan,526,Envisat,2004-10-01,-13.06
+Dukan,526,Envisat,2004-11-01,-10.3
+Dukan,526,Envisat,2004-12-01,-12.65
+Dukan,526,Envisat,2005-01-01,-15.71
+Dukan,526,Envisat,2005-03-01,-5.05
+Dukan,526,Envisat,2005-04-01,0.25
+Dukan,526,Envisat,2005-06-01,1.68
+Dukan,526,Envisat,2005-07-01,-2.36
+Dukan,526,Envisat,2005-08-01,-7.8
+Dukan,526,Envisat,2005-10-01,-11.64
+Dukan,526,Envisat,2005-12-01,-17.17
+Dukan,526,Envisat,2006-02-01,-4.48
+Dukan,526,Envisat,2006-03-01,-2.7
+Dukan,526,Envisat,2006-04-01,0.74
+Dukan,526,Envisat,2006-06-01,4.27
+Dukan,526,Envisat,2006-07-01,0.67
+Dukan,526,Envisat,2006-09-01,-11.71
+Dukan,526,Envisat,2006-10-01,-13.44
+Dukan,526,Envisat,2006-11-01,-11.07
+Dukan,526,Envisat,2006-12-01,-11.04
+Dukan,526,Envisat,2007-05-01,0.17
+Dukan,526,Envisat,2007-06-01,0.98
+Dukan,526,Envisat,2007-10-01,-7.44
+Dukan,526,Envisat,2007-11-01,-11.31
+Dukan,526,Envisat,2007-12-01,-9.21
+Dukan,526,Envisat,2008-01-01,-15.64
+Dukan,526,Envisat,2008-02-01,-14.66
+Dukan,526,Envisat,2008-03-01,-9.98
+Dukan,526,Envisat,2008-05-01,-8.87
+Dukan,526,Envisat,2008-07-01,-10.96
+Dukan,526,Envisat,2008-08-01,-13.54
+Dukan,526,Envisat,2008-11-01,-16.49
+Dukan,526,Envisat,2009-02-01,-17.53
+Dukan,526,Envisat,2009-03-01,-16.28
+Dukan,526,Envisat,2009-04-01,-11.7
+Dukan,526,Envisat,2009-05-01,-8.78
+Dukan,526,Envisat,2009-08-01,-9.68
+Dukan,526,Envisat,2009-09-01,-12.2
+Dukan,526,Envisat,2009-10-01,-14.86
+Dukan,526,Envisat,2009-11-01,-14.05
+Dukan,526,Envisat,2009-12-01,-12.87
+Dukan,526,Envisat,2010-01-01,-12.44
+Dukan,526,Envisat,2010-04-01,-5.07
+Dukan,526,Envisat,2010-05-01,-1.3
+Dukan,526,Envisat,2010-06-01,-1.58
+Dukan,526,Envisat,2010-07-01,-5.35
+Dukan,526,Envisat,2010-08-01,-10.32
+Dukan,526,Envisat,2010-09-01,-16.02
+Haditha (Qadisiyah),1457,Sentinel-3B,2018-12-01,-22.7
+Haditha (Qadisiyah),1457,Sentinel-3B,2019-01-01,-21.76
+Haditha (Qadisiyah),1457,Sentinel-3B,2019-02-01,-19.76
+Haditha (Qadisiyah),1457,Sentinel-3B,2019-03-01,-17.31
+Haditha (Qadisiyah),1457,Sentinel-3B,2019-04-01,-11.76
+Haditha (Qadisiyah),1457,Sentinel-3B,2019-05-01,-6.88
+Haditha (Qadisiyah),1457,Sentinel-3B,2019-06-01,-4.88
+Haditha (Qadisiyah),1457,Sentinel-3B,2019-07-01,-2.57
+Haditha (Qadisiyah),1457,Sentinel-3B,2019-08-01,-1.14
+Haditha (Qadisiyah),1457,Sentinel-3B,2019-09-01,-0.23
+Haditha (Qadisiyah),1457,Sentinel-3B,2019-10-01,-0.17
+Haditha (Qadisiyah),1457,Sentinel-3B,2019-12-01,0.0
+Haditha (Qadisiyah),1457,Sentinel-3B,2020-01-01,-0.32
+Haditha (Qadisiyah),1457,Sentinel-3B,2020-02-01,0.03
+Haditha (Qadisiyah),1457,Sentinel-3B,2020-03-01,-0.11
+Haditha (Qadisiyah),1457,Sentinel-3B,2020-04-01,0.07
+Haditha (Qadisiyah),1457,Sentinel-3B,2020-05-01,0.61
+Haditha (Qadisiyah),1457,Sentinel-3B,2020-06-01,0.72
+Haditha (Qadisiyah),1457,Sentinel-3B,2020-07-01,0.13
+Haditha (Qadisiyah),1457,Sentinel-3B,2020-08-01,-0.86
+Haditha (Qadisiyah),1457,Sentinel-3B,2020-09-01,-1.09
+Haditha (Qadisiyah),1457,Sentinel-3B,2020-10-01,-0.12
+Haditha (Qadisiyah),1457,Sentinel-3B,2020-11-01,0.61
+Haditha (Qadisiyah),1457,Sentinel-3B,2020-12-01,0.64
+Haditha (Qadisiyah),1457,Sentinel-3B,2021-01-01,0.68
+Haditha (Qadisiyah),1457,Sentinel-3B,2021-02-01,0.91
+Haditha (Qadisiyah),1457,Sentinel-3B,2021-03-01,0.75
+Haditha (Qadisiyah),1457,Sentinel-3B,2021-04-01,1.07
+Haditha (Qadisiyah),1457,Sentinel-3B,2021-05-01,0.31
+Haditha (Qadisiyah),1457,Sentinel-3B,2021-06-01,-1.29
+Haditha (Qadisiyah),1457,Sentinel-3B,2021-07-01,-1.99
+Haditha (Qadisiyah),1457,Sentinel-3B,2021-08-01,-3.48
+Haditha (Qadisiyah),1457,Sentinel-3B,2021-09-01,-6.13
+Haditha (Qadisiyah),1457,Sentinel-3B,2021-10-01,-5.75
+Haditha (Qadisiyah),1457,Sentinel-3B,2021-11-01,-7.35
+Haditha (Qadisiyah),1457,Sentinel-3B,2021-12-01,-9.15
+Haditha (Qadisiyah),1457,Sentinel-3B,2022-01-01,-9.97
+Haditha (Qadisiyah),1457,Sentinel-3B,2022-02-01,-10.66
+Haditha (Qadisiyah),1457,Sentinel-3B,2022-03-01,-12.22
+Haditha (Qadisiyah),1457,Sentinel-3B,2022-04-01,-13.19
+Haditha (Qadisiyah),1457,Sentinel-3B,2022-05-01,-14.11
+Haditha (Qadisiyah),1457,Sentinel-3B,2022-06-01,-13.7
+Haditha (Qadisiyah),1457,Sentinel-3B,2022-07-01,-14.53
+Haditha (Qadisiyah),1457,Sentinel-3B,2022-08-01,-16.46
+Haditha (Qadisiyah),1457,Sentinel-3B,2022-09-01,-17.78
+Haditha (Qadisiyah),1457,Sentinel-3B,2022-10-01,-18.45
+Haditha (Qadisiyah),1457,Sentinel-3B,2022-11-01,-19.42
+Haditha (Qadisiyah),1457,Sentinel-3B,2022-12-01,-20.16
+Haditha (Qadisiyah),1457,Sentinel-3B,2023-01-01,-20.68
+Haditha (Qadisiyah),1457,Sentinel-3B,2023-02-01,-21.03
+Haditha (Qadisiyah),1457,Sentinel-3B,2023-03-01,-23.46
+Haditha (Qadisiyah),1457,Sentinel-3B,2023-04-01,-23.43
+Haditha (Qadisiyah),1457,Sentinel-3B,2023-05-01,-23.53
+Haditha (Qadisiyah),1457,Sentinel-3B,2023-06-01,-23.39
+Haditha (Qadisiyah),1457,Sentinel-3B,2023-07-01,-24.36
+Haditha (Qadisiyah),1457,Sentinel-3B,2023-08-01,-25.22
+Haditha (Qadisiyah),1457,Sentinel-3B,2023-09-01,-25.95
+Haditha (Qadisiyah),1457,Sentinel-3B,2023-10-01,-25.51
+Haditha (Qadisiyah),1457,Sentinel-3B,2023-11-01,-26.0
+Haditha (Qadisiyah),1457,Sentinel-3B,2023-12-01,-26.33
+Haditha (Qadisiyah),1457,Sentinel-3B,2024-01-01,-26.05
+Haditha (Qadisiyah),1457,Sentinel-3B,2024-02-01,-25.42
+Haditha (Qadisiyah),1457,Sentinel-3B,2024-03-01,-20.73
+Haditha (Qadisiyah),1457,Sentinel-3B,2024-04-01,-19.43
+Haditha (Qadisiyah),1457,Sentinel-3B,2024-05-01,-18.14
+Haditha (Qadisiyah),1457,Sentinel-3B,2024-06-01,-17.08
+Haditha (Qadisiyah),1457,Sentinel-3B,2024-07-01,-19.32
+Haditha (Qadisiyah),1457,Sentinel-3B,2024-08-01,-21.54
+Haditha (Qadisiyah),1457,Sentinel-3B,2024-09-01,-22.14
+Haditha (Qadisiyah),1457,Sentinel-3B,2024-10-01,-22.09
+Haditha (Qadisiyah),1457,Sentinel-3B,2024-11-01,-20.6
+Haditha (Qadisiyah),1457,Sentinel-3B,2024-12-01,-20.91
+Haditha (Qadisiyah),1457,Sentinel-3B,2025-01-01,-19.61
+Haditha (Qadisiyah),1457,Sentinel-3B,2025-02-01,-17.23
+Haditha (Qadisiyah),1457,Sentinel-3B,2025-03-01,-14.7
+Haditha (Qadisiyah),1457,Sentinel-3B,2025-04-01,-13.52
+Haditha (Qadisiyah),1457,Sentinel-3B,2025-05-01,-13.09
+Haditha (Qadisiyah),1457,Sentinel-3B,2025-06-01,-14.16
+Haditha (Qadisiyah),1457,Sentinel-3B,2025-07-01,-15.47
+Haditha (Qadisiyah),1457,Sentinel-3B,2025-08-01,-17.68
+Haditha (Qadisiyah),1457,Sentinel-3B,2025-09-01,-19.87
+Haditha (Qadisiyah),1457,Sentinel-3B,2025-10-01,-22.56
+Haditha (Qadisiyah),1457,Sentinel-3B,2025-11-01,-26.78
+Haditha (Qadisiyah),1457,Sentinel-3B,2025-12-01,-27.55
+Haditha (Qadisiyah),1457,Sentinel-3B,2026-01-01,-26.19
+Haditha (Qadisiyah),1457,Sentinel-3B,2026-02-01,-25.38
+Haditha (Qadisiyah),1457,Sentinel-3B,2026-03-01,-24.69
+Haditha (Qadisiyah),1457,Sentinel-3B,2026-04-01,-20.74
+Haditha (Qadisiyah),1457,Sentinel-3B,2026-05-01,-17.56
+Haditha (Qadisiyah),1457,Sentinel-3B,2026-06-01,-12.84
+Haditha (Qadisiyah),1457,Sentinel-3B,2026-07-01,-7.6
+Haditha (Qadisiyah),1457,Sentinel-3B,2026-08-01,-8.27
+Haditha (Qadisiyah),1457,Sentinel-3B,2026-09-01,-4.32
+Haditha (Qadisiyah),1457,Sentinel-3B,2026-10-01,-2.35
+Haditha (Qadisiyah),1457,Sentinel-3B,2026-11-01,-2.33
+Karkheh,1577,Envisat,2002-11-01,-4.29
+Karkheh,1577,Envisat,2002-12-01,-5.24
+Karkheh,1577,Envisat,2003-03-01,4.49
+Karkheh,1577,Envisat,2003-06-01,8.37
+Karkheh,1577,Envisat,2003-08-01,3.0
+Karkheh,1577,Envisat,2004-01-01,0.0
+Karkheh,1577,Envisat,2004-02-01,6.82
+Karkheh,1577,Envisat,2004-03-01,5.78
+Karkheh,1577,Envisat,2004-04-01,7.91
+Karkheh,1577,Envisat,2004-05-01,10.21
+Karkheh,1577,Envisat,2004-06-01,7.48
+Karkheh,1577,Envisat,2004-11-01,-3.78
+Karkheh,1577,Envisat,2005-01-01,-3.41
+Karkheh,1577,Envisat,2005-05-01,8.15
+Karkheh,1577,Envisat,2005-06-01,6.18
+Karkheh,1577,Envisat,2005-12-01,-5.85
+Karkheh,1577,Envisat,2006-01-01,-4.81
+Karkheh,1577,Envisat,2006-03-01,7.18
+Karkheh,1577,Envisat,2006-12-01,-3.97
+Karkheh,1577,Envisat,2007-01-01,-3.05
+Karkheh,1577,Envisat,2007-03-01,3.48
+Karkheh,1577,Envisat,2007-04-01,6.05
+Karkheh,1577,Envisat,2008-12-01,-17.53
+Karkheh,1577,Envisat,2009-03-01,-18.45
+Karkheh,1577,Envisat,2009-04-01,-20.36
+Karkheh,1577,Envisat,2009-05-01,-18.29
+Karkheh,1577,Envisat,2009-11-01,-15.75
+Karkheh,1577,Envisat,2010-01-01,-14.23
+Karkheh,1577,Envisat,2010-02-01,-11.12
+Karkheh,1577,Envisat,2010-04-01,-4.43
+Karkheh,101577,Jason (10-day),2002-01-01,-11.19
+Karkheh,101577,Jason (10-day),2002-02-01,-4.28
+Karkheh,101577,Jason (10-day),2002-03-01,-3.35
+Karkheh,101577,Jason (10-day),2002-04-01,3.2
+Karkheh,101577,Jason (10-day),2002-06-01,17.02
+Karkheh,101577,Jason (10-day),2002-07-01,7.68
+Karkheh,101577,Jason (10-day),2002-08-01,11.19
+Karkheh,101577,Jason (10-day),2010-03-01,-1.05
+Karkheh,101577,Jason (10-day),2013-06-01,1.86
+Karkheh,101577,Jason (10-day),2013-07-01,0.0
+Karkheh,101577,Jason (10-day),2013-09-01,-5.36
+Karkheh,101577,Jason (10-day),2014-09-01,-5.52
+Karkheh,101577,Jason (10-day),2014-11-01,-7.27
+Karkheh,101577,Jason (10-day),2015-05-01,-9.27
+Karkheh,101577,Jason (10-day),2015-07-01,-10.04
+Karkheh,101577,Jason (10-day),2023-05-01,4.78
+Karkheh,101577,Jason (10-day),2023-06-01,5.13
+Karkheh,101577,Jason (10-day),2023-07-01,5.45
+Karkheh,101577,Jason (10-day),2023-08-01,3.92
+Karkheh,101577,Jason (10-day),2023-09-01,1.96
+Karkheh,101577,Jason (10-day),2023-10-01,-0.58
+Karkheh,101577,Jason (10-day),2023-11-01,-2.28
+Karkheh,101577,Jason (10-day),2023-12-01,-2.65
+Karkheh,101577,Jason (10-day),2024-01-01,-4.84
+Karkheh,101577,Jason (10-day),2024-02-01,-5.41
+Karkheh,101577,Jason (10-day),2024-03-01,-3.08
+Karkheh,101577,Jason (10-day),2024-04-01,4.56
+Karkheh,101577,Jason (10-day),2024-05-01,10.99
+Karkheh,101577,Jason (10-day),2024-06-01,13.13
+Karkheh,101577,Jason (10-day),2024-07-01,12.94
+Karkheh,101577,Jason (10-day),2024-08-01,12.95
+Karkheh,101577,Jason (10-day),2024-09-01,10.68
+Karkheh,101577,Jason (10-day),2024-10-01,8.21
+Karkheh,101577,Jason (10-day),2024-11-01,5.87
+Karkheh,101577,Jason (10-day),2024-12-01,3.61
+Karkheh,101577,Jason (10-day),2025-01-01,1.64
+Karkheh,101577,Jason (10-day),2025-02-01,-1.06
+Karkheh,101577,Jason (10-day),2025-03-01,-2.01
+Karkheh,101577,Jason (10-day),2025-04-01,-3.34
+Karkheh,101577,Jason (10-day),2025-05-01,-3.42
+Karkheh,101577,Jason (10-day),2025-06-01,-5.15
+Karkheh,101577,Jason (10-day),2025-07-01,-4.84
+Karkheh,101577,Jason (10-day),2025-08-01,-2.57
+Karkheh,101577,Jason (10-day),2025-09-01,-4.51
+Karkheh,101577,Jason (10-day),2025-10-01,-6.08
+Karkheh,101577,Jason (10-day),2025-11-01,-8.95
+Karkheh,101577,Jason (10-day),2025-12-01,-10.94
+Karkheh,101577,Jason (10-day),2026-01-01,-11.85
+Karkheh,101577,Jason (10-day),2026-02-01,-12.06
+Karkheh,101577,Jason (10-day),2026-03-01,-5.31
+Karkheh,101577,Jason (10-day),2026-04-01,6.0
+Karkheh,101577,Jason (10-day),2026-05-01,8.86
+Karkheh,101577,Jason (10-day),2026-06-01,10.08
+Karkheh,101577,Jason (10-day),2026-07-01,10.33
+Karkheh,101577,Jason (10-day),2026-08-01,10.89
+Karkheh,101577,Jason (10-day),2026-09-01,9.7
+Karkheh,101577,Jason (10-day),2026-10-01,7.24
+Karkheh,101577,Jason (10-day),2026-11-01,5.28
+Lake Assad (Tabqa),527,Sentinel-3A,2016-03-01,2.95
+Lake Assad (Tabqa),527,Sentinel-3A,2016-04-01,3.06
+Lake Assad (Tabqa),527,Sentinel-3A,2016-05-01,2.64
+Lake Assad (Tabqa),527,Sentinel-3A,2016-06-01,2.74
+Lake Assad (Tabqa),527,Sentinel-3A,2016-07-01,2.71
+Lake Assad (Tabqa),527,Sentinel-3A,2016-08-01,3.06
+Lake Assad (Tabqa),527,Sentinel-3A,2016-09-01,2.69
+Lake Assad (Tabqa),527,Sentinel-3A,2016-10-01,2.71
+Lake Assad (Tabqa),527,Sentinel-3A,2016-11-01,2.73
+Lake Assad (Tabqa),527,Sentinel-3A,2016-12-01,2.24
+Lake Assad (Tabqa),527,Sentinel-3A,2017-01-01,3.66
+Lake Assad (Tabqa),527,Sentinel-3A,2017-02-01,3.73
+Lake Assad (Tabqa),527,Sentinel-3A,2017-03-01,2.55
+Lake Assad (Tabqa),527,Sentinel-3A,2017-04-01,3.31
+Lake Assad (Tabqa),527,Sentinel-3A,2017-05-01,3.87
+Lake Assad (Tabqa),527,Sentinel-3A,2017-06-01,3.22
+Lake Assad (Tabqa),527,Sentinel-3A,2017-07-01,2.85
+Lake Assad (Tabqa),527,Sentinel-3A,2017-08-01,2.67
+Lake Assad (Tabqa),527,Sentinel-3A,2017-09-01,2.66
+Lake Assad (Tabqa),527,Sentinel-3A,2017-10-01,2.63
+Lake Assad (Tabqa),527,Sentinel-3A,2017-11-01,2.34
+Lake Assad (Tabqa),527,Sentinel-3A,2017-12-01,2.14
+Lake Assad (Tabqa),527,Sentinel-3A,2018-01-01,2.39
+Lake Assad (Tabqa),527,Sentinel-3A,2018-02-01,1.52
+Lake Assad (Tabqa),527,Sentinel-3A,2018-03-01,1.22
+Lake Assad (Tabqa),527,Sentinel-3A,2018-04-01,0.79
+Lake Assad (Tabqa),527,Sentinel-3A,2018-05-01,0.61
+Lake Assad (Tabqa),527,Sentinel-3A,2018-06-01,0.81
+Lake Assad (Tabqa),527,Sentinel-3A,2018-07-01,0.17
+Lake Assad (Tabqa),527,Sentinel-3A,2018-08-01,0.39
+Lake Assad (Tabqa),527,Sentinel-3A,2018-09-01,0.11
+Lake Assad (Tabqa),527,Sentinel-3A,2018-10-01,-0.18
+Lake Assad (Tabqa),527,Sentinel-3A,2018-11-01,-0.01
+Lake Assad (Tabqa),527,Sentinel-3A,2018-12-01,0.86
+Lake Assad (Tabqa),527,Sentinel-3A,2019-01-01,2.32
+Lake Assad (Tabqa),527,Sentinel-3A,2019-02-01,3.12
+Lake Assad (Tabqa),527,Sentinel-3A,2019-03-01,3.21
+Lake Assad (Tabqa),527,Sentinel-3A,2019-04-01,3.78
+Lake Assad (Tabqa),527,Sentinel-3A,2019-05-01,3.69
+Lake Assad (Tabqa),527,Sentinel-3A,2019-06-01,3.94
+Lake Assad (Tabqa),527,Sentinel-3A,2019-07-01,3.99
+Lake Assad (Tabqa),527,Sentinel-3A,2019-08-01,4.06
+Lake Assad (Tabqa),527,Sentinel-3A,2019-09-01,4.07
+Lake Assad (Tabqa),527,Sentinel-3A,2019-10-01,3.77
+Lake Assad (Tabqa),527,Sentinel-3A,2019-11-01,3.93
+Lake Assad (Tabqa),527,Sentinel-3A,2019-12-01,3.66
+Lake Assad (Tabqa),527,Sentinel-3A,2020-01-01,3.41
+Lake Assad (Tabqa),527,Sentinel-3A,2020-02-01,3.58
+Lake Assad (Tabqa),527,Sentinel-3A,2020-03-01,3.92
+Lake Assad (Tabqa),527,Sentinel-3A,2020-04-01,3.41
+Lake Assad (Tabqa),527,Sentinel-3A,2020-05-01,2.72
+Lake Assad (Tabqa),527,Sentinel-3A,2020-06-01,1.55
+Lake Assad (Tabqa),527,Sentinel-3A,2020-07-01,1.83
+Lake Assad (Tabqa),527,Sentinel-3A,2020-08-01,2.29
+Lake Assad (Tabqa),527,Sentinel-3A,2020-09-01,3.07
+Lake Assad (Tabqa),527,Sentinel-3A,2020-10-01,3.58
+Lake Assad (Tabqa),527,Sentinel-3A,2020-11-01,3.07
+Lake Assad (Tabqa),527,Sentinel-3A,2020-12-01,2.59
+Lake Assad (Tabqa),527,Sentinel-3A,2021-01-01,2.35
+Lake Assad (Tabqa),527,Sentinel-3A,2021-02-01,1.83
+Lake Assad (Tabqa),527,Sentinel-3A,2021-03-01,0.48
+Lake Assad (Tabqa),527,Sentinel-3A,2021-04-01,-0.79
+Lake Assad (Tabqa),527,Sentinel-3A,2021-05-01,-1.36
+Lake Assad (Tabqa),527,Sentinel-3A,2021-06-01,-1.48
+Lake Assad (Tabqa),527,Sentinel-3A,2021-07-01,-1.32
+Lake Assad (Tabqa),527,Sentinel-3A,2021-08-01,-1.63
+Lake Assad (Tabqa),527,Sentinel-3A,2021-09-01,-1.99
+Lake Assad (Tabqa),527,Sentinel-3A,2021-10-01,-2.37
+Lake Assad (Tabqa),527,Sentinel-3A,2021-11-01,-2.14
+Lake Assad (Tabqa),527,Sentinel-3A,2021-12-01,-1.45
+Lake Assad (Tabqa),527,Sentinel-3A,2022-01-01,0.0
+Lake Assad (Tabqa),527,Sentinel-3A,2022-02-01,1.18
+Lake Assad (Tabqa),527,Sentinel-3A,2022-03-01,2.04
+Lake Assad (Tabqa),527,Sentinel-3A,2022-04-01,2.9
+Lake Assad (Tabqa),527,Sentinel-3A,2022-05-01,2.59
+Lake Assad (Tabqa),527,Sentinel-3A,2022-06-01,1.87
+Lake Assad (Tabqa),527,Sentinel-3A,2022-07-01,1.24
+Lake Assad (Tabqa),527,Sentinel-3A,2022-08-01,0.48
+Lake Assad (Tabqa),527,Sentinel-3A,2022-09-01,-0.17
+Lake Assad (Tabqa),527,Sentinel-3A,2022-10-01,-0.92
+Lake Assad (Tabqa),527,Sentinel-3A,2022-11-01,-1.13
+Lake Assad (Tabqa),527,Sentinel-3A,2022-12-01,-1.24
+Lake Assad (Tabqa),527,Sentinel-3A,2023-01-01,-0.66
+Lake Assad (Tabqa),527,Sentinel-3A,2023-02-01,-0.41
+Lake Assad (Tabqa),527,Sentinel-3A,2023-03-01,-0.7
+Lake Assad (Tabqa),527,Sentinel-3A,2023-04-01,-0.79
+Lake Assad (Tabqa),527,Sentinel-3A,2023-05-01,-1.08
+Lake Assad (Tabqa),527,Sentinel-3A,2023-06-01,-1.11
+Lake Assad (Tabqa),527,Sentinel-3A,2023-07-01,-1.37
+Lake Assad (Tabqa),527,Sentinel-3A,2023-08-01,-1.78
+Lake Assad (Tabqa),527,Sentinel-3A,2023-09-01,-2.07
+Lake Assad (Tabqa),527,Sentinel-3A,2023-10-01,-2.18
+Lake Assad (Tabqa),527,Sentinel-3A,2023-11-01,-1.73
+Lake Assad (Tabqa),527,Sentinel-3A,2023-12-01,-1.34
+Lake Assad (Tabqa),527,Sentinel-3A,2024-01-01,0.41
+Lake Assad (Tabqa),527,Sentinel-3A,2024-02-01,3.26
+Lake Assad (Tabqa),527,Sentinel-3A,2024-03-01,3.81
+Lake Assad (Tabqa),527,Sentinel-3A,2024-04-01,3.51
+Lake Assad (Tabqa),527,Sentinel-3A,2024-05-01,2.97
+Lake Assad (Tabqa),527,Sentinel-3A,2024-06-01,2.46
+Lake Assad (Tabqa),527,Sentinel-3A,2024-07-01,2.3
+Lake Assad (Tabqa),527,Sentinel-3A,2024-08-01,1.89
+Lake Assad (Tabqa),527,Sentinel-3A,2024-09-01,1.39
+Lake Assad (Tabqa),527,Sentinel-3A,2024-10-01,0.97
+Lake Assad (Tabqa),527,Sentinel-3A,2024-11-01,0.74
+Lake Assad (Tabqa),527,Sentinel-3A,2024-12-01,1.75
+Lake Assad (Tabqa),527,Sentinel-3A,2025-01-01,0.99
+Lake Assad (Tabqa),527,Sentinel-3A,2025-02-01,0.53
+Lake Assad (Tabqa),527,Sentinel-3A,2025-03-01,-0.15
+Lake Assad (Tabqa),527,Sentinel-3A,2025-04-01,-1.17
+Lake Assad (Tabqa),527,Sentinel-3A,2025-05-01,-1.89
+Lake Assad (Tabqa),527,Sentinel-3A,2025-06-01,-2.32
+Lake Assad (Tabqa),527,Sentinel-3A,2025-07-01,-2.87
+Lake Assad (Tabqa),527,Sentinel-3A,2025-08-01,-3.11
+Lake Assad (Tabqa),527,Sentinel-3A,2025-09-01,-3.72
+Lake Assad (Tabqa),527,Sentinel-3A,2025-10-01,-3.7
+Lake Assad (Tabqa),527,Sentinel-3A,2025-11-01,-3.42
+Lake Assad (Tabqa),527,Sentinel-3A,2025-12-01,-3.16
+Lake Assad (Tabqa),527,Sentinel-3A,2026-01-01,-2.62
+Lake Assad (Tabqa),527,Sentinel-3A,2026-02-01,-2.73
+Lake Assad (Tabqa),527,Sentinel-3A,2026-03-01,-1.08
+Lake Assad (Tabqa),527,Sentinel-3A,2026-04-01,1.39
+Lake Assad (Tabqa),527,Sentinel-3A,2026-05-01,3.57
+Lake Assad (Tabqa),527,Sentinel-3A,2026-06-01,3.34
+Lake Assad (Tabqa),527,Sentinel-3A,2026-07-01,2.9
+Lake Assad (Tabqa),527,Sentinel-3A,2026-08-01,3.25
+Lake Assad (Tabqa),527,Sentinel-3A,2026-09-01,3.18
+Lake Assad (Tabqa),527,Sentinel-3A,2026-10-01,2.13
+Lake Assad (Tabqa),527,Sentinel-3A,2026-11-01,1.71
 Lake Nasser,331,Jason (10-day),2002-01-01,4.25
 Lake Nasser,331,Jason (10-day),2002-02-01,4.64
 Lake Nasser,331,Jason (10-day),2002-03-01,3.63
@@ -296,6 +981,93 @@ Lake Nasser,331,Jason (10-day),2026-08-01,3.51
 Lake Nasser,331,Jason (10-day),2026-09-01,3.21
 Lake Nasser,331,Jason (10-day),2026-10-01,2.91
 Lake Nasser,331,Jason (10-day),2026-11-01,3.1
+Merowe,1456,Sentinel-3A,2016-03-01,-0.6
+Merowe,1456,Sentinel-3A,2016-04-01,-3.91
+Merowe,1456,Sentinel-3A,2016-05-01,-7.33
+Merowe,1456,Sentinel-3A,2016-06-01,-8.21
+Merowe,1456,Sentinel-3A,2016-07-01,-9.05
+Merowe,1456,Sentinel-3A,2016-08-01,-9.94
+Merowe,1456,Sentinel-3A,2016-09-01,-4.11
+Merowe,1456,Sentinel-3A,2016-10-01,-0.07
+Merowe,1456,Sentinel-3A,2016-11-01,1.35
+Merowe,1456,Sentinel-3A,2016-12-01,1.0
+Merowe,1456,Sentinel-3A,2017-01-01,0.53
+Merowe,1456,Sentinel-3A,2017-02-01,0.0
+Merowe,1456,Sentinel-3A,2017-03-01,-1.28
+Merowe,1456,Sentinel-3A,2017-04-01,-1.66
+Merowe,1456,Sentinel-3A,2017-05-01,-2.63
+Merowe,1456,Sentinel-3A,2017-06-01,-5.09
+Merowe,1456,Sentinel-3A,2017-07-01,-8.34
+Merowe,1456,Sentinel-3A,2017-08-01,-7.53
+Merowe,1456,Sentinel-3A,2017-09-01,-0.39
+Merowe,1456,Sentinel-3A,2017-10-01,1.03
+Merowe,1456,Sentinel-3A,2017-11-01,1.08
+Merowe,1456,Sentinel-3A,2017-12-01,0.56
+Merowe,1456,Sentinel-3A,2018-01-01,0.59
+Merowe,1456,Sentinel-3A,2018-02-01,0.26
+Merowe,1456,Sentinel-3A,2018-03-01,-1.92
+Merowe,1456,Sentinel-3A,2018-04-01,-4.02
+Merowe,1456,Sentinel-3A,2018-05-01,-6.66
+Merowe,1456,Sentinel-3A,2018-06-01,-9.79
+Merowe,1456,Sentinel-3A,2018-07-01,-9.36
+Merowe,1456,Sentinel-3A,2018-08-01,-9.62
+Merowe,1456,Sentinel-3A,2018-09-01,-5.69
+Merowe,1456,Sentinel-3A,2018-10-01,-0.11
+Merowe,1456,Sentinel-3A,2018-11-01,-0.25
+Merowe,1456,Sentinel-3A,2018-12-01,0.52
+Merowe,1456,Sentinel-3A,2019-01-01,-0.72
+Merowe,1456,Sentinel-3A,2019-02-01,-2.4
+Merowe,1456,Sentinel-3A,2021-08-01,-5.3
+Merowe,1456,Sentinel-3A,2022-09-01,-3.56
+Merowe,1456,Sentinel-3A,2022-10-01,-0.43
+Merowe,1456,Sentinel-3A,2022-11-01,0.68
+Merowe,1456,Sentinel-3A,2022-12-01,0.98
+Merowe,1456,Sentinel-3A,2023-01-01,0.91
+Merowe,1456,Sentinel-3A,2023-02-01,0.96
+Merowe,1456,Sentinel-3A,2023-03-01,0.4
+Merowe,1456,Sentinel-3A,2023-04-01,-0.1
+Merowe,1456,Sentinel-3A,2023-05-01,-1.5
+Merowe,1456,Sentinel-3A,2023-06-01,-3.08
+Merowe,1456,Sentinel-3A,2023-07-01,-4.94
+Merowe,1456,Sentinel-3A,2023-08-01,-4.46
+Merowe,1456,Sentinel-3A,2023-10-01,0.28
+Merowe,1456,Sentinel-3A,2023-11-01,0.09
+Merowe,1456,Sentinel-3A,2023-12-01,0.34
+Merowe,1456,Sentinel-3A,2024-01-01,0.03
+Merowe,1456,Sentinel-3A,2024-02-01,0.84
+Merowe,1456,Sentinel-3A,2024-03-01,-0.48
+Merowe,1456,Sentinel-3A,2024-04-01,-1.48
+Merowe,1456,Sentinel-3A,2024-05-01,-2.16
+Merowe,1456,Sentinel-3A,2024-06-01,-4.11
+Merowe,1456,Sentinel-3A,2024-07-01,-5.71
+Merowe,1456,Sentinel-3A,2024-08-01,-2.43
+Merowe,1456,Sentinel-3A,2024-09-01,-4.02
+Merowe,1456,Sentinel-3A,2024-10-01,-1.09
+Merowe,1456,Sentinel-3A,2024-11-01,0.65
+Merowe,1456,Sentinel-3A,2024-12-01,0.37
+Merowe,1456,Sentinel-3A,2025-01-01,-0.27
+Merowe,1456,Sentinel-3A,2025-02-01,-0.37
+Merowe,1456,Sentinel-3A,2025-03-01,-0.15
+Merowe,1456,Sentinel-3A,2025-04-01,-0.39
+Merowe,1456,Sentinel-3A,2025-05-01,-1.62
+Merowe,1456,Sentinel-3A,2025-06-01,-3.5
+Merowe,1456,Sentinel-3A,2025-07-01,-5.14
+Merowe,1456,Sentinel-3A,2025-08-01,-3.57
+Merowe,1456,Sentinel-3A,2025-09-01,-3.16
+Merowe,1456,Sentinel-3A,2025-10-01,-1.54
+Merowe,1456,Sentinel-3A,2025-11-01,-0.71
+Merowe,1456,Sentinel-3A,2025-12-01,-0.72
+Merowe,1456,Sentinel-3A,2026-01-01,-1.08
+Merowe,1456,Sentinel-3A,2026-02-01,-1.3
+Merowe,1456,Sentinel-3A,2026-03-01,-2.2
+Merowe,1456,Sentinel-3A,2026-04-01,-2.25
+Merowe,1456,Sentinel-3A,2026-05-01,-3.59
+Merowe,1456,Sentinel-3A,2026-06-01,-4.67
+Merowe,1456,Sentinel-3A,2026-07-01,-3.91
+Merowe,1456,Sentinel-3A,2026-08-01,-2.74
+Merowe,1456,Sentinel-3A,2026-09-01,-1.24
+Merowe,1456,Sentinel-3A,2026-10-01,-0.21
+Merowe,1456,Sentinel-3A,2026-11-01,-1.17
 Mosul,1534,Jason (10-day),2002-01-01,2.2
 Mosul,1534,Jason (10-day),2002-02-01,4.03
 Mosul,1534,Jason (10-day),2002-03-01,6.65
@@ -520,6 +1292,100 @@ Mosul,1534,Jason (10-day),2026-08-01,9.76
 Mosul,1534,Jason (10-day),2026-09-01,7.57
 Mosul,1534,Jason (10-day),2026-10-01,5.32
 Mosul,1534,Jason (10-day),2026-11-01,5.72
+Mosul,101534,Sentinel-3B,2018-12-01,5.42
+Mosul,101534,Sentinel-3B,2019-01-01,15.67
+Mosul,101534,Sentinel-3B,2019-02-01,20.41
+Mosul,101534,Sentinel-3B,2019-03-01,20.5
+Mosul,101534,Sentinel-3B,2019-04-01,24.65
+Mosul,101534,Sentinel-3B,2019-05-01,23.62
+Mosul,101534,Sentinel-3B,2019-06-01,25.06
+Mosul,101534,Sentinel-3B,2019-07-01,23.44
+Mosul,101534,Sentinel-3B,2019-08-01,20.63
+Mosul,101534,Sentinel-3B,2019-09-01,17.65
+Mosul,101534,Sentinel-3B,2019-10-01,16.24
+Mosul,101534,Sentinel-3B,2019-11-01,14.47
+Mosul,101534,Sentinel-3B,2019-12-01,13.13
+Mosul,101534,Sentinel-3B,2020-01-01,12.67
+Mosul,101534,Sentinel-3B,2020-02-01,13.26
+Mosul,101534,Sentinel-3B,2020-03-01,14.37
+Mosul,101534,Sentinel-3B,2020-04-01,19.64
+Mosul,101534,Sentinel-3B,2020-05-01,21.03
+Mosul,101534,Sentinel-3B,2020-06-01,20.85
+Mosul,101534,Sentinel-3B,2020-07-01,20.9
+Mosul,101534,Sentinel-3B,2020-08-01,20.31
+Mosul,101534,Sentinel-3B,2020-09-01,20.23
+Mosul,101534,Sentinel-3B,2020-10-01,20.37
+Mosul,101534,Sentinel-3B,2020-11-01,19.93
+Mosul,101534,Sentinel-3B,2020-12-01,19.37
+Mosul,101534,Sentinel-3B,2021-01-01,18.76
+Mosul,101534,Sentinel-3B,2021-02-01,19.13
+Mosul,101534,Sentinel-3B,2021-03-01,20.02
+Mosul,101534,Sentinel-3B,2021-04-01,20.81
+Mosul,101534,Sentinel-3B,2021-05-01,20.59
+Mosul,101534,Sentinel-3B,2021-06-01,19.53
+Mosul,101534,Sentinel-3B,2021-07-01,18.69
+Mosul,101534,Sentinel-3B,2021-08-01,19.56
+Mosul,101534,Sentinel-3B,2021-09-01,18.82
+Mosul,101534,Sentinel-3B,2021-10-01,15.88
+Mosul,101534,Sentinel-3B,2021-11-01,13.0
+Mosul,101534,Sentinel-3B,2021-12-01,11.35
+Mosul,101534,Sentinel-3B,2022-01-01,10.49
+Mosul,101534,Sentinel-3B,2022-02-01,10.33
+Mosul,101534,Sentinel-3B,2022-03-01,10.62
+Mosul,101534,Sentinel-3B,2022-04-01,11.98
+Mosul,101534,Sentinel-3B,2022-05-01,13.25
+Mosul,101534,Sentinel-3B,2022-06-01,13.95
+Mosul,101534,Sentinel-3B,2022-07-01,12.45
+Mosul,101534,Sentinel-3B,2022-08-01,11.51
+Mosul,101534,Sentinel-3B,2022-09-01,10.71
+Mosul,101534,Sentinel-3B,2022-10-01,7.91
+Mosul,101534,Sentinel-3B,2022-11-01,4.27
+Mosul,101534,Sentinel-3B,2022-12-01,1.35
+Mosul,101534,Sentinel-3B,2023-01-01,-1.82
+Mosul,101534,Sentinel-3B,2023-02-01,-3.11
+Mosul,101534,Sentinel-3B,2023-03-01,-3.27
+Mosul,101534,Sentinel-3B,2023-04-01,1.81
+Mosul,101534,Sentinel-3B,2023-05-01,3.9
+Mosul,101534,Sentinel-3B,2023-06-01,4.55
+Mosul,101534,Sentinel-3B,2023-07-01,2.82
+Mosul,101534,Sentinel-3B,2023-08-01,0.0
+Mosul,101534,Sentinel-3B,2023-09-01,-0.52
+Mosul,101534,Sentinel-3B,2023-10-01,-5.35
+Mosul,101534,Sentinel-3B,2023-11-01,-9.88
+Mosul,101534,Sentinel-3B,2023-12-01,-8.8
+Mosul,101534,Sentinel-3B,2024-01-01,-0.15
+Mosul,101534,Sentinel-3B,2024-02-01,5.17
+Mosul,101534,Sentinel-3B,2024-03-01,8.45
+Mosul,101534,Sentinel-3B,2024-04-01,16.52
+Mosul,101534,Sentinel-3B,2024-05-01,23.23
+Mosul,101534,Sentinel-3B,2024-06-01,24.67
+Mosul,101534,Sentinel-3B,2024-07-01,23.63
+Mosul,101534,Sentinel-3B,2024-08-01,21.83
+Mosul,101534,Sentinel-3B,2024-09-01,19.38
+Mosul,101534,Sentinel-3B,2024-10-01,17.71
+Mosul,101534,Sentinel-3B,2024-11-01,15.18
+Mosul,101534,Sentinel-3B,2024-12-01,13.08
+Mosul,101534,Sentinel-3B,2025-01-01,10.06
+Mosul,101534,Sentinel-3B,2025-03-01,3.3
+Mosul,101534,Sentinel-3B,2025-04-01,1.54
+Mosul,101534,Sentinel-3B,2025-05-01,1.14
+Mosul,101534,Sentinel-3B,2025-06-01,-0.92
+Mosul,101534,Sentinel-3B,2025-07-01,-4.05
+Mosul,101534,Sentinel-3B,2025-08-01,-6.46
+Mosul,101534,Sentinel-3B,2025-09-01,-11.26
+Mosul,101534,Sentinel-3B,2025-10-01,-15.4
+Mosul,101534,Sentinel-3B,2025-11-01,-15.63
+Mosul,101534,Sentinel-3B,2025-12-01,-16.1
+Mosul,101534,Sentinel-3B,2026-01-01,-14.57
+Mosul,101534,Sentinel-3B,2026-02-01,-11.4
+Mosul,101534,Sentinel-3B,2026-03-01,2.71
+Mosul,101534,Sentinel-3B,2026-04-01,16.98
+Mosul,101534,Sentinel-3B,2026-05-01,19.68
+Mosul,101534,Sentinel-3B,2026-07-01,20.85
+Mosul,101534,Sentinel-3B,2026-08-01,19.59
+Mosul,101534,Sentinel-3B,2026-09-01,17.78
+Mosul,101534,Sentinel-3B,2026-10-01,16.22
+Mosul,101534,Sentinel-3B,2026-11-01,15.92
 Tharthar,269,Jason (10-day),2002-01-01,-4.14
 Tharthar,269,Jason (10-day),2002-02-01,-4.04
 Tharthar,269,Jason (10-day),2002-03-01,-4.13
@@ -817,869 +1683,3 @@ Tharthar,269,Jason (10-day),2026-08-01,0.28
 Tharthar,269,Jason (10-day),2026-09-01,0.24
 Tharthar,269,Jason (10-day),2026-10-01,0.07
 Tharthar,269,Jason (10-day),2026-11-01,0.23
-Karkheh,101577,Jason (10-day),2002-01-01,-11.19
-Karkheh,101577,Jason (10-day),2002-02-01,-4.28
-Karkheh,101577,Jason (10-day),2002-03-01,-3.35
-Karkheh,101577,Jason (10-day),2002-04-01,3.2
-Karkheh,101577,Jason (10-day),2002-06-01,17.02
-Karkheh,101577,Jason (10-day),2002-07-01,7.68
-Karkheh,101577,Jason (10-day),2002-08-01,11.19
-Karkheh,101577,Jason (10-day),2010-03-01,-1.05
-Karkheh,101577,Jason (10-day),2013-06-01,1.86
-Karkheh,101577,Jason (10-day),2013-07-01,0.0
-Karkheh,101577,Jason (10-day),2013-09-01,-5.36
-Karkheh,101577,Jason (10-day),2014-09-01,-5.52
-Karkheh,101577,Jason (10-day),2014-11-01,-7.27
-Karkheh,101577,Jason (10-day),2015-05-01,-9.27
-Karkheh,101577,Jason (10-day),2015-07-01,-10.04
-Karkheh,101577,Jason (10-day),2023-05-01,4.78
-Karkheh,101577,Jason (10-day),2023-06-01,5.13
-Karkheh,101577,Jason (10-day),2023-07-01,5.45
-Karkheh,101577,Jason (10-day),2023-08-01,3.92
-Karkheh,101577,Jason (10-day),2023-09-01,1.96
-Karkheh,101577,Jason (10-day),2023-10-01,-0.58
-Karkheh,101577,Jason (10-day),2023-11-01,-2.28
-Karkheh,101577,Jason (10-day),2023-12-01,-2.65
-Karkheh,101577,Jason (10-day),2024-01-01,-4.84
-Karkheh,101577,Jason (10-day),2024-02-01,-5.41
-Karkheh,101577,Jason (10-day),2024-03-01,-3.08
-Karkheh,101577,Jason (10-day),2024-04-01,4.56
-Karkheh,101577,Jason (10-day),2024-05-01,10.99
-Karkheh,101577,Jason (10-day),2024-06-01,13.13
-Karkheh,101577,Jason (10-day),2024-07-01,12.94
-Karkheh,101577,Jason (10-day),2024-08-01,12.95
-Karkheh,101577,Jason (10-day),2024-09-01,10.68
-Karkheh,101577,Jason (10-day),2024-10-01,8.21
-Karkheh,101577,Jason (10-day),2024-11-01,5.87
-Karkheh,101577,Jason (10-day),2024-12-01,3.61
-Karkheh,101577,Jason (10-day),2025-01-01,1.64
-Karkheh,101577,Jason (10-day),2025-02-01,-1.06
-Karkheh,101577,Jason (10-day),2025-03-01,-2.01
-Karkheh,101577,Jason (10-day),2025-04-01,-3.34
-Karkheh,101577,Jason (10-day),2025-05-01,-3.42
-Karkheh,101577,Jason (10-day),2025-06-01,-5.15
-Karkheh,101577,Jason (10-day),2025-07-01,-4.84
-Karkheh,101577,Jason (10-day),2025-08-01,-2.57
-Karkheh,101577,Jason (10-day),2025-09-01,-4.51
-Karkheh,101577,Jason (10-day),2025-10-01,-6.08
-Karkheh,101577,Jason (10-day),2025-11-01,-8.95
-Karkheh,101577,Jason (10-day),2025-12-01,-10.94
-Karkheh,101577,Jason (10-day),2026-01-01,-11.85
-Karkheh,101577,Jason (10-day),2026-02-01,-12.06
-Karkheh,101577,Jason (10-day),2026-03-01,-5.31
-Karkheh,101577,Jason (10-day),2026-04-01,6.0
-Karkheh,101577,Jason (10-day),2026-05-01,8.86
-Karkheh,101577,Jason (10-day),2026-06-01,10.08
-Karkheh,101577,Jason (10-day),2026-07-01,10.33
-Karkheh,101577,Jason (10-day),2026-08-01,10.89
-Karkheh,101577,Jason (10-day),2026-09-01,9.7
-Karkheh,101577,Jason (10-day),2026-10-01,7.24
-Karkheh,101577,Jason (10-day),2026-11-01,5.28
-Lake Assad (Tabqa),527,Sentinel-3A,2016-03-01,2.95
-Lake Assad (Tabqa),527,Sentinel-3A,2016-04-01,3.06
-Lake Assad (Tabqa),527,Sentinel-3A,2016-05-01,2.64
-Lake Assad (Tabqa),527,Sentinel-3A,2016-06-01,2.74
-Lake Assad (Tabqa),527,Sentinel-3A,2016-07-01,2.71
-Lake Assad (Tabqa),527,Sentinel-3A,2016-08-01,3.06
-Lake Assad (Tabqa),527,Sentinel-3A,2016-09-01,2.69
-Lake Assad (Tabqa),527,Sentinel-3A,2016-10-01,2.71
-Lake Assad (Tabqa),527,Sentinel-3A,2016-11-01,2.73
-Lake Assad (Tabqa),527,Sentinel-3A,2016-12-01,2.24
-Lake Assad (Tabqa),527,Sentinel-3A,2017-01-01,3.66
-Lake Assad (Tabqa),527,Sentinel-3A,2017-02-01,3.73
-Lake Assad (Tabqa),527,Sentinel-3A,2017-03-01,2.55
-Lake Assad (Tabqa),527,Sentinel-3A,2017-04-01,3.31
-Lake Assad (Tabqa),527,Sentinel-3A,2017-05-01,3.87
-Lake Assad (Tabqa),527,Sentinel-3A,2017-06-01,3.22
-Lake Assad (Tabqa),527,Sentinel-3A,2017-07-01,2.85
-Lake Assad (Tabqa),527,Sentinel-3A,2017-08-01,2.67
-Lake Assad (Tabqa),527,Sentinel-3A,2017-09-01,2.66
-Lake Assad (Tabqa),527,Sentinel-3A,2017-10-01,2.63
-Lake Assad (Tabqa),527,Sentinel-3A,2017-11-01,2.34
-Lake Assad (Tabqa),527,Sentinel-3A,2017-12-01,2.14
-Lake Assad (Tabqa),527,Sentinel-3A,2018-01-01,2.39
-Lake Assad (Tabqa),527,Sentinel-3A,2018-02-01,1.52
-Lake Assad (Tabqa),527,Sentinel-3A,2018-03-01,1.22
-Lake Assad (Tabqa),527,Sentinel-3A,2018-04-01,0.79
-Lake Assad (Tabqa),527,Sentinel-3A,2018-05-01,0.61
-Lake Assad (Tabqa),527,Sentinel-3A,2018-06-01,0.81
-Lake Assad (Tabqa),527,Sentinel-3A,2018-07-01,0.17
-Lake Assad (Tabqa),527,Sentinel-3A,2018-08-01,0.39
-Lake Assad (Tabqa),527,Sentinel-3A,2018-09-01,0.11
-Lake Assad (Tabqa),527,Sentinel-3A,2018-10-01,-0.18
-Lake Assad (Tabqa),527,Sentinel-3A,2018-11-01,-0.01
-Lake Assad (Tabqa),527,Sentinel-3A,2018-12-01,0.86
-Lake Assad (Tabqa),527,Sentinel-3A,2019-01-01,2.32
-Lake Assad (Tabqa),527,Sentinel-3A,2019-02-01,3.12
-Lake Assad (Tabqa),527,Sentinel-3A,2019-03-01,3.21
-Lake Assad (Tabqa),527,Sentinel-3A,2019-04-01,3.78
-Lake Assad (Tabqa),527,Sentinel-3A,2019-05-01,3.69
-Lake Assad (Tabqa),527,Sentinel-3A,2019-06-01,3.94
-Lake Assad (Tabqa),527,Sentinel-3A,2019-07-01,3.99
-Lake Assad (Tabqa),527,Sentinel-3A,2019-08-01,4.06
-Lake Assad (Tabqa),527,Sentinel-3A,2019-09-01,4.07
-Lake Assad (Tabqa),527,Sentinel-3A,2019-10-01,3.77
-Lake Assad (Tabqa),527,Sentinel-3A,2019-11-01,3.93
-Lake Assad (Tabqa),527,Sentinel-3A,2019-12-01,3.66
-Lake Assad (Tabqa),527,Sentinel-3A,2020-01-01,3.41
-Lake Assad (Tabqa),527,Sentinel-3A,2020-02-01,3.58
-Lake Assad (Tabqa),527,Sentinel-3A,2020-03-01,3.92
-Lake Assad (Tabqa),527,Sentinel-3A,2020-04-01,3.41
-Lake Assad (Tabqa),527,Sentinel-3A,2020-05-01,2.72
-Lake Assad (Tabqa),527,Sentinel-3A,2020-06-01,1.55
-Lake Assad (Tabqa),527,Sentinel-3A,2020-07-01,1.83
-Lake Assad (Tabqa),527,Sentinel-3A,2020-08-01,2.29
-Lake Assad (Tabqa),527,Sentinel-3A,2020-09-01,3.07
-Lake Assad (Tabqa),527,Sentinel-3A,2020-10-01,3.58
-Lake Assad (Tabqa),527,Sentinel-3A,2020-11-01,3.07
-Lake Assad (Tabqa),527,Sentinel-3A,2020-12-01,2.59
-Lake Assad (Tabqa),527,Sentinel-3A,2021-01-01,2.35
-Lake Assad (Tabqa),527,Sentinel-3A,2021-02-01,1.83
-Lake Assad (Tabqa),527,Sentinel-3A,2021-03-01,0.48
-Lake Assad (Tabqa),527,Sentinel-3A,2021-04-01,-0.79
-Lake Assad (Tabqa),527,Sentinel-3A,2021-05-01,-1.36
-Lake Assad (Tabqa),527,Sentinel-3A,2021-06-01,-1.48
-Lake Assad (Tabqa),527,Sentinel-3A,2021-07-01,-1.32
-Lake Assad (Tabqa),527,Sentinel-3A,2021-08-01,-1.63
-Lake Assad (Tabqa),527,Sentinel-3A,2021-09-01,-1.99
-Lake Assad (Tabqa),527,Sentinel-3A,2021-10-01,-2.37
-Lake Assad (Tabqa),527,Sentinel-3A,2021-11-01,-2.14
-Lake Assad (Tabqa),527,Sentinel-3A,2021-12-01,-1.45
-Lake Assad (Tabqa),527,Sentinel-3A,2022-01-01,0.0
-Lake Assad (Tabqa),527,Sentinel-3A,2022-02-01,1.18
-Lake Assad (Tabqa),527,Sentinel-3A,2022-03-01,2.04
-Lake Assad (Tabqa),527,Sentinel-3A,2022-04-01,2.9
-Lake Assad (Tabqa),527,Sentinel-3A,2022-05-01,2.59
-Lake Assad (Tabqa),527,Sentinel-3A,2022-06-01,1.87
-Lake Assad (Tabqa),527,Sentinel-3A,2022-07-01,1.24
-Lake Assad (Tabqa),527,Sentinel-3A,2022-08-01,0.48
-Lake Assad (Tabqa),527,Sentinel-3A,2022-09-01,-0.17
-Lake Assad (Tabqa),527,Sentinel-3A,2022-10-01,-0.92
-Lake Assad (Tabqa),527,Sentinel-3A,2022-11-01,-1.13
-Lake Assad (Tabqa),527,Sentinel-3A,2022-12-01,-1.24
-Lake Assad (Tabqa),527,Sentinel-3A,2023-01-01,-0.66
-Lake Assad (Tabqa),527,Sentinel-3A,2023-02-01,-0.41
-Lake Assad (Tabqa),527,Sentinel-3A,2023-03-01,-0.7
-Lake Assad (Tabqa),527,Sentinel-3A,2023-04-01,-0.79
-Lake Assad (Tabqa),527,Sentinel-3A,2023-05-01,-1.08
-Lake Assad (Tabqa),527,Sentinel-3A,2023-06-01,-1.11
-Lake Assad (Tabqa),527,Sentinel-3A,2023-07-01,-1.37
-Lake Assad (Tabqa),527,Sentinel-3A,2023-08-01,-1.78
-Lake Assad (Tabqa),527,Sentinel-3A,2023-09-01,-2.07
-Lake Assad (Tabqa),527,Sentinel-3A,2023-10-01,-2.18
-Lake Assad (Tabqa),527,Sentinel-3A,2023-11-01,-1.73
-Lake Assad (Tabqa),527,Sentinel-3A,2023-12-01,-1.34
-Lake Assad (Tabqa),527,Sentinel-3A,2024-01-01,0.41
-Lake Assad (Tabqa),527,Sentinel-3A,2024-02-01,3.26
-Lake Assad (Tabqa),527,Sentinel-3A,2024-03-01,3.81
-Lake Assad (Tabqa),527,Sentinel-3A,2024-04-01,3.51
-Lake Assad (Tabqa),527,Sentinel-3A,2024-05-01,2.97
-Lake Assad (Tabqa),527,Sentinel-3A,2024-06-01,2.46
-Lake Assad (Tabqa),527,Sentinel-3A,2024-07-01,2.3
-Lake Assad (Tabqa),527,Sentinel-3A,2024-08-01,1.89
-Lake Assad (Tabqa),527,Sentinel-3A,2024-09-01,1.39
-Lake Assad (Tabqa),527,Sentinel-3A,2024-10-01,0.97
-Lake Assad (Tabqa),527,Sentinel-3A,2024-11-01,0.74
-Lake Assad (Tabqa),527,Sentinel-3A,2024-12-01,1.75
-Lake Assad (Tabqa),527,Sentinel-3A,2025-01-01,0.99
-Lake Assad (Tabqa),527,Sentinel-3A,2025-02-01,0.53
-Lake Assad (Tabqa),527,Sentinel-3A,2025-03-01,-0.15
-Lake Assad (Tabqa),527,Sentinel-3A,2025-04-01,-1.17
-Lake Assad (Tabqa),527,Sentinel-3A,2025-05-01,-1.89
-Lake Assad (Tabqa),527,Sentinel-3A,2025-06-01,-2.32
-Lake Assad (Tabqa),527,Sentinel-3A,2025-07-01,-2.87
-Lake Assad (Tabqa),527,Sentinel-3A,2025-08-01,-3.11
-Lake Assad (Tabqa),527,Sentinel-3A,2025-09-01,-3.72
-Lake Assad (Tabqa),527,Sentinel-3A,2025-10-01,-3.7
-Lake Assad (Tabqa),527,Sentinel-3A,2025-11-01,-3.42
-Lake Assad (Tabqa),527,Sentinel-3A,2025-12-01,-3.16
-Lake Assad (Tabqa),527,Sentinel-3A,2026-01-01,-2.62
-Lake Assad (Tabqa),527,Sentinel-3A,2026-02-01,-2.73
-Lake Assad (Tabqa),527,Sentinel-3A,2026-03-01,-1.08
-Lake Assad (Tabqa),527,Sentinel-3A,2026-04-01,1.39
-Lake Assad (Tabqa),527,Sentinel-3A,2026-05-01,3.57
-Lake Assad (Tabqa),527,Sentinel-3A,2026-06-01,3.34
-Lake Assad (Tabqa),527,Sentinel-3A,2026-07-01,2.9
-Lake Assad (Tabqa),527,Sentinel-3A,2026-08-01,3.25
-Lake Assad (Tabqa),527,Sentinel-3A,2026-09-01,3.18
-Lake Assad (Tabqa),527,Sentinel-3A,2026-10-01,2.13
-Lake Assad (Tabqa),527,Sentinel-3A,2026-11-01,1.71
-Merowe,1456,Sentinel-3A,2016-03-01,-0.6
-Merowe,1456,Sentinel-3A,2016-04-01,-3.91
-Merowe,1456,Sentinel-3A,2016-05-01,-7.33
-Merowe,1456,Sentinel-3A,2016-06-01,-8.21
-Merowe,1456,Sentinel-3A,2016-07-01,-9.05
-Merowe,1456,Sentinel-3A,2016-08-01,-9.94
-Merowe,1456,Sentinel-3A,2016-09-01,-4.11
-Merowe,1456,Sentinel-3A,2016-10-01,-0.07
-Merowe,1456,Sentinel-3A,2016-11-01,1.35
-Merowe,1456,Sentinel-3A,2016-12-01,1.0
-Merowe,1456,Sentinel-3A,2017-01-01,0.53
-Merowe,1456,Sentinel-3A,2017-02-01,0.0
-Merowe,1456,Sentinel-3A,2017-03-01,-1.28
-Merowe,1456,Sentinel-3A,2017-04-01,-1.66
-Merowe,1456,Sentinel-3A,2017-05-01,-2.63
-Merowe,1456,Sentinel-3A,2017-06-01,-5.09
-Merowe,1456,Sentinel-3A,2017-07-01,-8.34
-Merowe,1456,Sentinel-3A,2017-08-01,-7.53
-Merowe,1456,Sentinel-3A,2017-09-01,-0.39
-Merowe,1456,Sentinel-3A,2017-10-01,1.03
-Merowe,1456,Sentinel-3A,2017-11-01,1.08
-Merowe,1456,Sentinel-3A,2017-12-01,0.56
-Merowe,1456,Sentinel-3A,2018-01-01,0.59
-Merowe,1456,Sentinel-3A,2018-02-01,0.26
-Merowe,1456,Sentinel-3A,2018-03-01,-1.92
-Merowe,1456,Sentinel-3A,2018-04-01,-4.02
-Merowe,1456,Sentinel-3A,2018-05-01,-6.66
-Merowe,1456,Sentinel-3A,2018-06-01,-9.79
-Merowe,1456,Sentinel-3A,2018-07-01,-9.36
-Merowe,1456,Sentinel-3A,2018-08-01,-9.62
-Merowe,1456,Sentinel-3A,2018-09-01,-5.69
-Merowe,1456,Sentinel-3A,2018-10-01,-0.11
-Merowe,1456,Sentinel-3A,2018-11-01,-0.25
-Merowe,1456,Sentinel-3A,2018-12-01,0.52
-Merowe,1456,Sentinel-3A,2019-01-01,-0.72
-Merowe,1456,Sentinel-3A,2019-02-01,-2.4
-Merowe,1456,Sentinel-3A,2021-08-01,-5.3
-Merowe,1456,Sentinel-3A,2022-09-01,-3.56
-Merowe,1456,Sentinel-3A,2022-10-01,-0.43
-Merowe,1456,Sentinel-3A,2022-11-01,0.68
-Merowe,1456,Sentinel-3A,2022-12-01,0.98
-Merowe,1456,Sentinel-3A,2023-01-01,0.91
-Merowe,1456,Sentinel-3A,2023-02-01,0.96
-Merowe,1456,Sentinel-3A,2023-03-01,0.4
-Merowe,1456,Sentinel-3A,2023-04-01,-0.1
-Merowe,1456,Sentinel-3A,2023-05-01,-1.5
-Merowe,1456,Sentinel-3A,2023-06-01,-3.08
-Merowe,1456,Sentinel-3A,2023-07-01,-4.94
-Merowe,1456,Sentinel-3A,2023-08-01,-4.46
-Merowe,1456,Sentinel-3A,2023-10-01,0.28
-Merowe,1456,Sentinel-3A,2023-11-01,0.09
-Merowe,1456,Sentinel-3A,2023-12-01,0.34
-Merowe,1456,Sentinel-3A,2024-01-01,0.03
-Merowe,1456,Sentinel-3A,2024-02-01,0.84
-Merowe,1456,Sentinel-3A,2024-03-01,-0.48
-Merowe,1456,Sentinel-3A,2024-04-01,-1.48
-Merowe,1456,Sentinel-3A,2024-05-01,-2.16
-Merowe,1456,Sentinel-3A,2024-06-01,-4.11
-Merowe,1456,Sentinel-3A,2024-07-01,-5.71
-Merowe,1456,Sentinel-3A,2024-08-01,-2.43
-Merowe,1456,Sentinel-3A,2024-09-01,-4.02
-Merowe,1456,Sentinel-3A,2024-10-01,-1.09
-Merowe,1456,Sentinel-3A,2024-11-01,0.65
-Merowe,1456,Sentinel-3A,2024-12-01,0.37
-Merowe,1456,Sentinel-3A,2025-01-01,-0.27
-Merowe,1456,Sentinel-3A,2025-02-01,-0.37
-Merowe,1456,Sentinel-3A,2025-03-01,-0.15
-Merowe,1456,Sentinel-3A,2025-04-01,-0.39
-Merowe,1456,Sentinel-3A,2025-05-01,-1.62
-Merowe,1456,Sentinel-3A,2025-06-01,-3.5
-Merowe,1456,Sentinel-3A,2025-07-01,-5.14
-Merowe,1456,Sentinel-3A,2025-08-01,-3.57
-Merowe,1456,Sentinel-3A,2025-09-01,-3.16
-Merowe,1456,Sentinel-3A,2025-10-01,-1.54
-Merowe,1456,Sentinel-3A,2025-11-01,-0.71
-Merowe,1456,Sentinel-3A,2025-12-01,-0.72
-Merowe,1456,Sentinel-3A,2026-01-01,-1.08
-Merowe,1456,Sentinel-3A,2026-02-01,-1.3
-Merowe,1456,Sentinel-3A,2026-03-01,-2.2
-Merowe,1456,Sentinel-3A,2026-04-01,-2.25
-Merowe,1456,Sentinel-3A,2026-05-01,-3.59
-Merowe,1456,Sentinel-3A,2026-06-01,-4.67
-Merowe,1456,Sentinel-3A,2026-07-01,-3.91
-Merowe,1456,Sentinel-3A,2026-08-01,-2.74
-Merowe,1456,Sentinel-3A,2026-09-01,-1.24
-Merowe,1456,Sentinel-3A,2026-10-01,-0.21
-Merowe,1456,Sentinel-3A,2026-11-01,-1.17
-Haditha (Qadisiyah),1457,Sentinel-3B,2018-12-01,-22.7
-Haditha (Qadisiyah),1457,Sentinel-3B,2019-01-01,-21.76
-Haditha (Qadisiyah),1457,Sentinel-3B,2019-02-01,-19.76
-Haditha (Qadisiyah),1457,Sentinel-3B,2019-03-01,-17.31
-Haditha (Qadisiyah),1457,Sentinel-3B,2019-04-01,-11.76
-Haditha (Qadisiyah),1457,Sentinel-3B,2019-05-01,-6.88
-Haditha (Qadisiyah),1457,Sentinel-3B,2019-06-01,-4.88
-Haditha (Qadisiyah),1457,Sentinel-3B,2019-07-01,-2.57
-Haditha (Qadisiyah),1457,Sentinel-3B,2019-08-01,-1.14
-Haditha (Qadisiyah),1457,Sentinel-3B,2019-09-01,-0.23
-Haditha (Qadisiyah),1457,Sentinel-3B,2019-10-01,-0.17
-Haditha (Qadisiyah),1457,Sentinel-3B,2019-12-01,0.0
-Haditha (Qadisiyah),1457,Sentinel-3B,2020-01-01,-0.32
-Haditha (Qadisiyah),1457,Sentinel-3B,2020-02-01,0.03
-Haditha (Qadisiyah),1457,Sentinel-3B,2020-03-01,-0.11
-Haditha (Qadisiyah),1457,Sentinel-3B,2020-04-01,0.07
-Haditha (Qadisiyah),1457,Sentinel-3B,2020-05-01,0.61
-Haditha (Qadisiyah),1457,Sentinel-3B,2020-06-01,0.72
-Haditha (Qadisiyah),1457,Sentinel-3B,2020-07-01,0.13
-Haditha (Qadisiyah),1457,Sentinel-3B,2020-08-01,-0.86
-Haditha (Qadisiyah),1457,Sentinel-3B,2020-09-01,-1.09
-Haditha (Qadisiyah),1457,Sentinel-3B,2020-10-01,-0.12
-Haditha (Qadisiyah),1457,Sentinel-3B,2020-11-01,0.61
-Haditha (Qadisiyah),1457,Sentinel-3B,2020-12-01,0.64
-Haditha (Qadisiyah),1457,Sentinel-3B,2021-01-01,0.68
-Haditha (Qadisiyah),1457,Sentinel-3B,2021-02-01,0.91
-Haditha (Qadisiyah),1457,Sentinel-3B,2021-03-01,0.75
-Haditha (Qadisiyah),1457,Sentinel-3B,2021-04-01,1.07
-Haditha (Qadisiyah),1457,Sentinel-3B,2021-05-01,0.31
-Haditha (Qadisiyah),1457,Sentinel-3B,2021-06-01,-1.29
-Haditha (Qadisiyah),1457,Sentinel-3B,2021-07-01,-1.99
-Haditha (Qadisiyah),1457,Sentinel-3B,2021-08-01,-3.48
-Haditha (Qadisiyah),1457,Sentinel-3B,2021-09-01,-6.13
-Haditha (Qadisiyah),1457,Sentinel-3B,2021-10-01,-5.75
-Haditha (Qadisiyah),1457,Sentinel-3B,2021-11-01,-7.35
-Haditha (Qadisiyah),1457,Sentinel-3B,2021-12-01,-9.15
-Haditha (Qadisiyah),1457,Sentinel-3B,2022-01-01,-9.97
-Haditha (Qadisiyah),1457,Sentinel-3B,2022-02-01,-10.66
-Haditha (Qadisiyah),1457,Sentinel-3B,2022-03-01,-12.22
-Haditha (Qadisiyah),1457,Sentinel-3B,2022-04-01,-13.19
-Haditha (Qadisiyah),1457,Sentinel-3B,2022-05-01,-14.11
-Haditha (Qadisiyah),1457,Sentinel-3B,2022-06-01,-13.7
-Haditha (Qadisiyah),1457,Sentinel-3B,2022-07-01,-14.53
-Haditha (Qadisiyah),1457,Sentinel-3B,2022-08-01,-16.46
-Haditha (Qadisiyah),1457,Sentinel-3B,2022-09-01,-17.78
-Haditha (Qadisiyah),1457,Sentinel-3B,2022-10-01,-18.45
-Haditha (Qadisiyah),1457,Sentinel-3B,2022-11-01,-19.42
-Haditha (Qadisiyah),1457,Sentinel-3B,2022-12-01,-20.16
-Haditha (Qadisiyah),1457,Sentinel-3B,2023-01-01,-20.68
-Haditha (Qadisiyah),1457,Sentinel-3B,2023-02-01,-21.03
-Haditha (Qadisiyah),1457,Sentinel-3B,2023-03-01,-23.46
-Haditha (Qadisiyah),1457,Sentinel-3B,2023-04-01,-23.43
-Haditha (Qadisiyah),1457,Sentinel-3B,2023-05-01,-23.53
-Haditha (Qadisiyah),1457,Sentinel-3B,2023-06-01,-23.39
-Haditha (Qadisiyah),1457,Sentinel-3B,2023-07-01,-24.36
-Haditha (Qadisiyah),1457,Sentinel-3B,2023-08-01,-25.22
-Haditha (Qadisiyah),1457,Sentinel-3B,2023-09-01,-25.95
-Haditha (Qadisiyah),1457,Sentinel-3B,2023-10-01,-25.51
-Haditha (Qadisiyah),1457,Sentinel-3B,2023-11-01,-26.0
-Haditha (Qadisiyah),1457,Sentinel-3B,2023-12-01,-26.33
-Haditha (Qadisiyah),1457,Sentinel-3B,2024-01-01,-26.05
-Haditha (Qadisiyah),1457,Sentinel-3B,2024-02-01,-25.42
-Haditha (Qadisiyah),1457,Sentinel-3B,2024-03-01,-20.73
-Haditha (Qadisiyah),1457,Sentinel-3B,2024-04-01,-19.43
-Haditha (Qadisiyah),1457,Sentinel-3B,2024-05-01,-18.14
-Haditha (Qadisiyah),1457,Sentinel-3B,2024-06-01,-17.08
-Haditha (Qadisiyah),1457,Sentinel-3B,2024-07-01,-19.32
-Haditha (Qadisiyah),1457,Sentinel-3B,2024-08-01,-21.54
-Haditha (Qadisiyah),1457,Sentinel-3B,2024-09-01,-22.14
-Haditha (Qadisiyah),1457,Sentinel-3B,2024-10-01,-22.09
-Haditha (Qadisiyah),1457,Sentinel-3B,2024-11-01,-20.6
-Haditha (Qadisiyah),1457,Sentinel-3B,2024-12-01,-20.91
-Haditha (Qadisiyah),1457,Sentinel-3B,2025-01-01,-19.61
-Haditha (Qadisiyah),1457,Sentinel-3B,2025-02-01,-17.23
-Haditha (Qadisiyah),1457,Sentinel-3B,2025-03-01,-14.7
-Haditha (Qadisiyah),1457,Sentinel-3B,2025-04-01,-13.52
-Haditha (Qadisiyah),1457,Sentinel-3B,2025-05-01,-13.09
-Haditha (Qadisiyah),1457,Sentinel-3B,2025-06-01,-14.16
-Haditha (Qadisiyah),1457,Sentinel-3B,2025-07-01,-15.47
-Haditha (Qadisiyah),1457,Sentinel-3B,2025-08-01,-17.68
-Haditha (Qadisiyah),1457,Sentinel-3B,2025-09-01,-19.87
-Haditha (Qadisiyah),1457,Sentinel-3B,2025-10-01,-22.56
-Haditha (Qadisiyah),1457,Sentinel-3B,2025-11-01,-26.78
-Haditha (Qadisiyah),1457,Sentinel-3B,2025-12-01,-27.55
-Haditha (Qadisiyah),1457,Sentinel-3B,2026-01-01,-26.19
-Haditha (Qadisiyah),1457,Sentinel-3B,2026-02-01,-25.38
-Haditha (Qadisiyah),1457,Sentinel-3B,2026-03-01,-24.69
-Haditha (Qadisiyah),1457,Sentinel-3B,2026-04-01,-20.74
-Haditha (Qadisiyah),1457,Sentinel-3B,2026-05-01,-17.56
-Haditha (Qadisiyah),1457,Sentinel-3B,2026-06-01,-12.84
-Haditha (Qadisiyah),1457,Sentinel-3B,2026-07-01,-7.6
-Haditha (Qadisiyah),1457,Sentinel-3B,2026-08-01,-8.27
-Haditha (Qadisiyah),1457,Sentinel-3B,2026-09-01,-4.32
-Haditha (Qadisiyah),1457,Sentinel-3B,2026-10-01,-2.35
-Haditha (Qadisiyah),1457,Sentinel-3B,2026-11-01,-2.33
-Darbandikhan,1579,Sentinel-3B,2018-12-01,-15.15
-Darbandikhan,1579,Sentinel-3B,2019-01-01,-11.93
-Darbandikhan,1579,Sentinel-3B,2019-02-01,-6.34
-Darbandikhan,1579,Sentinel-3B,2019-09-01,-7.28
-Darbandikhan,1579,Sentinel-3B,2019-10-01,-6.97
-Darbandikhan,1579,Sentinel-3B,2019-11-01,-6.6
-Darbandikhan,1579,Sentinel-3B,2019-12-01,-7.78
-Darbandikhan,1579,Sentinel-3B,2020-01-01,-9.06
-Darbandikhan,1579,Sentinel-3B,2020-02-01,-9.41
-Darbandikhan,1579,Sentinel-3B,2020-03-01,-5.89
-Darbandikhan,1579,Sentinel-3B,2020-06-01,0.0
-Darbandikhan,1579,Sentinel-3B,2020-09-01,-6.09
-Darbandikhan,1579,Sentinel-3B,2020-10-01,-8.03
-Darbandikhan,1579,Sentinel-3B,2020-11-01,-9.94
-Darbandikhan,1579,Sentinel-3B,2020-12-01,-10.29
-Darbandikhan,1579,Sentinel-3B,2021-01-01,-10.07
-Darbandikhan,1579,Sentinel-3B,2021-02-01,-9.11
-Darbandikhan,1579,Sentinel-3B,2021-03-01,-8.62
-Darbandikhan,1579,Sentinel-3B,2021-04-01,-9.15
-Darbandikhan,1579,Sentinel-3B,2021-05-01,-9.96
-Darbandikhan,1579,Sentinel-3B,2021-06-01,-10.47
-Darbandikhan,1579,Sentinel-3B,2021-07-01,-11.84
-Darbandikhan,1579,Sentinel-3B,2021-08-01,-12.53
-Darbandikhan,1579,Sentinel-3B,2021-10-01,-16.45
-Darbandikhan,1579,Sentinel-3B,2021-11-01,-17.53
-Darbandikhan,1579,Sentinel-3B,2021-12-01,-18.03
-Darbandikhan,1579,Sentinel-3B,2022-01-01,-17.15
-Darbandikhan,1579,Sentinel-3B,2022-09-01,-12.85
-Darbandikhan,1579,Sentinel-3B,2022-10-01,-14.9
-Darbandikhan,1579,Sentinel-3B,2022-11-01,-16.37
-Darbandikhan,1579,Sentinel-3B,2022-12-01,-16.73
-Darbandikhan,1579,Sentinel-3B,2023-01-01,-15.9
-Darbandikhan,1579,Sentinel-3B,2023-02-01,-13.45
-Darbandikhan,1579,Sentinel-3B,2023-03-01,-8.69
-Darbandikhan,1579,Sentinel-3B,2023-04-01,-1.89
-Darbandikhan,1579,Sentinel-3B,2023-05-01,1.34
-Darbandikhan,1579,Sentinel-3B,2023-06-01,2.17
-Darbandikhan,1579,Sentinel-3B,2023-07-01,0.75
-Darbandikhan,1579,Sentinel-3B,2023-08-01,0.98
-Darbandikhan,1579,Sentinel-3B,2023-09-01,-1.89
-Darbandikhan,1579,Sentinel-3B,2023-10-01,-5.06
-Darbandikhan,1579,Sentinel-3B,2023-11-01,-6.9
-Darbandikhan,1579,Sentinel-3B,2023-12-01,-7.22
-Darbandikhan,1579,Sentinel-3B,2024-01-01,-7.08
-Darbandikhan,1579,Sentinel-3B,2024-02-01,-2.48
-Darbandikhan,1579,Sentinel-3B,2024-03-01,4.25
-Darbandikhan,1579,Sentinel-3B,2024-04-01,5.08
-Darbandikhan,1579,Sentinel-3B,2024-06-01,5.47
-Darbandikhan,1579,Sentinel-3B,2024-07-01,4.37
-Darbandikhan,1579,Sentinel-3B,2024-08-01,5.89
-Darbandikhan,1579,Sentinel-3B,2024-09-01,3.92
-Darbandikhan,1579,Sentinel-3B,2024-10-01,0.52
-Darbandikhan,1579,Sentinel-3B,2024-11-01,-0.65
-Darbandikhan,1579,Sentinel-3B,2024-12-01,-2.27
-Darbandikhan,1579,Sentinel-3B,2025-01-01,-2.8
-Darbandikhan,1579,Sentinel-3B,2025-02-01,-1.77
-Darbandikhan,1579,Sentinel-3B,2025-03-01,-0.33
-Darbandikhan,1579,Sentinel-3B,2025-04-01,-0.41
-Darbandikhan,1579,Sentinel-3B,2025-05-01,0.03
-Darbandikhan,1579,Sentinel-3B,2025-06-01,-0.8
-Darbandikhan,1579,Sentinel-3B,2025-07-01,-3.16
-Darbandikhan,1579,Sentinel-3B,2025-08-01,-5.12
-Darbandikhan,1579,Sentinel-3B,2025-09-01,-7.88
-Darbandikhan,1579,Sentinel-3B,2025-10-01,-8.88
-Darbandikhan,1579,Sentinel-3B,2025-11-01,-10.03
-Darbandikhan,1579,Sentinel-3B,2025-12-01,-7.28
-Darbandikhan,1579,Sentinel-3B,2026-01-01,-4.43
-Darbandikhan,1579,Sentinel-3B,2026-02-01,-0.6
-Darbandikhan,1579,Sentinel-3B,2026-03-01,4.8
-Darbandikhan,1579,Sentinel-3B,2026-05-01,-1.69
-Darbandikhan,1579,Sentinel-3B,2026-06-01,6.17
-Darbandikhan,1579,Sentinel-3B,2026-07-01,5.93
-Darbandikhan,1579,Sentinel-3B,2026-08-01,4.24
-Darbandikhan,1579,Sentinel-3B,2026-09-01,0.87
-Darbandikhan,1579,Sentinel-3B,2026-10-01,-0.8
-Darbandikhan,1579,Sentinel-3B,2026-11-01,-2.17
-Beni Haroun,6168,Sentinel-3B,2018-11-01,0.76
-Beni Haroun,6168,Sentinel-3B,2019-01-01,2.17
-Beni Haroun,6168,Sentinel-3B,2019-02-01,0.76
-Beni Haroun,6168,Sentinel-3B,2019-03-01,2.07
-Beni Haroun,6168,Sentinel-3B,2019-06-01,2.33
-Beni Haroun,6168,Sentinel-3B,2019-08-01,0.19
-Beni Haroun,6168,Sentinel-3B,2019-11-01,0.33
-Beni Haroun,6168,Sentinel-3B,2019-12-01,1.66
-Beni Haroun,6168,Sentinel-3B,2020-01-01,1.36
-Beni Haroun,6168,Sentinel-3B,2020-03-01,0.65
-Beni Haroun,6168,Sentinel-3B,2020-06-01,-0.64
-Beni Haroun,6168,Sentinel-3B,2020-07-01,-1.36
-Beni Haroun,6168,Sentinel-3B,2020-08-01,0.78
-Beni Haroun,6168,Sentinel-3B,2020-09-01,0.65
-Beni Haroun,6168,Sentinel-3B,2020-10-01,-0.24
-Beni Haroun,6168,Sentinel-3B,2020-11-01,-1.34
-Beni Haroun,6168,Sentinel-3B,2020-12-01,-0.81
-Beni Haroun,6168,Sentinel-3B,2021-01-01,2.72
-Beni Haroun,6168,Sentinel-3B,2021-03-01,1.31
-Beni Haroun,6168,Sentinel-3B,2021-04-01,1.29
-Beni Haroun,6168,Sentinel-3B,2021-05-01,-0.98
-Beni Haroun,6168,Sentinel-3B,2021-06-01,1.52
-Beni Haroun,6168,Sentinel-3B,2021-07-01,-0.07
-Beni Haroun,6168,Sentinel-3B,2021-08-01,-2.2
-Beni Haroun,6168,Sentinel-3B,2021-09-01,0.11
-Beni Haroun,6168,Sentinel-3B,2021-10-01,-0.77
-Beni Haroun,6168,Sentinel-3B,2021-11-01,-0.71
-Beni Haroun,6168,Sentinel-3B,2021-12-01,-0.6
-Beni Haroun,6168,Sentinel-3B,2022-01-01,-0.19
-Beni Haroun,6168,Sentinel-3B,2022-02-01,-3.08
-Beni Haroun,6168,Sentinel-3B,2022-03-01,-1.71
-Beni Haroun,6168,Sentinel-3B,2022-04-01,-0.64
-Beni Haroun,6168,Sentinel-3B,2022-05-01,-1.9
-Beni Haroun,6168,Sentinel-3B,2022-07-01,-2.79
-Beni Haroun,6168,Sentinel-3B,2022-08-01,-3.21
-Beni Haroun,6168,Sentinel-3B,2022-09-01,-4.22
-Beni Haroun,6168,Sentinel-3B,2022-10-01,-4.54
-Beni Haroun,6168,Sentinel-3B,2022-11-01,-5.09
-Beni Haroun,6168,Sentinel-3B,2022-12-01,-6.47
-Beni Haroun,6168,Sentinel-3B,2023-01-01,-5.22
-Beni Haroun,6168,Sentinel-3B,2023-02-01,-2.96
-Beni Haroun,6168,Sentinel-3B,2023-03-01,-3.58
-Beni Haroun,6168,Sentinel-3B,2023-04-01,-5.63
-Beni Haroun,6168,Sentinel-3B,2023-05-01,-4.78
-Beni Haroun,6168,Sentinel-3B,2023-06-01,-3.24
-Beni Haroun,6168,Sentinel-3B,2023-07-01,-1.49
-Beni Haroun,6168,Sentinel-3B,2023-09-01,-2.67
-Beni Haroun,6168,Sentinel-3B,2023-12-01,-1.59
-Beni Haroun,6168,Sentinel-3B,2024-01-01,-1.21
-Beni Haroun,6168,Sentinel-3B,2024-02-01,-0.2
-Beni Haroun,6168,Sentinel-3B,2024-03-01,2.01
-Beni Haroun,6168,Sentinel-3B,2024-04-01,0.82
-Beni Haroun,6168,Sentinel-3B,2024-05-01,0.82
-Beni Haroun,6168,Sentinel-3B,2024-06-01,-1.05
-Beni Haroun,6168,Sentinel-3B,2024-07-01,1.11
-Beni Haroun,6168,Sentinel-3B,2024-09-01,-0.97
-Beni Haroun,6168,Sentinel-3B,2024-10-01,-1.53
-Beni Haroun,6168,Sentinel-3B,2024-12-01,-3.11
-Beni Haroun,6168,Sentinel-3B,2025-01-01,-1.47
-Beni Haroun,6168,Sentinel-3B,2025-02-01,-2.98
-Beni Haroun,6168,Sentinel-3B,2025-03-01,-1.08
-Beni Haroun,6168,Sentinel-3B,2025-04-01,0.31
-Beni Haroun,6168,Sentinel-3B,2025-05-01,-0.2
-Beni Haroun,6168,Sentinel-3B,2025-06-01,0.18
-Beni Haroun,6168,Sentinel-3B,2025-07-01,-0.19
-Beni Haroun,6168,Sentinel-3B,2025-08-01,-0.85
-Beni Haroun,6168,Sentinel-3B,2025-09-01,-1.24
-Beni Haroun,6168,Sentinel-3B,2025-11-01,-3.57
-Beni Haroun,6168,Sentinel-3B,2025-12-01,-2.2
-Beni Haroun,6168,Sentinel-3B,2026-01-01,-0.56
-Beni Haroun,6168,Sentinel-3B,2026-02-01,1.32
-Beni Haroun,6168,Sentinel-3B,2026-03-01,-1.31
-Beni Haroun,6168,Sentinel-3B,2026-04-01,1.45
-Beni Haroun,6168,Sentinel-3B,2026-05-01,1.28
-Beni Haroun,6168,Sentinel-3B,2026-06-01,1.51
-Beni Haroun,6168,Sentinel-3B,2026-07-01,1.38
-Beni Haroun,6168,Sentinel-3B,2026-08-01,0.36
-Beni Haroun,6168,Sentinel-3B,2026-09-01,-1.35
-Beni Haroun,6168,Sentinel-3B,2026-10-01,-1.56
-Mosul,101534,Sentinel-3B,2018-12-01,5.42
-Mosul,101534,Sentinel-3B,2019-01-01,15.67
-Mosul,101534,Sentinel-3B,2019-02-01,20.41
-Mosul,101534,Sentinel-3B,2019-03-01,20.5
-Mosul,101534,Sentinel-3B,2019-04-01,24.65
-Mosul,101534,Sentinel-3B,2019-05-01,23.62
-Mosul,101534,Sentinel-3B,2019-06-01,25.06
-Mosul,101534,Sentinel-3B,2019-07-01,23.44
-Mosul,101534,Sentinel-3B,2019-08-01,20.63
-Mosul,101534,Sentinel-3B,2019-09-01,17.65
-Mosul,101534,Sentinel-3B,2019-10-01,16.24
-Mosul,101534,Sentinel-3B,2019-11-01,14.47
-Mosul,101534,Sentinel-3B,2019-12-01,13.13
-Mosul,101534,Sentinel-3B,2020-01-01,12.67
-Mosul,101534,Sentinel-3B,2020-02-01,13.26
-Mosul,101534,Sentinel-3B,2020-03-01,14.37
-Mosul,101534,Sentinel-3B,2020-04-01,19.64
-Mosul,101534,Sentinel-3B,2020-05-01,21.03
-Mosul,101534,Sentinel-3B,2020-06-01,20.85
-Mosul,101534,Sentinel-3B,2020-07-01,20.9
-Mosul,101534,Sentinel-3B,2020-08-01,20.31
-Mosul,101534,Sentinel-3B,2020-09-01,20.23
-Mosul,101534,Sentinel-3B,2020-10-01,20.37
-Mosul,101534,Sentinel-3B,2020-11-01,19.93
-Mosul,101534,Sentinel-3B,2020-12-01,19.37
-Mosul,101534,Sentinel-3B,2021-01-01,18.76
-Mosul,101534,Sentinel-3B,2021-02-01,19.13
-Mosul,101534,Sentinel-3B,2021-03-01,20.02
-Mosul,101534,Sentinel-3B,2021-04-01,20.81
-Mosul,101534,Sentinel-3B,2021-05-01,20.59
-Mosul,101534,Sentinel-3B,2021-06-01,19.53
-Mosul,101534,Sentinel-3B,2021-07-01,18.69
-Mosul,101534,Sentinel-3B,2021-08-01,19.56
-Mosul,101534,Sentinel-3B,2021-09-01,18.82
-Mosul,101534,Sentinel-3B,2021-10-01,15.88
-Mosul,101534,Sentinel-3B,2021-11-01,13.0
-Mosul,101534,Sentinel-3B,2021-12-01,11.35
-Mosul,101534,Sentinel-3B,2022-01-01,10.49
-Mosul,101534,Sentinel-3B,2022-02-01,10.33
-Mosul,101534,Sentinel-3B,2022-03-01,10.62
-Mosul,101534,Sentinel-3B,2022-04-01,11.98
-Mosul,101534,Sentinel-3B,2022-05-01,13.25
-Mosul,101534,Sentinel-3B,2022-06-01,13.95
-Mosul,101534,Sentinel-3B,2022-07-01,12.45
-Mosul,101534,Sentinel-3B,2022-08-01,11.51
-Mosul,101534,Sentinel-3B,2022-09-01,10.71
-Mosul,101534,Sentinel-3B,2022-10-01,7.91
-Mosul,101534,Sentinel-3B,2022-11-01,4.27
-Mosul,101534,Sentinel-3B,2022-12-01,1.35
-Mosul,101534,Sentinel-3B,2023-01-01,-1.82
-Mosul,101534,Sentinel-3B,2023-02-01,-3.11
-Mosul,101534,Sentinel-3B,2023-03-01,-3.27
-Mosul,101534,Sentinel-3B,2023-04-01,1.81
-Mosul,101534,Sentinel-3B,2023-05-01,3.9
-Mosul,101534,Sentinel-3B,2023-06-01,4.55
-Mosul,101534,Sentinel-3B,2023-07-01,2.82
-Mosul,101534,Sentinel-3B,2023-08-01,0.0
-Mosul,101534,Sentinel-3B,2023-09-01,-0.52
-Mosul,101534,Sentinel-3B,2023-10-01,-5.35
-Mosul,101534,Sentinel-3B,2023-11-01,-9.88
-Mosul,101534,Sentinel-3B,2023-12-01,-8.8
-Mosul,101534,Sentinel-3B,2024-01-01,-0.15
-Mosul,101534,Sentinel-3B,2024-02-01,5.17
-Mosul,101534,Sentinel-3B,2024-03-01,8.45
-Mosul,101534,Sentinel-3B,2024-04-01,16.52
-Mosul,101534,Sentinel-3B,2024-05-01,23.23
-Mosul,101534,Sentinel-3B,2024-06-01,24.67
-Mosul,101534,Sentinel-3B,2024-07-01,23.63
-Mosul,101534,Sentinel-3B,2024-08-01,21.83
-Mosul,101534,Sentinel-3B,2024-09-01,19.38
-Mosul,101534,Sentinel-3B,2024-10-01,17.71
-Mosul,101534,Sentinel-3B,2024-11-01,15.18
-Mosul,101534,Sentinel-3B,2024-12-01,13.08
-Mosul,101534,Sentinel-3B,2025-01-01,10.06
-Mosul,101534,Sentinel-3B,2025-03-01,3.3
-Mosul,101534,Sentinel-3B,2025-04-01,1.54
-Mosul,101534,Sentinel-3B,2025-05-01,1.14
-Mosul,101534,Sentinel-3B,2025-06-01,-0.92
-Mosul,101534,Sentinel-3B,2025-07-01,-4.05
-Mosul,101534,Sentinel-3B,2025-08-01,-6.46
-Mosul,101534,Sentinel-3B,2025-09-01,-11.26
-Mosul,101534,Sentinel-3B,2025-10-01,-15.4
-Mosul,101534,Sentinel-3B,2025-11-01,-15.63
-Mosul,101534,Sentinel-3B,2025-12-01,-16.1
-Mosul,101534,Sentinel-3B,2026-01-01,-14.57
-Mosul,101534,Sentinel-3B,2026-02-01,-11.4
-Mosul,101534,Sentinel-3B,2026-03-01,2.71
-Mosul,101534,Sentinel-3B,2026-04-01,16.98
-Mosul,101534,Sentinel-3B,2026-05-01,19.68
-Mosul,101534,Sentinel-3B,2026-07-01,20.85
-Mosul,101534,Sentinel-3B,2026-08-01,19.59
-Mosul,101534,Sentinel-3B,2026-09-01,17.78
-Mosul,101534,Sentinel-3B,2026-10-01,16.22
-Mosul,101534,Sentinel-3B,2026-11-01,15.92
-Dez,101922,Sentinel-3B,2020-07-01,1.82
-Dez,101922,Sentinel-3B,2020-08-01,7.42
-Dez,101922,Sentinel-3B,2020-09-01,0.17
-Dez,101922,Sentinel-3B,2020-10-01,-9.06
-Dez,101922,Sentinel-3B,2020-11-01,-15.85
-Dez,101922,Sentinel-3B,2020-12-01,-6.95
-Dez,101922,Sentinel-3B,2021-01-01,-3.87
-Dez,101922,Sentinel-3B,2021-02-01,-6.79
-Dez,101922,Sentinel-3B,2021-03-01,-0.42
-Dez,101922,Sentinel-3B,2021-04-01,1.3
-Dez,101922,Sentinel-3B,2021-05-01,1.74
-Dez,101922,Sentinel-3B,2021-06-01,1.29
-Dez,101922,Sentinel-3B,2021-07-01,-1.85
-Dez,101922,Sentinel-3B,2021-08-01,-7.1
-Dez,101922,Sentinel-3B,2021-09-01,-12.51
-Dez,101922,Sentinel-3B,2021-10-01,-20.27
-Dez,101922,Sentinel-3B,2021-11-01,-23.59
-Dez,101922,Sentinel-3B,2021-12-01,-13.46
-Dez,101922,Sentinel-3B,2022-01-01,-4.3
-Dez,101922,Sentinel-3B,2022-02-01,0.0
-Dez,101922,Sentinel-3B,2022-03-01,6.45
-Dez,101922,Sentinel-3B,2022-04-01,7.45
-Dez,101922,Sentinel-3B,2022-05-01,2.44
-Dez,101922,Sentinel-3B,2022-06-01,3.78
-Dez,101922,Sentinel-3B,2022-07-01,7.08
-Dez,101922,Sentinel-3B,2022-08-01,2.5
-Dez,101922,Sentinel-3B,2022-09-01,-3.68
-Dez,101922,Sentinel-3B,2022-10-01,-9.27
-Dez,101922,Sentinel-3B,2022-11-01,-13.18
-Dez,101922,Sentinel-3B,2022-12-01,-14.27
-Dez,101922,Sentinel-3B,2023-01-01,-9.38
-Dez,101922,Sentinel-3B,2023-02-01,0.87
-Dez,101922,Sentinel-3B,2023-03-01,6.04
-Dez,101922,Sentinel-3B,2023-04-01,3.44
-Dez,101922,Sentinel-3B,2023-05-01,6.39
-Dez,101922,Sentinel-3B,2023-06-01,6.97
-Dez,101922,Sentinel-3B,2023-08-01,3.36
-Dez,101922,Sentinel-3B,2023-09-01,3.52
-Dez,101922,Sentinel-3B,2023-10-01,-8.4
-Dez,101922,Sentinel-3B,2023-11-01,-13.35
-Dez,101922,Sentinel-3B,2023-12-01,-13.11
-Dez,101922,Sentinel-3B,2024-01-01,-12.25
-Dez,101922,Sentinel-3B,2024-02-01,-9.46
-Dez,101922,Sentinel-3B,2024-03-01,0.2
-Dez,101922,Sentinel-3B,2024-04-01,-2.2
-Dez,101922,Sentinel-3B,2024-06-01,6.09
-Dez,101922,Sentinel-3B,2024-07-01,-15.2
-Dez,101922,Sentinel-3B,2024-09-01,3.71
-Dez,101922,Sentinel-3B,2024-10-01,-4.67
-Dez,101922,Sentinel-3B,2024-11-01,-11.1
-Dez,101922,Sentinel-3B,2024-12-01,-11.1
-Dez,101922,Sentinel-3B,2025-01-01,-12.22
-Dez,101922,Sentinel-3B,2025-03-01,-0.93
-Dez,101922,Sentinel-3B,2025-04-01,7.21
-Dez,101922,Sentinel-3B,2025-05-01,2.01
-Dez,101922,Sentinel-3B,2025-06-01,4.73
-Dez,101922,Sentinel-3B,2025-08-01,6.3
-Dez,101922,Sentinel-3B,2025-09-01,1.48
-Dez,101922,Sentinel-3B,2025-10-01,-8.12
-Dez,101922,Sentinel-3B,2025-11-01,-17.55
-Dez,101922,Sentinel-3B,2025-12-01,-15.74
-Dez,101922,Sentinel-3B,2026-01-01,-13.29
-Dez,101922,Sentinel-3B,2026-02-01,-2.83
-Dez,101922,Sentinel-3B,2026-03-01,-1.2
-Dez,101922,Sentinel-3B,2026-04-01,1.75
-Dez,101922,Sentinel-3B,2026-07-01,7.02
-Dez,101922,Sentinel-3B,2026-09-01,2.29
-Dez,101922,Sentinel-3B,2026-10-01,-7.41
-Dez,101922,Sentinel-3B,2026-11-01,-1.33
-Dukan,526,Envisat,2002-06-01,5.85
-Dukan,526,Envisat,2002-08-01,4.49
-Dukan,526,Envisat,2002-10-01,0.0
-Dukan,526,Envisat,2002-11-01,-3.3
-Dukan,526,Envisat,2002-12-01,-2.44
-Dukan,526,Envisat,2003-03-01,0.45
-Dukan,526,Envisat,2003-04-01,7.33
-Dukan,526,Envisat,2003-05-01,12.01
-Dukan,526,Envisat,2003-06-01,12.21
-Dukan,526,Envisat,2003-07-01,10.26
-Dukan,526,Envisat,2003-08-01,6.87
-Dukan,526,Envisat,2003-09-01,3.84
-Dukan,526,Envisat,2003-11-01,0.02
-Dukan,526,Envisat,2004-01-01,-3.95
-Dukan,526,Envisat,2004-03-01,-2.64
-Dukan,526,Envisat,2004-04-01,0.44
-Dukan,526,Envisat,2004-05-01,3.31
-Dukan,526,Envisat,2004-07-01,1.32
-Dukan,526,Envisat,2004-08-01,-1.68
-Dukan,526,Envisat,2004-09-01,-7.17
-Dukan,526,Envisat,2004-10-01,-13.06
-Dukan,526,Envisat,2004-11-01,-10.3
-Dukan,526,Envisat,2004-12-01,-12.65
-Dukan,526,Envisat,2005-01-01,-15.71
-Dukan,526,Envisat,2005-03-01,-5.05
-Dukan,526,Envisat,2005-04-01,0.25
-Dukan,526,Envisat,2005-06-01,1.68
-Dukan,526,Envisat,2005-07-01,-2.36
-Dukan,526,Envisat,2005-08-01,-7.8
-Dukan,526,Envisat,2005-10-01,-11.64
-Dukan,526,Envisat,2005-12-01,-17.17
-Dukan,526,Envisat,2006-02-01,-4.48
-Dukan,526,Envisat,2006-03-01,-2.7
-Dukan,526,Envisat,2006-04-01,0.74
-Dukan,526,Envisat,2006-06-01,4.27
-Dukan,526,Envisat,2006-07-01,0.67
-Dukan,526,Envisat,2006-09-01,-11.71
-Dukan,526,Envisat,2006-10-01,-13.44
-Dukan,526,Envisat,2006-11-01,-11.07
-Dukan,526,Envisat,2006-12-01,-11.04
-Dukan,526,Envisat,2007-05-01,0.17
-Dukan,526,Envisat,2007-06-01,0.98
-Dukan,526,Envisat,2007-10-01,-7.44
-Dukan,526,Envisat,2007-11-01,-11.31
-Dukan,526,Envisat,2007-12-01,-9.21
-Dukan,526,Envisat,2008-01-01,-15.64
-Dukan,526,Envisat,2008-02-01,-14.66
-Dukan,526,Envisat,2008-03-01,-9.98
-Dukan,526,Envisat,2008-05-01,-8.87
-Dukan,526,Envisat,2008-07-01,-10.96
-Dukan,526,Envisat,2008-08-01,-13.54
-Dukan,526,Envisat,2008-11-01,-16.49
-Dukan,526,Envisat,2009-02-01,-17.53
-Dukan,526,Envisat,2009-03-01,-16.28
-Dukan,526,Envisat,2009-04-01,-11.7
-Dukan,526,Envisat,2009-05-01,-8.78
-Dukan,526,Envisat,2009-08-01,-9.68
-Dukan,526,Envisat,2009-09-01,-12.2
-Dukan,526,Envisat,2009-10-01,-14.86
-Dukan,526,Envisat,2009-11-01,-14.05
-Dukan,526,Envisat,2009-12-01,-12.87
-Dukan,526,Envisat,2010-01-01,-12.44
-Dukan,526,Envisat,2010-04-01,-5.07
-Dukan,526,Envisat,2010-05-01,-1.3
-Dukan,526,Envisat,2010-06-01,-1.58
-Dukan,526,Envisat,2010-07-01,-5.35
-Dukan,526,Envisat,2010-08-01,-10.32
-Dukan,526,Envisat,2010-09-01,-16.02
-Karkheh,1577,Envisat,2002-11-01,-4.29
-Karkheh,1577,Envisat,2002-12-01,-5.24
-Karkheh,1577,Envisat,2003-03-01,4.49
-Karkheh,1577,Envisat,2003-06-01,8.37
-Karkheh,1577,Envisat,2003-08-01,3.0
-Karkheh,1577,Envisat,2004-01-01,0.0
-Karkheh,1577,Envisat,2004-02-01,6.82
-Karkheh,1577,Envisat,2004-03-01,5.78
-Karkheh,1577,Envisat,2004-04-01,7.91
-Karkheh,1577,Envisat,2004-05-01,10.21
-Karkheh,1577,Envisat,2004-06-01,7.48
-Karkheh,1577,Envisat,2004-11-01,-3.78
-Karkheh,1577,Envisat,2005-01-01,-3.41
-Karkheh,1577,Envisat,2005-05-01,8.15
-Karkheh,1577,Envisat,2005-06-01,6.18
-Karkheh,1577,Envisat,2005-12-01,-5.85
-Karkheh,1577,Envisat,2006-01-01,-4.81
-Karkheh,1577,Envisat,2006-03-01,7.18
-Karkheh,1577,Envisat,2006-12-01,-3.97
-Karkheh,1577,Envisat,2007-01-01,-3.05
-Karkheh,1577,Envisat,2007-03-01,3.48
-Karkheh,1577,Envisat,2007-04-01,6.05
-Karkheh,1577,Envisat,2008-12-01,-17.53
-Karkheh,1577,Envisat,2009-03-01,-18.45
-Karkheh,1577,Envisat,2009-04-01,-20.36
-Karkheh,1577,Envisat,2009-05-01,-18.29
-Karkheh,1577,Envisat,2009-11-01,-15.75
-Karkheh,1577,Envisat,2010-01-01,-14.23
-Karkheh,1577,Envisat,2010-02-01,-11.12
-Karkheh,1577,Envisat,2010-04-01,-4.43
-Dez,1922,Envisat,2002-07-01,3.11
-Dez,1922,Envisat,2002-08-01,-4.03
-Dez,1922,Envisat,2002-09-01,-16.33
-Dez,1922,Envisat,2002-10-01,-26.93
-Dez,1922,Envisat,2002-11-01,-35.56
-Dez,1922,Envisat,2003-01-01,-32.85
-Dez,1922,Envisat,2003-02-01,-29.03
-Dez,1922,Envisat,2003-03-01,-4.34
-Dez,1922,Envisat,2003-04-01,2.34
-Dez,1922,Envisat,2003-05-01,7.99
-Dez,1922,Envisat,2003-06-01,2.68
-Dez,1922,Envisat,2003-07-01,-3.76
-Dez,1922,Envisat,2003-09-01,-7.07
-Dez,1922,Envisat,2003-10-01,-14.7
-Dez,1922,Envisat,2003-11-01,-19.74
-Dez,1922,Envisat,2003-12-01,-32.39
-Dez,1922,Envisat,2004-01-01,-12.76
-Dez,1922,Envisat,2004-02-01,-11.42
-Dez,1922,Envisat,2004-03-01,-2.92
-Dez,1922,Envisat,2004-05-01,9.28
-Dez,1922,Envisat,2004-06-01,8.53
-Dez,1922,Envisat,2004-07-01,7.99
-Dez,1922,Envisat,2004-08-01,-2.36
-Dez,1922,Envisat,2004-09-01,-12.82
-Dez,1922,Envisat,2004-10-01,-30.11
-Dez,1922,Envisat,2004-12-01,-21.49
-Dez,1922,Envisat,2005-02-01,9.64
-Dez,1922,Envisat,2005-03-01,0.62
-Dez,1922,Envisat,2005-04-01,7.05
-Dez,1922,Envisat,2005-05-01,1.83
-Dez,1922,Envisat,2005-06-01,9.69
-Dez,1922,Envisat,2005-08-01,5.86
-Dez,1922,Envisat,2005-09-01,-8.39
-Dez,1922,Envisat,2005-10-01,-11.27
-Dez,1922,Envisat,2005-11-01,-14.68
-Dez,1922,Envisat,2005-12-01,-22.6
-Dez,1922,Envisat,2006-01-01,-31.05
-Dez,1922,Envisat,2006-03-01,-5.11
-Dez,1922,Envisat,2006-05-01,8.95
-Dez,1922,Envisat,2006-06-01,2.78
-Dez,1922,Envisat,2006-08-01,3.07
-Dez,1922,Envisat,2006-09-01,-4.01
-Dez,1922,Envisat,2006-11-01,-16.43
-Dez,1922,Envisat,2006-12-01,-20.73
-Dez,1922,Envisat,2007-01-01,-26.35
-Dez,1922,Envisat,2007-03-01,-24.72
-Dez,1922,Envisat,2007-05-01,9.25
-Dez,1922,Envisat,2007-07-01,-0.54
-Dez,1922,Envisat,2007-08-01,-7.94
-Dez,1922,Envisat,2007-09-01,-17.77
-Dez,1922,Envisat,2007-10-01,-25.72
-Dez,1922,Envisat,2007-11-01,-20.72
-Dez,1922,Envisat,2007-12-01,-15.4
-Dez,1922,Envisat,2008-01-01,-30.32
-Dez,1922,Envisat,2008-03-01,-36.48
-Dez,1922,Envisat,2008-04-01,-17.41
-Dez,1922,Envisat,2008-05-01,-17.82
-Dez,1922,Envisat,2008-06-01,-24.71
-Dez,1922,Envisat,2008-07-01,-22.66
-Dez,1922,Envisat,2008-08-01,-27.59
-Dez,1922,Envisat,2008-11-01,-36.59
-Dez,1922,Envisat,2008-12-01,-42.28
-Dez,1922,Envisat,2009-01-01,-21.74
-Dez,1922,Envisat,2009-02-01,-22.68
-Dez,1922,Envisat,2009-03-01,-33.87
-Dez,1922,Envisat,2009-04-01,-24.54
-Dez,1922,Envisat,2009-06-01,-17.21
-Dez,1922,Envisat,2009-07-01,-17.21
-Dez,1922,Envisat,2009-08-01,-20.36
-Dez,1922,Envisat,2009-09-01,-24.83
-Dez,1922,Envisat,2009-10-01,-33.39
-Dez,1922,Envisat,2009-11-01,-25.89
-Dez,1922,Envisat,2009-12-01,-15.07
-Dez,1922,Envisat,2010-02-01,-10.68
-Dez,1922,Envisat,2010-03-01,-5.58
-Dez,1922,Envisat,2010-04-01,0.0
-Dez,1922,Envisat,2010-05-01,3.68
-Dez,1922,Envisat,2010-06-01,1.69
-Dez,1922,Envisat,2010-07-01,3.41
-Dez,1922,Envisat,2010-09-01,-9.92
-Dez,1922,Envisat,2010-10-01,-19.37

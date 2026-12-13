@@ -1,0 +1,39 @@
+name,altimeter,area_source,months,spearman_r,spearman_r_before_gap_correction
+Beni Haroun,Sentinel-3B,all,69,0.713,
+Beni Haroun,Sentinel-3B,Landsat (JRC),19,-0.061,-0.244
+Beni Haroun,Sentinel-3B,Sentinel-2,50,0.848,
+Darbandikhan,Sentinel-3B,all,66,0.963,
+Darbandikhan,Sentinel-3B,Landsat (JRC),16,0.956,0.838
+Darbandikhan,Sentinel-3B,Sentinel-2,50,0.958,
+Dez,Envisat,all,47,0.919,
+Dez,Envisat,Landsat (JRC),47,0.919,0.787
+Dez,Sentinel-3B,all,64,0.809,
+Dez,Sentinel-3B,Landsat (JRC),14,0.93,0.952
+Dez,Sentinel-3B,Sentinel-2,50,0.761,
+Dukan,Envisat,all,49,0.939,
+Dukan,Envisat,Landsat (JRC),49,0.939,0.885
+Haditha (Qadisiyah),Sentinel-3B,all,86,0.992,
+Haditha (Qadisiyah),Sentinel-3B,Landsat (JRC),27,0.968,0.93
+Haditha (Qadisiyah),Sentinel-3B,Sentinel-2,59,0.982,
+Karkheh,Envisat,all,15,0.879,
+Karkheh,Envisat,Landsat (JRC),15,0.879,0.907
+Karkheh,Jason (10-day),all,54,0.963,
+Karkheh,Jason (10-day),Sentinel-2,43,0.975,
+Lake Assad (Tabqa),Sentinel-3A,all,110,0.933,
+Lake Assad (Tabqa),Sentinel-3A,Landsat (JRC),52,0.908,0.88
+Lake Assad (Tabqa),Sentinel-3A,Sentinel-2,58,0.95,
+Lake Nasser,Jason (10-day),all,270,0.907,
+Lake Nasser,Jason (10-day),Landsat (JRC),211,0.861,0.81
+Lake Nasser,Jason (10-day),Sentinel-2,59,0.761,
+Merowe,Sentinel-3A,all,86,0.901,
+Merowe,Sentinel-3A,Landsat (JRC),37,0.957,0.956
+Merowe,Sentinel-3A,Sentinel-2,49,0.927,
+Mosul,Jason (10-day),all,172,0.975,
+Mosul,Jason (10-day),Landsat (JRC),113,0.957,0.941
+Mosul,Jason (10-day),Sentinel-2,59,0.997,
+Mosul,Sentinel-3B,all,84,0.987,
+Mosul,Sentinel-3B,Landsat (JRC),27,0.866,0.829
+Mosul,Sentinel-3B,Sentinel-2,57,0.997,
+Tharthar,Jason (10-day),all,233,0.987,
+Tharthar,Jason (10-day),Landsat (JRC),176,0.981,0.677
+Tharthar,Jason (10-day),Sentinel-2,57,0.99,

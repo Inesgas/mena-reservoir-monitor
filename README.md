@@ -13,9 +13,9 @@ was back to its 2002–2021 average, and Al Wahda, the country's largest reservo
 largest extent since 2002.
 
 Iraq tells a similar story. Its five main reservoirs (Mosul, Tharthar, Haditha, Dukan
-and Darbandikhan) together covered 1,797 km² in December 2025, two-thirds of their 2002–2021
+and Darbandikhan) together covered 1,810 km² in December 2025, two-thirds of their 2002–2021
 average; a month earlier the Mosul reservoir had covered 91 km², a third of its average and the
-lowest in 24 years. Eleven months later the five covered 2,769 km², 5% more than average.
+lowest in 24 years. Eleven months later the five covered 2,767 km², 5% more than average.
 
 These are the swings that matter most for water security in the region, and they are rarely
 published as they happen. National agencies measure their reservoirs, but few release the records,
@@ -37,14 +37,14 @@ gaps from clouds and sensor faults filled by a tested correction. It is renewed 
   Dukan and Tharthar had their lowest years in 2025; Haditha fell in 2023 to 44% of its normal
   extent, as low as in the 2009 drought. The recovery in 2026 was just as broad: Dukan stood at 125%
   of its average over the year and Darbandikhan at 155%. Haditha, Mosul and Tharthar refilled more
-  slowly and, over the twelve months to November 2026, were still 25%, 11% and 9% below average.
+  slowly and, over the twelve months to November 2026, were still 24%, 11% and 8% below average.
 * **Tunisia's Sidi Salem has not recovered.** It was below its 2002–2021 average in ten of the
   eleven years since 2016, and between 2022 and 2025 it held at about 59% to 61% of its average.
-  In November 2026 it was still 25% below average for the time of year.
+  In November 2026 it was still 22% below average for the time of year.
 * **Lake Assad, Syria's largest reservoir, had its lowest year in 2025** at 90% of its average.
   Its steep banks mean that a small change in area stands for a large change in volume.
 * **The Nile reservoirs are full.** Lake Nasser has been above its 2002–2021 average every year
-  since 2019 and stood 23% above it over the past twelve months. Sudan's Merowe follows the same
+  since 2019 and stood 24% above it over the past twelve months. Sudan's Merowe follows the same
   sharp cycle each year: drawn down before the flood, then refilled within weeks.
 
 ![Where each reservoir stands now](outputs/figures/reservoirs_now.png)
@@ -63,14 +63,14 @@ Reservoir area anomalies, summed over a country's reservoirs, against its GRACE 
 
 | Country | Reservoirs | Years | Annual r | Annual r, trend removed | Monthly r |
 |---|---|---|---|---|---|
-| Morocco | 3 | 15 | 0.96 | 0.88 | 0.90 |
-| Iraq | 5 | 13 | 0.92 | 0.93 | 0.64 |
-| Egypt | 1 | 23 | 0.05 | 0.87 | 0.05 |
-| Algeria | 1 | 12 | 0.76 | 0.66 | 0.56 |
-| Tunisia | 1 | 18 | 0.76 | 0.62 | 0.73 |
-| Iran | 2 | 22 | 0.10 | 0.68 | 0.11 |
-| Syria | 1 | 22 | 0.53 | 0.38 | 0.45 |
-| Sudan | 1 | 16 | 0.50 | 0.14 | 0.10 |
+| Morocco | 3 | 15 | 0.97 | 0.90 | 0.95 |
+| Iraq | 5 | 13 | 0.91 | 0.92 | 0.65 |
+| Egypt | 1 | 23 | 0.05 | 0.87 | 0.04 |
+| Algeria | 1 | 12 | 0.76 | 0.65 | 0.60 |
+| Tunisia | 1 | 18 | 0.78 | 0.64 | 0.77 |
+| Iran | 2 | 22 | 0.10 | 0.67 | 0.13 |
+| Syria | 1 | 22 | 0.55 | 0.37 | 0.46 |
+| Sudan | 1 | 16 | 0.51 | 0.15 | 0.10 |
 
 In Morocco and Iraq the reservoirs and total storage move almost as one: the storage that the
 water bill counts in those countries rises and falls largely with their reservoirs. Egypt is the
@@ -80,10 +80,34 @@ shows the same pattern more weakly. In Syria and Sudan a single reservoir on a r
 upstream says little about national storage. This agrees with Longuevergne et al. (2013), who found
 reservoirs to dominate GRACE storage changes in the lower Nile and to weigh heavily in the
 Tigris–Euphrates, where a reservoir's effect on GRACE can be up to twice its true volume because
-the mass is concentrated in one place. The correlations here say the two records move together;
-they do not measure how many km³ of each country's loss the reservoirs account for. The comparison
-stops in 2024, where the storage table
+the mass is concentrated in one place.
+
+For Iraq the share can be put in km³. Where a radar altimeter has followed a reservoir since 2002,
+area and water level together give the change in stored volume (area fitted to level explains 99%
+of the variance at Mosul and Tharthar). From the 2019 floods to the end of 2023, Mosul and Tharthar
+alone lost 41 km³, 33 km³ of it at Tharthar. Over the same years GRACE saw Iraq lose 96 km³. The two
+reservoirs therefore account for at least two-fifths of the loss; because GRACE can register a
+concentrated mass at up to twice its size, their part of what GRACE recorded may be larger still.
+Year by year over 2002–2024, their combined volume follows Iraq's GRACE storage with r = 0.85. The
+comparison stops in 2024, where the storage table
 of the companion study ends.
+
+## Checked against satellite water levels
+
+Water levels measured by radar altimeters are independent of the images used for area: NASA and the
+US Department of Agriculture publish them for 11 of the 15 reservoirs (G-REALM; Birkett et al.,
+2011), from the Jason satellites since 2002 at Lake Nasser, Tharthar, Mosul and Karkheh, from
+Envisat in 2002–2010 and from Sentinel-3 since 2016–2018 elsewhere. A reservoir's level and area
+are tied by its shape, so a sound area record must rise and fall with the level.
+
+It does. Month by month, the rank correlation between area and level has a median of 0.94 over the
+14 pairs of reservoir and altimeter: 0.99 at Tharthar and Haditha, 0.98 at Mosul, 0.96 at
+Darbandikhan and Karkheh, 0.93 at Lake Assad, 0.91 at Lake Nasser. It is weaker at Dez with
+Sentinel-3 (0.81), a narrow reservoir in a steep valley where the radar footprint also takes in the
+banks, and at Beni Haroun (0.71), which is held almost full, so that its area barely changes. The Sentinel-2 years
+agree as closely as the Landsat years (median 0.96 and 0.93). The gap correction raises the
+agreement in 10 of the 13 Landsat comparisons, most at Tharthar (from 0.68 to 0.98) and Darbandikhan
+(0.84 to 0.96), and lowers it in two (Dez with Sentinel-3, Karkheh with Envisat, by 0.02 and 0.03).
 
 ## How this relates to existing records
 
@@ -117,7 +141,9 @@ area; this adds a near-constant area and does not change the anomalies.
 **Two satellite records.** From 2002 to 2021, water area comes from the JRC Monthly Water History,
 built from every Landsat scene (30 m). From 2017, it comes from Sentinel-2 (Drusch et al., 2012)
 through Dynamic World (Brown et al., 2022), Google's deep-learning land-cover product: a pixel is
-water when its mean water probability over the month exceeds one half.
+water when its mean water probability over the month exceeds one half. Because Dynamic World can call
+cloud and shadow water, pixels with a Sentinel-2 cloud probability of 40% or more are removed before
+the month is averaged.
 
 **Choosing how to detect water.** Four ways of measuring Sentinel-era water were compared with
 Landsat over 2017–2021, in months Landsat saw almost entirely: a threshold on the modified
@@ -137,8 +163,8 @@ Dynamic World followed Landsat more closely at 9 of the 15 reservoirs, most of a
 index struggled: Lake Assad (r = 0.99 against 0.64), Tharthar (1.00 against 0.84) and Karkheh (0.98
 against 0.86). It did less well at Merowe and Beni Haroun. Radar added nothing that the optical
 records did not already give. Two cautions apply. Landsat is the reference here, not ground truth,
-so the comparison measures agreement with the long record, not accuracy. And Dynamic World can label
-cloud and cloud shadow as water, which is one reason months are screened for spikes.
+so the comparison measures agreement with the long record, not accuracy. That is why the record is also checked against
+satellite water levels, below.
 
 **Filling the gaps.** Landsat 7 has had stripes of missing data since 2003, and clouds hide parts of
 many scenes. Leaving out every month that is not fully seen would throw away most of the record
@@ -153,8 +179,8 @@ reservoirs, in which Landsat saw only part of a reservoir while Sentinel-2 saw a
 | Seen area only | −17.4% | 17.4% | 28% |
 | Corrected, shoreline at the 2nd percentile (used) | −0.2% | 2.8% | 75% |
 | Corrected, 5th percentile | −2.1% | 3.2% | 78% |
-| Corrected, 10th percentile | −3.4% | 3.5% | 75% |
-| Corrected, 20th percentile | −4.2% | 5.4% | 69% |
+| Corrected, 10th percentile | −3.3% | 3.5% | 75% |
+| Corrected, 20th percentile | −4.2% | 5.5% | 69% |
 
 Chosen one reservoir at a time on the other twelve only, the correction keeps the same error
 (2.8%, bias −0.2%), so the choice is not tuned to the test. Months in which less than half of the
@@ -171,10 +197,16 @@ line would shrink.
 is taken out, it lies far below or above both of its neighbours: more than 15% of the reservoir's
 typical area beyond the two months before and the two after. Large reservoirs do not lose that much
 water and regain it within weeks, and such months are scenes spoilt by haze, shadow or glint. This
-removes 58 months, under 2% of the record, most of them Landsat months at Al Massira when it was
+removes 57 months, under 2% of the record, most of them Landsat months at Al Massira when it was
 nearly empty and at Darbandikhan, in mountains with frequent cloud and deep shadow. At Merowe,
 drawn down each summer and refilled by the Nile flood within weeks, fast changes are real, so only
-months under half or over twice both neighbours are removed there. Merowe enters the record from 2009, once it was filled, and Beni Haroun from 2012.
+months under half or over twice both neighbours are removed there. **Normal for the time of year.** Anomalies are measured against each reservoir's normal for the
+calendar month over 2002–2021. Because cloudy winter months are missing more often in the early
+years, the normal is not a plain average by month: a level for every year and an offset for every
+month are fitted together, and the normal is the average year's level plus the month's offset. This
+moves anomalies by a median of 0.7 percentage points, and by 3.5 at Haditha.
+
+Merowe enters the record from 2009, once it was filled, and Beni Haroun from 2012.
 
 ## How far the results can be trusted
 
@@ -192,12 +224,12 @@ months under half or over twice both neighbours are removed there. Merowe enters
   are somewhat smaller than the reservoir's own.
 * **Cloud and terrain.** The mountain reservoirs of Iraq and Iran are seen less often in winter, and
   their records are noisier.
-* **No gauge or altimetry data.** The record uses no national measurements and no satellite water
-  levels; a comparison with the altimetry-based volumes that DAHITI publishes for Mosul and other
-  reservoirs is the natural next test. Where reports exist, they agree: Al
-  Massira was reported at about 2% of capacity at its low and about 42% after the recovery
+* **No gauge data.** The record uses no national measurements. Satellite water levels support it
+  at 11 reservoirs (above), and published reports agree where they exist: Al Massira was reported at
+  about 2% of capacity at its low and about 42% after the recovery
   ([Le360](https://en.le360.ma/economy/moroccos-second-largest-dam-makes-a-strong-comeback-with-11-billion-cubic-meters-in-storage_PBXPBUY7TVBAZAH7EYR4MEN2IM/)),
-  and Al Wahda close to its maximum level in June 2026.
+  and Al Wahda close to its maximum level in June 2026. Volumes are estimated only where a long
+  altimetry record exists.
 * **Fifteen reservoirs are not every reservoir.** They are the largest stores in eight countries.
   Palestine, Jordan and Lebanon, whose reservoirs are small, and Saudi Arabia, Libya and the Gulf
   states, which rely on groundwater and desalination, are not yet covered.
@@ -212,10 +244,18 @@ months under half or over twice both neighbours are removed there. Merowe enters
 * `outputs/tables/area_summary.csv`: averages, lowest months and years, the last twelve months.
 * `outputs/tables/gap_correction_check.csv`, `source_agreement.csv`, `spikes_removed.csv`: the checks
   above.
+* `data/altimetry_levels.csv`: monthly satellite water levels (G-REALM) for 11 reservoirs.
+* `outputs/tables/altimetry_check.csv`: area against water level, by reservoir and altimeter.
+* `outputs/tables/volume_series.csv`, `volume_check.csv`: volume change from area and level, and the
+  comparison with Iraq's GRACE storage.
 * `outputs/tables/method_check.csv`: the comparison of water-detection methods.
 * `outputs/tables/storage_check.csv`: the comparison with GRACE storage.
 
 ## References
+
+Birkett, C. M., Reynolds, C., Beckley, B., & Doorn, B. (2011). From research to operations: the
+USDA global reservoir and lake monitor. In S. Vignudelli et al. (Eds.), *Coastal Altimetry*
+(pp. 19–50). Springer.
 
 Brown, C. F., Brumby, S. P., Guzder-Williams, B., et al. (2022). Dynamic World, near real-time
 global 10 m land use land cover mapping. *Scientific Data*, 9, 251.

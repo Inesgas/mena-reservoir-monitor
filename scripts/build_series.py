@@ -122,9 +122,27 @@ for name, g in a.groupby("name"):
                                 "source": np.where(full.index <= pd.Timestamp("2021-12-01"), "Landsat (JRC)", "Sentinel-2")}))
 S = pd.concat(series, ignore_index=True)
 S["month"] = S.date.dt.month
-clim = S[S.date.dt.year.between(2002, 2021)].groupby(["name", "month"]).area_km2.mean()
-S["anomaly_share"] = S.area_km2 / pd.MultiIndex.from_arrays([S.name, S.month]).map(clim).to_numpy() - 1
-S.drop(columns="month").round({"area_km2": 2, "anomaly_share": 3}).to_csv(TAB / "area_series.csv", index=False)
+def monthly_normals(g):
+    """Normal area for each calendar month, 2002-2021, from an additive year + month fit.
+
+    Cloudy winter months are missing more often in the early years than summer months. A plain
+    average by calendar month would then set winter normals mostly from recent years and summer
+    normals from all years. Fitting a level for every year and a seasonal offset for every month
+    together, and taking the normal as the average year's level plus the month's offset, removes
+    that imbalance."""
+    b = g[g.date.dt.year.between(2002, 2021)]
+    yr, mo, x = b.date.dt.year.to_numpy(), b.month.to_numpy(), b.area_km2.to_numpy()
+    ye = pd.Series(x).groupby(yr).mean(); me = pd.Series(0.0, index=range(1, 13))
+    for _ in range(100):
+        me = pd.Series(x - ye.reindex(yr).to_numpy()).groupby(mo).mean().reindex(range(1, 13)).fillna(0.0)
+        ye = pd.Series(x - me.reindex(mo).to_numpy()).groupby(yr).mean()
+    return ye.mean() + me
+
+
+norms = {n: monthly_normals(g) for n, g in S.groupby("name")}
+S["normal_km2"] = [norms[n][m] for n, m in zip(S.name, S.month)]
+S["anomaly_share"] = S.area_km2 / S.normal_km2 - 1
+S.drop(columns="month").round({"area_km2": 2, "normal_km2": 2, "anomaly_share": 3}).to_csv(TAB / "area_series.csv", index=False)
 pd.DataFrame(agree).to_csv(TAB / "source_agreement.csv", index=False)
 pd.DataFrame(spikes, columns=["name", "source", "date"]).to_csv(TAB / "spikes_removed.csv", index=False)
 
