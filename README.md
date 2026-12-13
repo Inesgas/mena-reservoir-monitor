@@ -5,13 +5,14 @@
 **This month, in plain language (English and Arabic):** [STATUS.md](STATUS.md)
 
 In September 2024, Al Massira, Morocco's second-largest reservoir, covered 5.6 km². Ten years earlier
-it had covered 120 km². For four decades it had supplied drinking water to Casablanca and Marrakech
-and irrigation water to the Doukkala plain; by 2021 irrigation from it had been stopped to save the
-water for the cities, and by the end of the 2018–2024 drought all but 5% of its surface had gone. Then, in the winter of 2025–26, the rains came back. By November 2026 Al Massira
+it had covered 120 km². For four decades it had supplied drinking water to Casablanca, and more
+recently Marrakech, and irrigation water to the Doukkala plain. By 2021 irrigation from it had been
+stopped to save the water for the cities, and by the end of the 2018–2024 drought all but 5% of its
+surface had gone. Then, in the winter of 2025–26, the rains came back. By November 2026 Al Massira
 was back to its 2002–2021 average, and Al Wahda, the country's largest reservoir, had reached its
 largest extent since 2002.
 
-Iraq tells the same story a year later. Its five main reservoirs (Mosul, Tharthar, Haditha, Dukan
+Iraq tells a similar story. Its five main reservoirs (Mosul, Tharthar, Haditha, Dukan
 and Darbandikhan) together covered 1,782 km² in November 2023, two-thirds of their 2002–2021
 average. In December 2025 the Mosul reservoir covered 87 km², a third of its average and the lowest
 in 24 years. Eleven months later the five covered 2,796 km², 6% more than average.
