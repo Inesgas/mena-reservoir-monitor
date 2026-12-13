@@ -6,8 +6,8 @@
 
 **This month, in plain language (English and Arabic):** [STATUS.md](STATUS.md)
 
-In October 2024, Al Massira, Morocco's second-largest reservoir, covered 5.6 km². Ten years earlier
-it had covered 120 km². For four decades it had supplied drinking water to Casablanca, and more
+In October 2024, Al Massira, Morocco's second-largest reservoir, covered 5.6 km². In 2010–2015 it
+had averaged 120 km². For four decades it had supplied drinking water to Casablanca, and more
 recently Marrakech, and irrigation water to the Doukkala plain. By 2021 irrigation from it had been
 stopped to save the water for the cities, and by the end of the 2018–2024 drought all but 5% of its
 surface had gone. Then, in the winter of 2025–26, the rains came back. By November 2026 Al Massira
@@ -32,16 +32,16 @@ gaps from clouds and sensor faults filled by a tested correction. It is renewed 
 * **Morocco's drought emptied its reservoirs, and one wet winter refilled most of them.** Al Massira
   fell from 120 km² (2010–2015 average) to 5.6 km² in October 2024 and Bin El Ouidane to 7.5 km² in
   August 2024, both the lowest in the record. Over the winter of 2025–26 Bin El Ouidane went from
-  17 to 36 km², its largest extent since 2002, and Al Wahda from 90 to 116 km², above anything since
+  12 to 36 km², its largest extent since 2002, and Al Wahda from 74 to 116 km², above anything since
   2002. Al Wahda's rise matches reports that the reservoir was close to full by June 2026
   ([Morocco World News, 2026](https://www.moroccoworldnews.com/2026/06/312863/moroccos-largest-dam-nears-full-capacity/)).
 * **Iraq went through its lowest reservoir levels in two and a half decades in 2025.** Mosul,
   Dukan and Tharthar had their lowest years in 2025; Haditha fell in 2023 to 44% of its normal
-  extent, as low as in the 2009 drought. The recovery in 2026 was just as broad: Dukan stood at 125%
-  of its average over the year and Darbandikhan at 155%. Haditha, Mosul and Tharthar refilled more
+  extent, as low as in the 2009 drought. The recovery in 2026 was just as broad: Dukan stood at 119%
+  of its average over the past twelve months and Darbandikhan at 149%. Haditha, Mosul and Tharthar refilled more
   slowly and, over the twelve months to November 2026, were still 24%, 11% and 8% below average.
 * **Tunisia's Sidi Salem has not recovered.** It was below its 2002–2021 average in ten of the
-  eleven years since 2016, and between 2022 and 2025 it held at about 59% to 61% of its average.
+  eleven years since 2016, and between 2022 and 2025 it held at about 58% to 61% of its average.
   In November 2026 it was still 22% below average for the time of year.
 * **Lake Assad, Syria's largest reservoir, had its lowest year in 2025** at 90% of its average.
   Its steep banks mean that a small change in area stands for a large change in volume.
@@ -134,7 +134,7 @@ Darbandikhan and Karkheh, 0.93 at Lake Assad, 0.91 at Lake Nasser. It is weaker 
 Sentinel-3 (0.81), a narrow reservoir in a steep valley where the radar footprint also takes in the
 banks, and at Beni Haroun (0.71), which is held almost full, so that its area barely changes. The
 Sentinel-2 years agree as closely as the Landsat years (median 0.96 and 0.93). The gap correction raises the
-agreement in 10 of the 13 Landsat comparisons, most at Tharthar (from 0.68 to 0.98) and Darbandikhan
+agreement in 11 of the 13 Landsat comparisons (at Merowe by only 0.001), most at Tharthar (from 0.68 to 0.98) and Darbandikhan
 (0.84 to 0.96), and lowers it in two (Dez with Sentinel-3, Karkheh with Envisat, by 0.02 and 0.03).
 
 ## How this relates to existing records
@@ -213,8 +213,8 @@ reservoirs, in which Landsat saw only part of a reservoir while Sentinel-2 saw a
 
 Chosen one reservoir at a time on the other twelve only, the correction keeps the same error
 (2.8%, bias −0.2%), so the choice is not tuned to the test. Months in which less than half of the
-reservoir was seen are left out. Even so, the record is thinner before 2013: 55% of all months
-survive in 2002–2012, against 82% in 2013–2021.
+reservoir was seen are left out. Even so, the record is thinner before 2013: 61% of the months in
+which the reservoirs were operating survive in 2002–2012, against 82% in 2013–2021.
 
 **One record from two satellites.** Over the months both observed well, Landsat and Sentinel-2 differ
 by a median of 0.5% (Tharthar) to 5.8% (Merowe). The Sentinel-2 areas are put on the Landsat scale
