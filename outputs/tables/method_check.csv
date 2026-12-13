@@ -1,0 +1,61 @@
+method,name,months_usable,share_of_months_usable,median_abs_difference_pct,anomaly_r
+mndwi,Al Massira,47,1.0,1.1,0.996
+mndwi,Al Wahda,43,0.956,0.8,0.898
+mndwi,Beni Haroun,41,1.0,3.1,0.624
+mndwi,Bin El Ouidane,48,1.0,1.9,0.954
+mndwi,Darbandikhan,34,0.919,4.0,0.978
+mndwi,Dez,41,0.932,5.6,0.744
+mndwi,Dukan,44,1.0,1.8,0.994
+mndwi,Haditha (Qadisiyah),41,1.0,6.6,0.986
+mndwi,Karkheh,40,0.93,5.5,0.86
+mndwi,Lake Assad (Tabqa),40,0.976,1.8,0.635
+mndwi,Lake Nasser,54,0.964,2.3,0.982
+mndwi,Merowe,52,0.912,2.8,0.733
+mndwi,Mosul,40,1.0,1.0,0.984
+mndwi,Sidi Salem,41,0.976,2.9,0.983
+mndwi,Tharthar,44,1.0,0.4,0.845
+dynamic_world,Al Massira,46,0.979,1.0,0.959
+dynamic_world,Al Wahda,43,0.956,0.8,0.893
+dynamic_world,Beni Haroun,41,1.0,1.1,0.546
+dynamic_world,Bin El Ouidane,48,1.0,2.9,0.977
+dynamic_world,Darbandikhan,36,0.973,3.1,0.996
+dynamic_world,Dez,42,0.955,5.2,0.894
+dynamic_world,Dukan,44,1.0,1.3,0.985
+dynamic_world,Haditha (Qadisiyah),41,1.0,2.0,0.996
+dynamic_world,Karkheh,43,1.0,3.8,0.978
+dynamic_world,Lake Assad (Tabqa),40,0.976,0.6,0.991
+dynamic_world,Lake Nasser,56,1.0,1.3,0.994
+dynamic_world,Merowe,57,1.0,5.9,0.573
+dynamic_world,Mosul,40,1.0,2.1,0.978
+dynamic_world,Sidi Salem,37,0.881,2.9,0.988
+dynamic_world,Tharthar,44,1.0,0.5,0.995
+radar,Al Massira,47,1.0,5.3,0.98
+radar,Al Wahda,45,1.0,1.5,0.914
+radar,Beni Haroun,41,1.0,1.9,0.292
+radar,Bin El Ouidane,48,1.0,7.2,0.93
+radar,Darbandikhan,37,1.0,3.7,0.986
+radar,Dez,44,1.0,4.4,0.772
+radar,Dukan,44,1.0,1.8,0.934
+radar,Haditha (Qadisiyah),41,1.0,5.3,0.936
+radar,Karkheh,43,1.0,4.0,0.937
+radar,Lake Assad (Tabqa),41,1.0,1.0,0.918
+radar,Lake Nasser,56,1.0,3.3,0.986
+radar,Merowe,57,1.0,2.2,0.742
+radar,Mosul,40,1.0,3.3,0.948
+radar,Sidi Salem,42,1.0,6.9,0.97
+radar,Tharthar,44,1.0,8.1,0.644
+combined,Al Massira,47,1.0,1.1,0.996
+combined,Al Wahda,45,1.0,0.9,0.901
+combined,Beni Haroun,41,1.0,3.1,0.624
+combined,Bin El Ouidane,48,1.0,1.9,0.954
+combined,Darbandikhan,37,1.0,4.1,0.977
+combined,Dez,44,1.0,6.0,0.72
+combined,Dukan,44,1.0,1.8,0.994
+combined,Haditha (Qadisiyah),41,1.0,6.6,0.986
+combined,Karkheh,43,1.0,5.4,0.83
+combined,Lake Assad (Tabqa),41,1.0,1.8,0.639
+combined,Lake Nasser,56,1.0,2.3,0.946
+combined,Merowe,57,1.0,2.7,0.595
+combined,Mosul,40,1.0,1.0,0.984
+combined,Sidi Salem,42,1.0,3.2,0.983
+combined,Tharthar,44,1.0,0.4,0.845
