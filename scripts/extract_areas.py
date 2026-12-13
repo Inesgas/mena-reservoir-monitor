@@ -124,8 +124,8 @@ def main():
             continue
         geom = outline(r)
         big = r.half_width_deg > 1
-        if r.name not in set(shapes.name):
-            shapes.loc[len(shapes)] = [r.name, round(geom.area(100).divide(1e6).getInfo(), 1)]
+        shapes = shapes[shapes.name != r.name]
+        shapes.loc[len(shapes)] = [r.name, round(geom.area(100).divide(1e6).getInfo(), 1)]
         new = []
         # one year per request keeps the number of parallel sums within Earth Engine's limit
         if not jrc_done:

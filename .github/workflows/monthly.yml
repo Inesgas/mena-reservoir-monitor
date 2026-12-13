@@ -26,6 +26,7 @@ jobs:
       - run: python -m pytest -q tests
       - run: python scripts/extract_areas.py
       - run: python scripts/build_series.py
+      - run: python scripts/storage_check.py
       - run: python scripts/make_figures.py
       - name: Save
         if: always()

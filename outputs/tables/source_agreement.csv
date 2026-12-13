@@ -1,16 +1,16 @@
-name,months_both,correlation,slope,offset_km2
-Al Massira,47,0.995,1.033,-0.19
-Al Wahda,43,0.918,0.963,3.32
-Beni Haroun,41,0.525,0.197,27.71
-Bin El Ouidane,48,0.95,0.942,1.94
-Darbandikhan,34,0.979,0.897,10.85
-Dez,41,0.724,0.481,25.72
-Dukan,44,0.983,0.922,19.12
-Haditha (Qadisiyah),41,0.974,0.864,80.22
-Karkheh,40,0.838,0.589,54.06
-Lake Assad (Tabqa),40,0.67,0.531,313.9
-Lake Nasser,54,0.966,0.915,928.95
-Merowe,52,0.959,0.818,152.11
-Mosul,40,0.983,0.977,10.08
-Sidi Salem,41,0.973,0.933,1.62
-Tharthar,44,0.815,0.52,948.4
+name,months_both,correlation,scale_factor,median_abs_difference_pct
+Al Massira,44,0.995,1.029,1.1
+Al Wahda,48,0.963,1.005,0.9
+Beni Haroun,44,0.684,1.02,2.9
+Bin El Ouidane,41,0.989,1.03,1.4
+Darbandikhan,38,0.972,1.083,4.4
+Dez,40,0.786,1.064,5.9
+Dukan,45,0.989,1.024,1.8
+Haditha (Qadisiyah),40,0.979,1.102,6.6
+Karkheh,37,0.92,1.074,5.2
+Lake Assad (Tabqa),40,0.67,1.021,1.8
+Lake Nasser,55,0.964,1.077,2.4
+Merowe,55,0.972,1.03,2.2
+Mosul,43,0.965,1.018,1.4
+Sidi Salem,43,0.988,0.999,2.7
+Tharthar,45,0.971,1.007,0.4

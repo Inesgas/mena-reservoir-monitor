@@ -9,11 +9,19 @@ as water. Pixels never or rarely water (occurrence under 5%) are never filled.
 The percentile is chosen on the 2017-2021 overlap, where the same months were observed by Landsat
 (JRC) and Sentinel-2: for partly seen Landsat months, the corrected area is compared with the
 Sentinel-2 area of a well-observed month. The Landsat and Sentinel-2 records are then joined by a
-straight line fitted per reservoir over months both observed well, so that 2022 onward continues
-the 2002-2021 record without a jump.
+single scale factor per reservoir, the median ratio of the two over months both observed well, so
+that 2022 onward continues the 2002-2021 record without a jump. A ratio keeps the size of the
+month-to-month changes; a fitted line would shrink them wherever the two records agree less closely.
+A month is removed as a spike when, after the reservoir's usual seasonal cycle is taken out, it lies
+more than 15% of the reservoir's typical area below both, or above both, of its neighbours (the
+medians of the two months before and the two after). A large reservoir does not lose that much
+water and regain it within weeks beyond its normal seasonal swing; such months are misclassified
+scenes (haze, shadow, glint). Merowe is left unfiltered: it is drawn down each summer and refilled
+by the Nile flood within weeks, so its fastest changes are real. The latest month cannot be tested
+this way and is provisional. Merowe (filled 2008-09) and Beni Haroun (filled 2003-2011) are kept from their first full year.
 
 Outputs: outputs/tables/area_series.csv, area_summary.csv, source_agreement.csv,
-gap_correction_check.csv
+gap_correction_check.csv, spikes_removed.csv
 """
 import sys
 from pathlib import Path
@@ -61,30 +69,51 @@ check.to_csv(TAB / "gap_correction_check.csv", index=False)
 a["area"] = a[f"filled_{best}"]
 a = a[a.seen_share >= MIN_SEEN]
 
+def despike(x, limit=0.15, on=True):
+    """Drop isolated months far outside both neighbours, measured on departures from the
+    reservoir's own seasonal cycle; returns the kept series and the dropped dates."""
+    x = x.sort_index()
+    if not on:
+        return x, []
+    clim = x.groupby(x.index.month).median()
+    a = (x - clim.reindex(x.index.month).to_numpy()).to_numpy()
+    tol = limit * x.median(); bad = []
+    for i in range(2, len(a) - 1):
+        before, after = np.median(a[i - 2:i]), np.median(a[i + 1:i + 3])
+        if a[i] < min(before, after) - tol or a[i] > max(before, after) + tol:
+            bad.append(x.index[i])
+    return x.drop(bad), bad
+
+
 # --- join the two records ---------------------------------------------------------------------
-series, agree = [], []
+series, agree, spikes = [], [], []
 for name, g in a.groupby("name"):
-    j = g[g.source == "JRC"].set_index("date").area
-    s = g[g.source == "Sentinel-2"].set_index("date").area
-    pair = pd.concat([j, s], axis=1, keys=["jrc", "s2"]).dropna()
+    on = res.spike_filter[name] == "yes"
+    j, bj = despike(g[g.source == "JRC"].set_index("date").area, on=on)
+    s, bs = despike(g[g.source == "Sentinel-2"].set_index("date").area, on=on)
+    spikes += [{"name": name, "source": "JRC", "date": d.strftime("%Y-%m")} for d in bj]
+    spikes += [{"name": name, "source": "Sentinel-2", "date": d.strftime("%Y-%m")} for d in bs]
+    pair = pd.concat([j, s], axis=1, keys=["jrc", "s2"], sort=True).dropna()
     if len(pair) >= 12:
-        b, c = np.polyfit(pair.s2, pair.jrc, 1)
+        k = float((pair.jrc / pair.s2).median())
         r = float(np.corrcoef(pair.s2, pair.jrc)[0, 1])
-        mape = float(((b * pair.s2 + c - pair.jrc).abs() / pair.jrc).median())
+        diff = float(((k * pair.s2 - pair.jrc).abs() / pair.jrc).median())
     else:
-        b, c, r, mape = 1.0, 0.0, np.nan, np.nan
-    agree.append({"name": name, "months_both": len(pair), "correlation": round(r, 3), "slope": round(b, 3),
-                  "offset_km2": round(c, 2), "median_abs_difference_pct": round(100 * mape, 1)})
-    s_adj = (b * s + c).where(lambda x: x.index > pd.Timestamp("2021-12-01")).dropna()
+        k, r, diff = 1.0, np.nan, np.nan
+    agree.append({"name": name, "months_both": len(pair), "correlation": round(r, 3), "scale_factor": round(k, 3),
+                  "median_abs_difference_pct": round(100 * diff, 1)})
+    s_adj = (k * s).where(lambda x: x.index > pd.Timestamp("2021-12-01")).dropna()
     full = pd.concat([j, s_adj]).sort_index()
+    full = full[full.index.year >= res.operating_from[name]]
     series.append(pd.DataFrame({"name": name, "country": res.country[name], "date": full.index, "area_km2": full.values,
                                 "source": np.where(full.index <= pd.Timestamp("2021-12-01"), "Landsat (JRC)", "Sentinel-2")}))
 S = pd.concat(series, ignore_index=True)
 S["month"] = S.date.dt.month
 clim = S[S.date.dt.year.between(2002, 2021)].groupby(["name", "month"]).area_km2.mean()
 S["anomaly_share"] = S.area_km2 / pd.MultiIndex.from_arrays([S.name, S.month]).map(clim).to_numpy() - 1
-S.drop(columns="month").round(3).to_csv(TAB / "area_series.csv", index=False)
+S.drop(columns="month").round({"area_km2": 2, "anomaly_share": 3}).to_csv(TAB / "area_series.csv", index=False)
 pd.DataFrame(agree).to_csv(TAB / "source_agreement.csv", index=False)
+pd.DataFrame(spikes, columns=["name", "source", "date"]).to_csv(TAB / "spikes_removed.csv", index=False)
 
 rows = []
 for name, g in S.groupby("name", sort=False):
@@ -93,7 +122,7 @@ for name, g in S.groupby("name", sort=False):
     yr = g.area_km2.groupby(g.index.year).mean()
     yr = yr[g.area_km2.groupby(g.index.year).size() >= 6]
     last12 = g[g.index > g.index.max() - pd.DateOffset(months=12)]
-    rows.append({"name": name, "country": g.country.iloc[0], "mean_2002_2021_km2": round(base.mean(), 1),
+    rows.append({"name": name, "country": g.country.iloc[0], "baseline_from": int(g.index.year.min()), "mean_2002_2021_km2": round(base.mean(), 1),
                  "max_km2": round(g.area_km2.max(), 1), "min_km2": round(g.area_km2.min(), 1),
                  "min_month": g.area_km2.idxmin().strftime("%Y-%m"), "lowest_year": int(yr.idxmin()),
                  "last_12_months_km2": round(last12.area_km2.mean(), 1),

@@ -1,16 +1,16 @@
-name,country,lon,lat,half_width_deg
-Mosul,Iraq,42.80,36.70,0.35
-Tharthar,Iraq,43.30,34.00,0.45
-Haditha (Qadisiyah),Iraq,42.25,34.25,0.40
-Dukan,Iraq,44.95,35.95,0.25
-Darbandikhan,Iraq,45.75,35.15,0.20
-Lake Assad (Tabqa),Syria,38.35,35.95,0.45
-Lake Nasser,Egypt,32.40,22.60,1.80
-Merowe,Sudan,32.10,18.80,0.70
-Al Massira,Morocco,-7.65,32.45,0.30
-Al Wahda,Morocco,-5.17,34.60,0.30
-Bin El Ouidane,Morocco,-6.45,32.10,0.20
-Beni Haroun,Algeria,6.25,36.55,0.15
-Sidi Salem,Tunisia,9.35,36.60,0.20
-Karkheh,Iran,47.95,32.50,0.30
-Dez,Iran,48.45,32.70,0.25
+name,country,lon,lat,half_width_deg,operating_from,spike_filter
+Mosul,Iraq,42.80,36.70,0.35,2002,yes
+Tharthar,Iraq,43.30,34.00,0.45,2002,yes
+Haditha (Qadisiyah),Iraq,42.25,34.25,0.40,2002,yes
+Dukan,Iraq,44.95,35.95,0.25,2002,yes
+Darbandikhan,Iraq,45.75,35.15,0.20,2002,yes
+Lake Assad (Tabqa),Syria,38.35,35.95,0.45,2002,yes
+Lake Nasser,Egypt,32.40,22.60,1.80,2002,yes
+Merowe,Sudan,32.10,18.80,0.70,2009,no
+Al Massira,Morocco,-7.65,32.45,0.30,2002,yes
+Al Wahda,Morocco,-5.17,34.60,0.30,2002,yes
+Bin El Ouidane,Morocco,-6.45,32.10,0.20,2002,yes
+Beni Haroun,Algeria,6.25,36.55,0.15,2012,yes
+Sidi Salem,Tunisia,9.35,36.60,0.20,2002,yes
+Karkheh,Iran,47.95,32.50,0.30,2002,yes
+Dez,Iran,48.45,32.70,0.25,2002,yes

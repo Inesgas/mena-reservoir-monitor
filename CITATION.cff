@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Reservoirs of the Middle East and North Africa from space: monthly water-surface area, 2002 to the present"
+type: software
+authors:
+  - family-names: Gasmi
+    given-names: Ines
+repository-code: "https://github.com/Inesgas/mena-reservoir-monitor"
+url: "https://github.com/Inesgas/mena-reservoir-monitor"
+license: MIT
+date-released: 2026-12-13
+version: 1.0.0
+keywords:
+  - reservoirs
+  - surface water
+  - drought
+  - Middle East and North Africa
+  - Landsat
+  - Sentinel-2
+  - GRACE
+references:
+  - type: software
+    title: "Hidden drought and the water bill of the Middle East and North Africa"
+    authors:
+      - family-names: Gasmi
+        given-names: Ines
+    doi: 10.5281/zenodo.25136039
+    url: "https://github.com/Inesgas/mena-drought-risk-mapping"
+  - type: software
+    title: "Drought early warning for the Middle East and North Africa: forecasts, onset alerts and decision value"
+    authors:
+      - family-names: Gasmi
+        given-names: Ines
+    doi: 10.5281/zenodo.25136041
+    url: "https://github.com/Inesgas/mena-drought-early-warning"

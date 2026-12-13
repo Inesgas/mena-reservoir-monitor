@@ -1,0 +1,12 @@
+{
+  "title": "Reservoirs of the Middle East and North Africa from space: monthly water-surface area, 2002 to the present",
+  "upload_type": "software",
+  "description": "Monthly water-surface area of fifteen major reservoirs in eight countries of the Middle East and North Africa, from Landsat (JRC Global Surface Water, 2002-2021) and Sentinel-2 (2017 onwards), joined into one record, gap-corrected and renewed every month, with a comparison against GRACE/GRACE-FO water storage.",
+  "creators": [{"name": "Gasmi, Ines"}],
+  "license": "cc-by-4.0",
+  "keywords": ["reservoirs", "surface water", "drought", "Middle East and North Africa", "MENA", "Landsat", "Sentinel-2", "GRACE"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.25136039", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.25136041", "relation": "references", "scheme": "doi"}
+  ]
+}
