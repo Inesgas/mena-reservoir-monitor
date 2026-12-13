@@ -7,7 +7,8 @@ not cut off. Inside that outline, water area is counted month by month from two 
 
   JRC Monthly Water History (Landsat), 2002-2021: water and no-data pixels at 30 m
   Sentinel-2, 2017 onwards, through Google's Dynamic World land-cover probabilities (Brown et al.,
-  2022): water where the month's mean water probability exceeds 0.5; at 20 m. Dynamic World
+  2022): water where the month's mean water probability exceeds 0.5, after pixels with a
+  Sentinel-2 cloud probability of 40% or more are removed; at 20 m. Dynamic World
   replaced an MNDWI threshold after the benchmark in scripts/method_check.py, in which it followed
   Landsat more closely at 9 of 15 reservoirs, about as closely at 4 and less closely at Merowe
   and Beni Haroun
@@ -29,7 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_inputs import connect  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-S2_METHOD = "dynamic_world_water_probability_0.5"
+S2_METHOD = "dynamic_world_water_probability_0.5_cloud_probability_under_40"
 
 
 def outline(r):
@@ -87,12 +88,19 @@ def jrc_months(geom, scale, start, end):
 
 def s2_months(geom, scale, start, end):
     dw = ee.ImageCollection("GOOGLE/DYNAMICWORLD/V1").filterBounds(geom).select("water")
+    cp = ee.ImageCollection("COPERNICUS/S2_CLOUD_PROBABILITY").filterBounds(geom)
+    match = ee.Join.saveFirst("cp")
+    same = ee.Filter.equals(leftField="system:index", rightField="system:index")
+
+    def clear(img):   # Dynamic World can call cloud and shadow water: drop pixels likely to be cloud
+        prob = ee.Image(img.get("cp")).select("probability")
+        return img.updateMask(prob.lt(40))
     months = pd.date_range(start, end, freq="MS")
     feats = []
     for m in months:
         s, e = m.strftime("%Y-%m-%d"), (m + pd.offsets.MonthBegin(1)).strftime("%Y-%m-%d")
         # a month with no scenes becomes a fully masked image, counted as unseen
-        scenes = dw.filterDate(s, e)
+        scenes = ee.ImageCollection(match.apply(dw.filterDate(s, e), cp.filterDate(s, e), same)).map(clear)
         empty = ee.Image.constant(0).toFloat().rename("water").updateMask(ee.Image(0))
         p = ee.Image(ee.Algorithms.If(scenes.size().gt(0), scenes.mean(), empty))
         water = p.gt(0.5).unmask(0)
