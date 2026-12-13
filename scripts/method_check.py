@@ -28,12 +28,6 @@ from extract_areas import outline  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def sums(water, seen, geom, scale):
-    area = ee.Image.pixelArea().divide(1e6)
-    img = ee.Image.cat([area.multiply(water.unmask(0)), area.multiply(seen.unmask(0)), area])
-    return img.reduceRegion(ee.Reducer.sum().repeat(3), geom, scale, maxPixels=1e11, tileScale=4).get("sum")
-
-
 def month_feature(geom, scale, m):
     s, e = m.strftime("%Y-%m-%d"), (m + pd.offsets.MonthBegin(1)).strftime("%Y-%m-%d")
     empty = ee.Image.constant(0).toFloat().updateMask(ee.Image(0))
@@ -48,11 +42,12 @@ def month_feature(geom, scale, m):
           .filter(ee.Filter.eq("instrumentMode", "IW")).filter(ee.Filter.listContains("transmitterReceiverPolarisation", "VV"))
           .select("VV"))
     vv = ee.Image(ee.Algorithms.If(s1.size().gt(0), s1.median().focalMedian(30, "circle", "meters"), empty))
-    return ee.Feature(None, {
-        "date": s,
-        "mndwi": sums(mndwi.gt(0), mndwi.mask().gt(0), geom, scale),
-        "dynamic_world": sums(dwp.gt(0.5), dwp.mask().gt(0), geom, scale),
-        "radar": sums(vv.lt(-16), vv.mask().gt(0), geom, scale)})
+    area = ee.Image.pixelArea().divide(1e6)
+    bands = {"mndwi_w": mndwi.gt(0), "mndwi_s": mndwi.mask().gt(0), "dynamic_world_w": dwp.gt(0.5),
+             "dynamic_world_s": dwp.mask().gt(0), "radar_w": vv.lt(-16), "radar_s": vv.mask().gt(0)}
+    img = ee.Image.cat([area.multiply(b.unmask(0)).rename(k) for k, b in bands.items()] + [area.rename("all")])
+    sums = img.reduceRegion(ee.Reducer.sum(), geom, scale, maxPixels=1e11, tileScale=4)
+    return ee.Feature(None, sums).set("date", s)
 
 
 def main():
@@ -62,7 +57,7 @@ def main():
     rows = []
     for r in res.itertuples():
         geom = outline(r); scale = 60 if r.half_width_deg > 1 else 20
-        for chunk in np.array_split(months, 10):
+        for chunk in np.array_split(months, 15):
             fc = ee.FeatureCollection([month_feature(geom, scale, m) for m in chunk])
             for k in range(8):
                 try:
@@ -74,7 +69,7 @@ def main():
             for f in feats:
                 p = f["properties"]
                 for meth in ("mndwi", "dynamic_world", "radar"):
-                    w, seen, tot = p[meth]
+                    w, seen, tot = p[f"{meth}_w"], p[f"{meth}_s"], p["all"]
                     rows.append({"name": r.name, "date": p["date"], "method": meth, "water_km2": w,
                                  "seen_share": seen / tot if tot else 0.0})
         print(r.name, flush=True)
