@@ -40,19 +40,25 @@ def outline(r):
     return ee.Geometry(body.buffer(500, 100).simplify(30).getInfo())
 
 
-def fetch(fc, tries=6):
+def fetch(fc, tries=8):
     """Rows of a feature collection, waiting and retrying while Earth Engine is busy."""
     for k in range(tries):
         try:
-            rows = [f["properties"] for f in fc.getInfo()["features"]]
-            for r in rows:
-                for h in ("hist_water", "hist_unseen"):
-                    r[h] = json.dumps([[int(o), round(v, 4)] for o, v in r.get(h) or []])
+            rows = []
+            for f in fc.getInfo()["features"]:
+                pr = f["properties"]
+                hw, hu, tot = [], [], 0.0
+                for d in pr.get("groups") or []:
+                    w, u, t = d["sum"]
+                    hw.append([int(d["occ"]), round(w, 4)]); hu.append([int(d["occ"]), round(u, 4)]); tot += t
+                water, unseen = sum(v for _, v in hw), sum(v for _, v in hu)
+                rows.append({"date": pr["date"], "water_km2": water, "seen_share": 1 - unseen / tot if tot else 0.0,
+                             "hist_water": json.dumps(hw), "hist_unseen": json.dumps(hu)})
             return rows
         except ee.EEException as e:
             if k == tries - 1 or not any(w in str(e) for w in ("concurrent", "Too many", "timed out", "429", "503")):
                 raise
-            time.sleep(20 * (k + 1))
+            time.sleep(30 * (k + 1))
 
 
 def occurrence_class():
@@ -60,18 +66,11 @@ def occurrence_class():
 
 
 def month_stats(water, seen, geom, scale, date):
-    """Water, seen and total area, and the occurrence histograms of water and of unseen pixels."""
-    area = ee.Image.pixelArea()
-    a = ee.Image.cat([water.rename("water"), seen.rename("seen"), ee.Image(1).rename("all")]).multiply(area)
-    s = a.reduceRegion(ee.Reducer.sum(), geom, scale, maxPixels=1e11, tileScale=4)
-    def hist(mask):
-        g = area.updateMask(mask).addBands(occurrence_class()).reduceRegion(ee.Reducer.sum().group(1, "occ"), geom, scale,
-                                                             maxPixels=1e11, tileScale=4)
-        return ee.List(g.get("groups")).map(lambda d: ee.List([ee.Dictionary(d).get("occ"),
-                                                                ee.Number(ee.Dictionary(d).get("sum")).divide(1e6)]))
-    return ee.Feature(None, {"date": date, "water_km2": ee.Number(s.get("water")).divide(1e6),
-                             "seen_share": ee.Number(s.get("seen")).divide(s.get("all")),
-                             "hist_water": hist(water), "hist_unseen": hist(seen.Not())})
+    """One grouped sum per month: water, unseen and total area in each occurrence class."""
+    area = ee.Image.pixelArea().divide(1e6)
+    img = ee.Image.cat([area.multiply(water), area.multiply(seen.Not()), area, occurrence_class()])
+    g = img.reduceRegion(ee.Reducer.sum().repeat(3).group(3, "occ"), geom, scale, maxPixels=1e11, tileScale=4)
+    return ee.Feature(None, {"date": date, "groups": g.get("groups")})
 
 
 def jrc_months(geom, scale, start, end):
