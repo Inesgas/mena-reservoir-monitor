@@ -55,7 +55,8 @@ def fetch(fc, tries=6):
             time.sleep(20 * (k + 1))
 
 
-OCC = ee.Image("JRC/GSW1_4/GlobalSurfaceWater").select("occurrence").unmask(0).divide(5).floor().int().rename("occ")
+def occurrence_class():
+    return ee.Image("JRC/GSW1_4/GlobalSurfaceWater").select("occurrence").unmask(0).divide(5).floor().int().rename("occ")
 
 
 def month_stats(water, seen, geom, scale, date):
@@ -64,7 +65,7 @@ def month_stats(water, seen, geom, scale, date):
     a = ee.Image.cat([water.rename("water"), seen.rename("seen"), ee.Image(1).rename("all")]).multiply(area)
     s = a.reduceRegion(ee.Reducer.sum(), geom, scale, maxPixels=1e11, tileScale=4)
     def hist(mask):
-        g = area.updateMask(mask).addBands(OCC).reduceRegion(ee.Reducer.sum().group(1, "occ"), geom, scale,
+        g = area.updateMask(mask).addBands(occurrence_class()).reduceRegion(ee.Reducer.sum().group(1, "occ"), geom, scale,
                                                              maxPixels=1e11, tileScale=4)
         return ee.List(g.get("groups")).map(lambda d: ee.List([ee.Dictionary(d).get("occ"),
                                                                 ee.Number(ee.Dictionary(d).get("sum")).divide(1e6)]))
