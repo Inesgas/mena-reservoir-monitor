@@ -2,6 +2,8 @@
 
 ### The water-surface area of fifteen major reservoirs, month by month from 2002, renewed every month
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163967.svg)](https://doi.org/10.5281/zenodo.25163967)
+
 **This month, in plain language (English and Arabic):** [STATUS.md](STATUS.md)
 
 In October 2024, Al Massira, Morocco's second-largest reservoir, covered 5.6 km². Ten years earlier
@@ -350,7 +352,7 @@ Dr. Ines Gasmi. Reuse is welcome with credit; presenting it, or substantial part
 attribution is not permitted under the licences below.
 
 Gasmi, I. (2026). *Reservoirs of the Middle East and North Africa from space: monthly water-surface
-area, 2002 to the present*. GitHub repository, https://github.com/Inesgas/mena-reservoir-monitor
+area, 2002 to the present*. Zenodo. https://doi.org/10.5281/zenodo.25163967
 
 The text, figures and derived results are licensed under
 [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) (see

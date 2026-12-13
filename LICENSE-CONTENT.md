@@ -10,7 +10,7 @@ You may share and adapt this material for any purpose, provided that you give ap
 to the author, link to the licence, and indicate if changes were made. Credit should name
 Dr. Ines Gasmi and this repository:
 
-Gasmi, I. (2026). *Reservoirs of the Middle East and North Africa from space: monthly water-surface area, 2002 to the present*. https://github.com/Inesgas/mena-reservoir-monitor
+Gasmi, I. (2026). *Reservoirs of the Middle East and North Africa from space: monthly water-surface area, 2002 to the present*. Zenodo. https://doi.org/10.5281/zenodo.25163967
 
 The source code is licensed separately under the MIT licence (see `LICENSE`). Third-party data
 remain under the terms of their providers.
