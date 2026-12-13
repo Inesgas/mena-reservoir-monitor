@@ -17,8 +17,9 @@ A month is removed as a spike when, after the reservoir's usual seasonal cycle i
 more than 15% of the reservoir's typical area below both, or above both, of its neighbours (the
 medians of the two months before and the two after). A large reservoir does not lose that much
 water and regain it within weeks beyond its normal seasonal swing; such months are misclassified
-scenes (haze, shadow, glint). Merowe is left unfiltered: it is drawn down each summer and refilled
-by the Nile flood within weeks, so its fastest changes are real. The latest month cannot be tested
+scenes (haze, shadow, glint). At Merowe, drawn down each summer and refilled by the Nile flood
+within weeks, fast changes are real, so only months under half or over twice both neighbours are
+removed there. The latest month cannot be tested
 this way and is provisional. Merowe (filled 2008-09) and Beni Haroun (filled 2003-2011) are kept from their first full year.
 
 Outputs: outputs/tables/area_series.csv, area_summary.csv, source_agreement.csv,
@@ -80,8 +81,13 @@ def despike(x, limit=0.15, on=True):
     """Drop isolated months far outside both neighbours, measured on departures from the
     reservoir's own seasonal cycle; returns the kept series and the dropped dates."""
     x = x.sort_index()
-    if not on:
-        return x, []
+    if not on:   # reservoirs with fast real swings: only gross failures (under half, or over twice,
+        v = x.to_numpy(); bad = []   # both neighbours) are removed
+        for i in range(2, len(v) - 1):
+            before, after = np.median(v[i - 2:i]), np.median(v[i + 1:i + 3])
+            if v[i] < 0.5 * min(before, after) or v[i] > 2 * max(before, after):
+                bad.append(x.index[i])
+        return x.drop(bad), bad
     clim = x.groupby(x.index.month).median()
     a = (x - clim.reindex(x.index.month).to_numpy()).to_numpy()
     tol = limit * x.median(); bad = []

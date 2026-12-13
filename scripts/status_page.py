@@ -44,7 +44,7 @@ for n in order:
     rows.append({"name": n, "country": summ.country[n], "date": g.index[-1], "km2": last.area_km2,
                  "anom": last.anomaly_share, "year": summ.last_12_vs_mean[n], "k": klass(last.anomaly_share, band)})
 R = pd.DataFrame(rows).sort_values(["k", "anom"])
-pct = lambda x: f"{100 * x:+.0f}%"
+pct = lambda x: "0%" if round(100 * x) == 0 else f"{100 * x:+.0f}%"
 en_month, ar_month = f"{latest:%B %Y}", f"{AR_MONTH[latest.month - 1]} {latest.year}"
 
 lines = [f"# Reservoir status, {en_month}", "",
@@ -59,7 +59,7 @@ for r in R.itertuples():
     stale = "" if r.date == latest else f" (latest: {r.date:%b %Y})"
     lines.append(f"| {en} | {r.name}{stale} | {r.country} | {r.km2:,.0f} | {pct(r.anom)} | {pct(r.year)} |")
 lines += ["", "Classes: well below or above normal means more than 25% from normal; changes smaller than each "
-          "reservoir's measurement noise (3–7%) count as near normal.", "",
+          "reservoir's measurement noise (3–6%) count as near normal.", "",
           "Full record, methods and checks: [README](README.md). Tables: "
           "[area_series.csv](outputs/tables/area_series.csv), [area_summary.csv](outputs/tables/area_summary.csv).",
           "", "---", "", '<div dir="rtl" lang="ar">', "", f"## حالة السدود والخزانات، {ar_month}", "",
@@ -72,7 +72,7 @@ for r in R.itertuples():
     _, ar = CLASSES[r.k]
     lines.append(f"| {ar} | {AR_NAME.get(r.name, r.name)} | {AR_COUNTRY.get(r.country, r.country)} | "
                  f"{r.km2:,.0f} | {pct(r.anom)} | {pct(r.year)} |")
-lines += ["", "أدنى أو أعلى بكثير من المعتاد: أكثر من 25% عن المعتاد. التغيّرات الأصغر من هامش القياس الخاص بكل خزان (3–7%) تُعدّ قريبة من المعتاد.",
+lines += ["", "أدنى أو أعلى بكثير من المعتاد: أكثر من 25% عن المعتاد. التغيّرات الأصغر من هامش القياس الخاص بكل خزان (3–6%) تُعدّ قريبة من المعتاد.",
           "", "</div>", "", "© 2026 Dr. Ines Gasmi · CC BY 4.0", ""]
 (ROOT / "STATUS.md").write_text("\n".join(lines), encoding="utf-8")
 print("\n".join(lines[:22]))

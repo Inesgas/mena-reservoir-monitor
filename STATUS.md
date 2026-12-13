@@ -7,8 +7,8 @@ Water-surface area of the region's major reservoirs in the latest month, against
 | Below normal | Sidi Salem | Tunisia | 28 | -25% | -24% |
 | Below normal | Beni Haroun | Algeria | 32 | -6% | -3% |
 | Near normal | Merowe | Sudan | 770 | -2% | +4% |
-| Near normal | Al Massira | Morocco | 75 | -0% | -16% |
-| Near normal | Lake Assad (Tabqa) | Syria | 650 | +0% | -2% |
+| Near normal | Al Massira | Morocco | 75 | 0% | -16% |
+| Near normal | Lake Assad (Tabqa) | Syria | 650 | 0% | -2% |
 | Near normal | Tharthar | Iraq | 1,760 | +1% | -9% |
 | Near normal | Karkheh | Iran | 88 | +4% | -12% |
 | Above normal | Dez | Iran | 45 | +12% | +3% |
@@ -20,7 +20,7 @@ Water-surface area of the region's major reservoirs in the latest month, against
 | **Well above normal** | Dukan | Iraq | 214 | +45% | +19% |
 | **Well above normal** | Darbandikhan | Iraq | 60 | +48% | +48% |
 
-Classes: well below or above normal means more than 25% from normal; changes smaller than each reservoir's measurement noise (3–7%) count as near normal.
+Classes: well below or above normal means more than 25% from normal; changes smaller than each reservoir's measurement noise (3–6%) count as near normal.
 
 Full record, methods and checks: [README](README.md). Tables: [area_series.csv](outputs/tables/area_series.csv), [area_summary.csv](outputs/tables/area_summary.csv).
 
@@ -37,8 +37,8 @@ Full record, methods and checks: [README](README.md). Tables: [area_series.csv](
 | أدنى من المعتاد | سد سيدي سالم | تونس | 28 | -25% | -24% |
 | أدنى من المعتاد | سد بني هارون | الجزائر | 32 | -6% | -3% |
 | قريب من المعتاد | سد مروي | السودان | 770 | -2% | +4% |
-| قريب من المعتاد | سد المسيرة | المغرب | 75 | -0% | -16% |
-| قريب من المعتاد | بحيرة الأسد (الطبقة) | سوريا | 650 | +0% | -2% |
+| قريب من المعتاد | سد المسيرة | المغرب | 75 | 0% | -16% |
+| قريب من المعتاد | بحيرة الأسد (الطبقة) | سوريا | 650 | 0% | -2% |
 | قريب من المعتاد | بحيرة الثرثار | العراق | 1,760 | +1% | -9% |
 | قريب من المعتاد | سد الكرخة | إيران | 88 | +4% | -12% |
 | أعلى من المعتاد | سد دز | إيران | 45 | +12% | +3% |
@@ -50,7 +50,7 @@ Full record, methods and checks: [README](README.md). Tables: [area_series.csv](
 | **أعلى بكثير من المعتاد** | سد دوكان | العراق | 214 | +45% | +19% |
 | **أعلى بكثير من المعتاد** | سد دربندخان | العراق | 60 | +48% | +48% |
 
-أدنى أو أعلى بكثير من المعتاد: أكثر من 25% عن المعتاد. التغيّرات الأصغر من هامش القياس الخاص بكل خزان (3–7%) تُعدّ قريبة من المعتاد.
+أدنى أو أعلى بكثير من المعتاد: أكثر من 25% عن المعتاد. التغيّرات الأصغر من هامش القياس الخاص بكل خزان (3–6%) تُعدّ قريبة من المعتاد.
 
 </div>
 

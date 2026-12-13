@@ -4,7 +4,7 @@
 
 **This month, in plain language (English and Arabic):** [STATUS.md](STATUS.md)
 
-In September 2024, Al Massira, Morocco's second-largest reservoir, covered 5.6 km². Ten years earlier
+In October 2024, Al Massira, Morocco's second-largest reservoir, covered 5.6 km². Ten years earlier
 it had covered 120 km². For four decades it had supplied drinking water to Casablanca, and more
 recently Marrakech, and irrigation water to the Doukkala plain. By 2021 irrigation from it had been
 stopped to save the water for the cities, and by the end of the 2018–2024 drought all but 5% of its
@@ -13,9 +13,9 @@ was back to its 2002–2021 average, and Al Wahda, the country's largest reservo
 largest extent since 2002.
 
 Iraq tells a similar story. Its five main reservoirs (Mosul, Tharthar, Haditha, Dukan
-and Darbandikhan) together covered 1,782 km² in November 2023, two-thirds of their 2002–2021
-average. In December 2025 the Mosul reservoir covered 87 km², a third of its average and the lowest
-in 24 years. Eleven months later the five covered 2,796 km², 6% more than average.
+and Darbandikhan) together covered 1,797 km² in December 2025, two-thirds of their 2002–2021
+average; a month earlier the Mosul reservoir had covered 91 km², a third of its average and the
+lowest in 24 years. Eleven months later the five covered 2,769 km², 5% more than average.
 
 These are the swings that matter most for water security in the region, and they are rarely
 published as they happen. National agencies measure their reservoirs, but few release the records,
@@ -28,23 +28,23 @@ gaps from clouds and sensor faults filled by a tested correction. It is renewed 
 ## What the record shows
 
 * **Morocco's drought emptied its reservoirs, and one wet winter refilled most of them.** Al Massira
-  fell from 120 km² (2010–2015 average) to 5.6 km² in September 2024 and Bin El Ouidane to 7.4 km² in
+  fell from 120 km² (2010–2015 average) to 5.6 km² in October 2024 and Bin El Ouidane to 7.5 km² in
   August 2024, both the lowest in the record. Over the winter of 2025–26 Bin El Ouidane went from
-  18 to 36 km², its largest extent since 2002, and Al Wahda from 91 to 119 km², above anything since
+  17 to 36 km², its largest extent since 2002, and Al Wahda from 90 to 116 km², above anything since
   2002. Al Wahda's rise matches reports that the reservoir was close to full by June 2026
   ([Morocco World News, 2026](https://www.moroccoworldnews.com/2026/06/312863/moroccos-largest-dam-nears-full-capacity/)).
-* **Iraq went through its lowest reservoir levels in two and a half decades in 2023–2025.** Mosul,
-  Dukan and Tharthar had their lowest years in 2025, Haditha in 2023, when it averaged 39% of its
-  normal extent. The recovery in 2026 was just as broad: Dukan stood at 126% of its average over the
-  year and Darbandikhan at 155%. Haditha, Mosul and Tharthar refilled more slowly and, over the
-  twelve months to November 2026, were still 36%, 12% and 9% below average.
+* **Iraq went through its lowest reservoir levels in two and a half decades in 2025.** Mosul,
+  Dukan and Tharthar had their lowest years in 2025; Haditha fell in 2023 to 44% of its normal
+  extent, as low as in the 2009 drought. The recovery in 2026 was just as broad: Dukan stood at 125%
+  of its average over the year and Darbandikhan at 155%. Haditha, Mosul and Tharthar refilled more
+  slowly and, over the twelve months to November 2026, were still 25%, 11% and 9% below average.
 * **Tunisia's Sidi Salem has not recovered.** It was below its 2002–2021 average in ten of the
-  eleven years since 2016, and between 2022 and 2025 it held at about 60% to 63% of its average.
-  In November 2026 it was still 28% below average for the time of year.
-* **Lake Assad, Syria's largest reservoir, had its lowest year in 2025** at 86% of its average.
+  eleven years since 2016, and between 2022 and 2025 it held at about 59% to 61% of its average.
+  In November 2026 it was still 25% below average for the time of year.
+* **Lake Assad, Syria's largest reservoir, had its lowest year in 2025** at 90% of its average.
   Its steep banks mean that a small change in area stands for a large change in volume.
 * **The Nile reservoirs are full.** Lake Nasser has been above its 2002–2021 average every year
-  since 2019 and stood 22% above it over the past twelve months. Sudan's Merowe follows the same
+  since 2019 and stood 23% above it over the past twelve months. Sudan's Merowe follows the same
   sharp cycle each year: drawn down before the flood, then refilled within weeks.
 
 ![Where each reservoir stands now](outputs/figures/reservoirs_now.png)
@@ -64,18 +64,18 @@ Reservoir area anomalies, summed over a country's reservoirs, against its GRACE 
 | Country | Reservoirs | Years | Annual r | Annual r, trend removed | Monthly r |
 |---|---|---|---|---|---|
 | Morocco | 3 | 15 | 0.96 | 0.88 | 0.90 |
-| Iraq | 5 | 12 | 0.94 | 0.94 | 0.64 |
-| Egypt | 1 | 23 | 0.04 | 0.88 | 0.04 |
-| Algeria | 1 | 12 | 0.77 | 0.64 | 0.49 |
-| Tunisia | 1 | 18 | 0.76 | 0.63 | 0.72 |
-| Iran | 2 | 22 | 0.14 | 0.68 | 0.12 |
-| Syria | 1 | 22 | 0.65 | 0.31 | 0.45 |
-| Sudan | 1 | 16 | 0.58 | 0.19 | 0.24 |
+| Iraq | 5 | 13 | 0.92 | 0.93 | 0.64 |
+| Egypt | 1 | 23 | 0.05 | 0.87 | 0.05 |
+| Algeria | 1 | 12 | 0.76 | 0.66 | 0.56 |
+| Tunisia | 1 | 18 | 0.76 | 0.62 | 0.73 |
+| Iran | 2 | 22 | 0.10 | 0.68 | 0.11 |
+| Syria | 1 | 22 | 0.53 | 0.38 | 0.45 |
+| Sudan | 1 | 16 | 0.50 | 0.14 | 0.10 |
 
 In Morocco and Iraq the reservoirs and total storage move almost as one: the storage that the
 water bill counts in those countries rises and falls largely with their reservoirs. Egypt is the
 instructive case. The long decline of its groundwater hides the link, and once that trend is
-removed, Lake Nasser follows the year-to-year swings of the country's storage (r = 0.88). Iran
+removed, Lake Nasser follows the year-to-year swings of the country's storage (r = 0.87). Iran
 shows the same pattern more weakly. In Syria and Sudan a single reservoir on a river fed from
 upstream says little about national storage. The comparison stops in 2024, where the storage table
 of the companion study ends.
@@ -106,35 +106,53 @@ Where a reservoir is joined to its river, the outline includes the river reach i
 area; this adds a near-constant area and does not change the anomalies.
 
 **Two satellite records.** From 2002 to 2021, water area comes from the JRC Monthly Water History,
-built from every Landsat scene (30 m). From 2017, it comes from Sentinel-2 surface reflectance
-(Drusch et al., 2012), with cloud, shadow and snow removed using the scene classification (Main-Knorn
-et al., 2017), and water taken where the modified normalised difference water index (Xu, 2006) is
-above zero in the month's median.
+built from every Landsat scene (30 m). From 2017, it comes from Sentinel-2 (Drusch et al., 2012)
+through Dynamic World (Brown et al., 2022), Google's deep-learning land-cover product: a pixel is
+water when its mean water probability over the month exceeds one half.
+
+**Choosing how to detect water.** Four ways of measuring Sentinel-era water were compared with
+Landsat over 2017–2021, in months Landsat saw almost entirely: a threshold on the modified
+normalised difference water index (Xu, 2006) with the scene classification removing cloud
+(Main-Knorn et al., 2017); Dynamic World; Sentinel-1 radar, which sees through cloud (backscatter
+below −16 dB); and the optical index with radar filling cloudy months. Medians over the 15
+reservoirs:
+
+| Method | Difference from Landsat | Agreement of monthly anomalies (r) | Months usable |
+|---|---|---|---|
+| Dynamic World (used) | 2.0% | 0.98 | 100% |
+| Water index (MNDWI) | 2.3% | 0.95 | 98% |
+| Water index, radar in cloudy months | 2.3% | 0.95 | 100% |
+| Sentinel-1 radar | 3.7% | 0.93 | 100% |
+
+Dynamic World followed Landsat more closely at 9 of the 15 reservoirs, most of all where the water
+index struggled: Lake Assad (r = 0.99 against 0.64), Tharthar (1.00 against 0.84) and Karkheh (0.98
+against 0.86). It did less well at Merowe and Beni Haroun. Radar added nothing that the optical
+records did not already give.
 
 **Filling the gaps.** Landsat 7 has had stripes of missing data since 2003, and clouds hide parts of
 many scenes. Leaving out every month that is not fully seen would throw away most of the record
 before 2013; counting only what is seen would underestimate the area. Following the idea of Zhao and
 Gao (2018), the water that is seen shows how far the water reached that month on the long-term
 occurrence map. Unseen pixels at or above that occurrence are counted as water, and pixels that are
-rarely water are never filled. The correction was tested on the 34 months of 2017–2021, at 13
+rarely water are never filled. The correction was tested on the 32 months of 2017–2021, at 13
 reservoirs, in which Landsat saw only part of a reservoir while Sentinel-2 saw all of it:
 
 | | Median error | Median absolute error | Within 10% |
 |---|---|---|---|
-| Seen area only | −16.2% | 16.2% | 32% |
-| Corrected, shoreline at the 2nd percentile (used) | −0.6% | 4.9% | 62% |
-| Corrected, 5th percentile | −2.8% | 6.9% | 62% |
-| Corrected, 10th percentile | −4.5% | 7.5% | 62% |
-| Corrected, 20th percentile | −6.6% | 9.2% | 53% |
+| Seen area only | −17.4% | 17.4% | 28% |
+| Corrected, shoreline at the 2nd percentile (used) | −0.2% | 2.8% | 75% |
+| Corrected, 5th percentile | −2.1% | 3.2% | 78% |
+| Corrected, 10th percentile | −3.4% | 3.5% | 75% |
+| Corrected, 20th percentile | −4.2% | 5.4% | 69% |
 
 Chosen one reservoir at a time on the other twelve only, the correction keeps the same error
-(4.9%, bias −0.6%), so the choice is not tuned to the test. Months in which less than half of the
-reservoir was seen are left out. Even so, the record is thinner before 2013: roughly half of all
-months survive in 2002–2012, against four in five afterwards.
+(2.8%, bias −0.2%), so the choice is not tuned to the test. Months in which less than half of the
+reservoir was seen are left out. Even so, the record is thinner before 2013: 55% of all months
+survive in 2002–2012, against 82% in 2013–2021.
 
 **One record from two satellites.** Over the months both observed well, Landsat and Sentinel-2 differ
-by a median of 0.5% (Tharthar) to 6.5% (Haditha). The Sentinel-2 areas are put on the Landsat scale
-with one factor per reservoir, the median ratio of the two (1.00 to 1.11), so that the record runs
+by a median of 0.5% (Tharthar) to 5.8% (Merowe). The Sentinel-2 areas are put on the Landsat scale
+with one factor per reservoir, the median ratio of the two (0.96 to 1.06), so that the record runs
 on from 2022 without a jump. A ratio keeps the size of the month-to-month changes, which a fitted
 line would shrink.
 
@@ -142,10 +160,10 @@ line would shrink.
 is taken out, it lies far below or above both of its neighbours: more than 15% of the reservoir's
 typical area beyond the two months before and the two after. Large reservoirs do not lose that much
 water and regain it within weeks, and such months are scenes spoilt by haze, shadow or glint. This
-removes 108 months, about 3% of the record, most of them at Darbandikhan, Dez and Haditha, where
-cloud, mountain shadow and shallow margins make scenes harder to read, and at Al Massira and Bin El
-Ouidane when they were nearly empty. Merowe is left unfiltered, as its fast summer changes are real.
-Merowe enters the record from 2009, once it was filled, and Beni Haroun from 2012.
+removes 58 months, under 2% of the record, most of them Landsat months at Al Massira when it was
+nearly empty and at Darbandikhan, in mountains with frequent cloud and deep shadow. At Merowe,
+drawn down each summer and refilled by the Nile flood within weeks, fast changes are real, so only
+months under half or over twice both neighbours are removed there. Merowe enters the record from 2009, once it was filled, and Beni Haroun from 2012.
 
 ## How far the results can be trusted
 
@@ -156,14 +174,13 @@ Merowe enters the record from 2009, once it was filled, and Beni Haroun from 201
 * **The latest month is provisional.** It cannot yet be checked against the month after it, and
   Sentinel-2 scenes can arrive late. Each update takes the two latest months again.
 * **Small changes are within the noise.** After 2021 the record rests on Sentinel-2 put on the
-  Landsat scale; the two differ by 0.5% to 6.5% depending on the reservoir. A change smaller than
+  Landsat scale; the two differ by 0.5% to 5.8% depending on the reservoir. A change smaller than
   that is reported as near normal and drawn in grey.
 * **Some outlines include river reaches.** At Lake Assad, Merowe and Mosul the outline takes in the
   river where it joins the reservoir. This adds a near-constant area, so percentage changes there
   are somewhat smaller than the reservoir's own.
 * **Cloud and terrain.** The mountain reservoirs of Iraq and Iran are seen less often in winter, and
-  their records are noisier. Lake Assad's sharp drop in October 2026 rests on one month and will be
-  confirmed or removed once December is in.
+  their records are noisier.
 * **No gauge data.** The record uses no national measurements. Where reports exist, they agree: Al
   Massira was reported at about 2% of capacity at its low and about 42% after the recovery
   ([Le360](https://en.le360.ma/economy/moroccos-second-largest-dam-makes-a-strong-comeback-with-11-billion-cubic-meters-in-storage_PBXPBUY7TVBAZAH7EYR4MEN2IM/)),
@@ -182,9 +199,13 @@ Merowe enters the record from 2009, once it was filled, and Beni Haroun from 201
 * `outputs/tables/area_summary.csv`: averages, lowest months and years, the last twelve months.
 * `outputs/tables/gap_correction_check.csv`, `source_agreement.csv`, `spikes_removed.csv`: the checks
   above.
+* `outputs/tables/method_check.csv`: the comparison of water-detection methods.
 * `outputs/tables/storage_check.csv`: the comparison with GRACE storage.
 
 ## References
+
+Brown, C. F., Brumby, S. P., Guzder-Williams, B., et al. (2022). Dynamic World, near real-time
+global 10 m land use land cover mapping. *Scientific Data*, 9, 251.
 
 Donchyts, G., Winsemius, H., Baart, F., Dahm, R., Schellekens, J., Gorelick, N., Iceland, C., et al.
 (2022). High-resolution surface water dynamics in Earth's small and medium-sized reservoirs.
