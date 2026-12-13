@@ -157,28 +157,27 @@ Al Massira,Morocco,2021-07-01,33.8,Landsat (JRC),-0.531
 Al Massira,Morocco,2021-08-01,31.63,Landsat (JRC),-0.547
 Al Massira,Morocco,2021-09-01,29.34,Landsat (JRC),-0.606
 Al Massira,Morocco,2021-10-01,29.83,Landsat (JRC),-0.577
-Al Massira,Morocco,2022-01-01,25.25,Sentinel-2,
+Al Massira,Morocco,2022-01-01,25.28,Sentinel-2,
 Al Massira,Morocco,2022-02-01,25.0,Sentinel-2,-0.724
 Al Massira,Morocco,2022-03-01,25.4,Sentinel-2,-0.644
-Al Massira,Morocco,2022-04-01,26.33,Sentinel-2,-0.669
+Al Massira,Morocco,2022-04-01,26.34,Sentinel-2,-0.669
 Al Massira,Morocco,2022-05-01,25.52,Sentinel-2,-0.682
-Al Massira,Morocco,2022-06-01,22.47,Sentinel-2,-0.702
+Al Massira,Morocco,2022-06-01,22.49,Sentinel-2,-0.701
 Al Massira,Morocco,2022-07-01,20.02,Sentinel-2,-0.722
 Al Massira,Morocco,2022-08-01,19.98,Sentinel-2,-0.714
 Al Massira,Morocco,2022-09-01,16.46,Sentinel-2,-0.779
-Al Massira,Morocco,2022-10-01,16.08,Sentinel-2,-0.772
+Al Massira,Morocco,2022-10-01,16.05,Sentinel-2,-0.773
 Al Massira,Morocco,2022-11-01,18.1,Sentinel-2,-0.76
-Al Massira,Morocco,2022-12-01,15.42,Sentinel-2,
-Al Massira,Morocco,2023-01-01,21.75,Sentinel-2,
-Al Massira,Morocco,2023-02-01,20.98,Sentinel-2,-0.768
+Al Massira,Morocco,2022-12-01,15.44,Sentinel-2,
+Al Massira,Morocco,2023-02-01,21.0,Sentinel-2,-0.768
 Al Massira,Morocco,2023-03-01,22.78,Sentinel-2,-0.681
 Al Massira,Morocco,2023-04-01,20.21,Sentinel-2,-0.746
-Al Massira,Morocco,2023-05-01,18.21,Sentinel-2,-0.773
+Al Massira,Morocco,2023-05-01,18.22,Sentinel-2,-0.773
 Al Massira,Morocco,2023-06-01,21.73,Sentinel-2,-0.711
 Al Massira,Morocco,2023-07-01,19.58,Sentinel-2,-0.728
 Al Massira,Morocco,2023-08-01,14.58,Sentinel-2,-0.791
-Al Massira,Morocco,2023-09-01,11.86,Sentinel-2,-0.841
-Al Massira,Morocco,2023-10-01,15.11,Sentinel-2,-0.786
+Al Massira,Morocco,2023-09-01,11.88,Sentinel-2,-0.841
+Al Massira,Morocco,2023-10-01,15.12,Sentinel-2,-0.786
 Al Massira,Morocco,2023-11-01,10.42,Sentinel-2,-0.862
 Al Massira,Morocco,2023-12-01,8.17,Sentinel-2,
 Al Massira,Morocco,2024-01-01,6.91,Sentinel-2,
@@ -189,33 +188,32 @@ Al Massira,Morocco,2024-05-01,9.59,Sentinel-2,-0.88
 Al Massira,Morocco,2024-06-01,6.03,Sentinel-2,-0.92
 Al Massira,Morocco,2024-07-01,6.43,Sentinel-2,-0.911
 Al Massira,Morocco,2024-08-01,8.03,Sentinel-2,-0.885
-Al Massira,Morocco,2024-09-01,5.79,Sentinel-2,-0.922
+Al Massira,Morocco,2024-09-01,5.8,Sentinel-2,-0.922
 Al Massira,Morocco,2024-10-01,5.58,Sentinel-2,-0.921
 Al Massira,Morocco,2024-11-01,7.54,Sentinel-2,-0.9
 Al Massira,Morocco,2024-12-01,11.22,Sentinel-2,
-Al Massira,Morocco,2025-01-01,12.07,Sentinel-2,
 Al Massira,Morocco,2025-02-01,12.15,Sentinel-2,-0.866
 Al Massira,Morocco,2025-03-01,17.67,Sentinel-2,-0.752
-Al Massira,Morocco,2025-04-01,21.56,Sentinel-2,-0.729
-Al Massira,Morocco,2025-05-01,21.87,Sentinel-2,-0.727
+Al Massira,Morocco,2025-04-01,21.57,Sentinel-2,-0.729
+Al Massira,Morocco,2025-05-01,21.88,Sentinel-2,-0.727
 Al Massira,Morocco,2025-06-01,19.74,Sentinel-2,-0.738
 Al Massira,Morocco,2025-07-01,17.67,Sentinel-2,-0.755
 Al Massira,Morocco,2025-08-01,16.09,Sentinel-2,-0.77
 Al Massira,Morocco,2025-09-01,14.91,Sentinel-2,-0.8
-Al Massira,Morocco,2025-10-01,13.09,Sentinel-2,-0.815
+Al Massira,Morocco,2025-10-01,13.09,Sentinel-2,-0.814
 Al Massira,Morocco,2025-11-01,13.84,Sentinel-2,-0.817
-Al Massira,Morocco,2025-12-01,15.12,Sentinel-2,
+Al Massira,Morocco,2025-12-01,15.13,Sentinel-2,
 Al Massira,Morocco,2026-01-01,27.0,Sentinel-2,
-Al Massira,Morocco,2026-02-01,58.62,Sentinel-2,-0.353
-Al Massira,Morocco,2026-03-01,65.84,Sentinel-2,-0.078
-Al Massira,Morocco,2026-04-01,70.7,Sentinel-2,-0.111
-Al Massira,Morocco,2026-05-01,75.61,Sentinel-2,-0.058
+Al Massira,Morocco,2026-02-01,61.17,Sentinel-2,-0.325
+Al Massira,Morocco,2026-03-01,65.85,Sentinel-2,-0.078
+Al Massira,Morocco,2026-04-01,70.71,Sentinel-2,-0.111
+Al Massira,Morocco,2026-05-01,75.62,Sentinel-2,-0.058
 Al Massira,Morocco,2026-06-01,75.3,Sentinel-2,0.0
-Al Massira,Morocco,2026-07-01,73.99,Sentinel-2,0.026
-Al Massira,Morocco,2026-08-01,73.63,Sentinel-2,0.054
+Al Massira,Morocco,2026-07-01,74.01,Sentinel-2,0.026
+Al Massira,Morocco,2026-08-01,73.64,Sentinel-2,0.054
 Al Massira,Morocco,2026-09-01,73.09,Sentinel-2,-0.019
-Al Massira,Morocco,2026-10-01,73.85,Sentinel-2,0.046
-Al Massira,Morocco,2026-11-01,75.2,Sentinel-2,-0.003
+Al Massira,Morocco,2026-10-01,73.87,Sentinel-2,0.047
+Al Massira,Morocco,2026-11-01,75.21,Sentinel-2,-0.003
 Al Wahda,Morocco,2002-02-01,102.74,Landsat (JRC),0.127
 Al Wahda,Morocco,2002-03-01,102.94,Landsat (JRC),0.1
 Al Wahda,Morocco,2002-04-01,108.56,Landsat (JRC),0.116
@@ -377,63 +375,63 @@ Al Wahda,Morocco,2021-08-01,97.05,Landsat (JRC),0.076
 Al Wahda,Morocco,2021-09-01,95.12,Landsat (JRC),0.073
 Al Wahda,Morocco,2021-10-01,93.17,Landsat (JRC),0.064
 Al Wahda,Morocco,2021-11-01,89.06,Landsat (JRC),0.042
-Al Wahda,Morocco,2022-01-01,90.3,Sentinel-2,
-Al Wahda,Morocco,2022-02-01,88.89,Sentinel-2,-0.025
-Al Wahda,Morocco,2022-03-01,86.43,Sentinel-2,-0.076
-Al Wahda,Morocco,2022-04-01,88.39,Sentinel-2,-0.092
-Al Wahda,Morocco,2022-05-01,87.35,Sentinel-2,-0.108
-Al Wahda,Morocco,2022-06-01,82.69,Sentinel-2,-0.148
+Al Wahda,Morocco,2022-01-01,90.29,Sentinel-2,
+Al Wahda,Morocco,2022-02-01,88.88,Sentinel-2,-0.025
+Al Wahda,Morocco,2022-03-01,86.42,Sentinel-2,-0.077
+Al Wahda,Morocco,2022-04-01,88.41,Sentinel-2,-0.091
+Al Wahda,Morocco,2022-05-01,87.34,Sentinel-2,-0.108
+Al Wahda,Morocco,2022-06-01,82.68,Sentinel-2,-0.148
 Al Wahda,Morocco,2022-07-01,79.54,Sentinel-2,-0.142
-Al Wahda,Morocco,2022-08-01,75.3,Sentinel-2,-0.165
+Al Wahda,Morocco,2022-08-01,75.29,Sentinel-2,-0.165
 Al Wahda,Morocco,2022-09-01,73.61,Sentinel-2,-0.17
-Al Wahda,Morocco,2022-10-01,72.27,Sentinel-2,-0.175
-Al Wahda,Morocco,2022-11-01,71.09,Sentinel-2,-0.168
-Al Wahda,Morocco,2022-12-01,85.57,Sentinel-2,
+Al Wahda,Morocco,2022-10-01,72.25,Sentinel-2,-0.175
+Al Wahda,Morocco,2022-11-01,71.08,Sentinel-2,-0.168
+Al Wahda,Morocco,2022-12-01,85.51,Sentinel-2,
 Al Wahda,Morocco,2023-01-01,89.26,Sentinel-2,
-Al Wahda,Morocco,2023-02-01,90.16,Sentinel-2,-0.011
+Al Wahda,Morocco,2023-02-01,90.17,Sentinel-2,-0.011
 Al Wahda,Morocco,2023-03-01,91.81,Sentinel-2,-0.019
-Al Wahda,Morocco,2023-04-01,90.29,Sentinel-2,-0.072
-Al Wahda,Morocco,2023-05-01,88.02,Sentinel-2,-0.101
-Al Wahda,Morocco,2023-06-01,86.31,Sentinel-2,-0.111
-Al Wahda,Morocco,2023-07-01,83.73,Sentinel-2,-0.097
-Al Wahda,Morocco,2023-08-01,80.66,Sentinel-2,-0.106
+Al Wahda,Morocco,2023-04-01,90.28,Sentinel-2,-0.072
+Al Wahda,Morocco,2023-05-01,88.01,Sentinel-2,-0.101
+Al Wahda,Morocco,2023-06-01,86.3,Sentinel-2,-0.111
+Al Wahda,Morocco,2023-07-01,83.72,Sentinel-2,-0.097
+Al Wahda,Morocco,2023-08-01,80.65,Sentinel-2,-0.106
 Al Wahda,Morocco,2023-09-01,77.93,Sentinel-2,-0.121
-Al Wahda,Morocco,2023-10-01,76.36,Sentinel-2,-0.128
+Al Wahda,Morocco,2023-10-01,76.35,Sentinel-2,-0.128
 Al Wahda,Morocco,2023-11-01,74.73,Sentinel-2,-0.126
 Al Wahda,Morocco,2023-12-01,73.0,Sentinel-2,
-Al Wahda,Morocco,2024-01-01,71.96,Sentinel-2,
+Al Wahda,Morocco,2024-01-01,71.95,Sentinel-2,
 Al Wahda,Morocco,2024-02-01,71.13,Sentinel-2,-0.219
 Al Wahda,Morocco,2024-03-01,77.86,Sentinel-2,-0.168
-Al Wahda,Morocco,2024-04-01,88.96,Sentinel-2,-0.086
+Al Wahda,Morocco,2024-04-01,88.95,Sentinel-2,-0.086
 Al Wahda,Morocco,2024-05-01,90.25,Sentinel-2,-0.078
-Al Wahda,Morocco,2024-06-01,87.52,Sentinel-2,-0.098
+Al Wahda,Morocco,2024-06-01,87.51,Sentinel-2,-0.098
 Al Wahda,Morocco,2024-07-01,84.72,Sentinel-2,-0.086
-Al Wahda,Morocco,2024-08-01,81.38,Sentinel-2,-0.098
+Al Wahda,Morocco,2024-08-01,81.4,Sentinel-2,-0.097
 Al Wahda,Morocco,2024-09-01,79.88,Sentinel-2,-0.099
-Al Wahda,Morocco,2024-10-01,76.82,Sentinel-2,-0.123
+Al Wahda,Morocco,2024-10-01,76.83,Sentinel-2,-0.123
 Al Wahda,Morocco,2024-11-01,75.54,Sentinel-2,-0.116
 Al Wahda,Morocco,2024-12-01,74.46,Sentinel-2,
-Al Wahda,Morocco,2025-01-01,73.36,Sentinel-2,
+Al Wahda,Morocco,2025-01-01,73.34,Sentinel-2,
 Al Wahda,Morocco,2025-02-01,71.96,Sentinel-2,-0.21
-Al Wahda,Morocco,2025-03-01,85.62,Sentinel-2,-0.085
+Al Wahda,Morocco,2025-03-01,85.61,Sentinel-2,-0.085
 Al Wahda,Morocco,2025-04-01,90.43,Sentinel-2,-0.071
 Al Wahda,Morocco,2025-05-01,89.72,Sentinel-2,-0.083
 Al Wahda,Morocco,2025-06-01,86.83,Sentinel-2,-0.105
-Al Wahda,Morocco,2025-07-01,84.24,Sentinel-2,-0.092
+Al Wahda,Morocco,2025-07-01,84.23,Sentinel-2,-0.092
 Al Wahda,Morocco,2025-08-01,81.01,Sentinel-2,-0.102
 Al Wahda,Morocco,2025-09-01,78.15,Sentinel-2,-0.118
 Al Wahda,Morocco,2025-10-01,76.19,Sentinel-2,-0.13
-Al Wahda,Morocco,2025-11-01,73.81,Sentinel-2,-0.136
-Al Wahda,Morocco,2025-12-01,75.14,Sentinel-2,
-Al Wahda,Morocco,2026-01-01,90.33,Sentinel-2,
+Al Wahda,Morocco,2025-11-01,73.93,Sentinel-2,-0.135
+Al Wahda,Morocco,2025-12-01,75.13,Sentinel-2,
+Al Wahda,Morocco,2026-01-01,90.4,Sentinel-2,
 Al Wahda,Morocco,2026-02-01,116.44,Sentinel-2,0.278
-Al Wahda,Morocco,2026-03-01,111.09,Sentinel-2,0.187
-Al Wahda,Morocco,2026-04-01,110.52,Sentinel-2,0.136
-Al Wahda,Morocco,2026-05-01,112.01,Sentinel-2,0.144
-Al Wahda,Morocco,2026-06-01,112.08,Sentinel-2,0.155
-Al Wahda,Morocco,2026-07-01,110.96,Sentinel-2,0.197
+Al Wahda,Morocco,2026-03-01,111.08,Sentinel-2,0.187
+Al Wahda,Morocco,2026-04-01,110.53,Sentinel-2,0.136
+Al Wahda,Morocco,2026-05-01,112.0,Sentinel-2,0.144
+Al Wahda,Morocco,2026-06-01,112.07,Sentinel-2,0.155
+Al Wahda,Morocco,2026-07-01,110.95,Sentinel-2,0.197
 Al Wahda,Morocco,2026-08-01,110.05,Sentinel-2,0.22
-Al Wahda,Morocco,2026-09-01,108.32,Sentinel-2,0.222
+Al Wahda,Morocco,2026-09-01,108.31,Sentinel-2,0.222
 Al Wahda,Morocco,2026-10-01,106.04,Sentinel-2,0.211
 Al Wahda,Morocco,2026-11-01,103.02,Sentinel-2,0.205
 Beni Haroun,Algeria,2012-02-01,35.27,Landsat (JRC),0.016
@@ -521,59 +519,59 @@ Beni Haroun,Algeria,2021-07-01,34.45,Landsat (JRC),-0.006
 Beni Haroun,Algeria,2021-08-01,33.21,Landsat (JRC),-0.027
 Beni Haroun,Algeria,2021-09-01,29.91,Landsat (JRC),-0.121
 Beni Haroun,Algeria,2021-10-01,34.06,Landsat (JRC),-0.021
-Beni Haroun,Algeria,2022-01-01,33.44,Sentinel-2,
+Beni Haroun,Algeria,2022-01-01,33.45,Sentinel-2,
 Beni Haroun,Algeria,2022-02-01,33.6,Sentinel-2,-0.032
 Beni Haroun,Algeria,2022-03-01,33.45,Sentinel-2,-0.047
-Beni Haroun,Algeria,2022-04-01,32.35,Sentinel-2,-0.064
-Beni Haroun,Algeria,2022-05-01,33.01,Sentinel-2,-0.052
+Beni Haroun,Algeria,2022-04-01,32.54,Sentinel-2,-0.058
+Beni Haroun,Algeria,2022-05-01,33.0,Sentinel-2,-0.052
 Beni Haroun,Algeria,2022-06-01,32.31,Sentinel-2,-0.066
-Beni Haroun,Algeria,2022-07-01,31.57,Sentinel-2,-0.089
+Beni Haroun,Algeria,2022-07-01,31.57,Sentinel-2,-0.09
 Beni Haroun,Algeria,2022-08-01,30.77,Sentinel-2,-0.098
 Beni Haroun,Algeria,2022-09-01,30.22,Sentinel-2,-0.112
 Beni Haroun,Algeria,2022-10-01,29.93,Sentinel-2,-0.14
 Beni Haroun,Algeria,2022-11-01,29.67,Sentinel-2,-0.14
-Beni Haroun,Algeria,2022-12-01,29.67,Sentinel-2,
-Beni Haroun,Algeria,2023-01-01,29.79,Sentinel-2,
+Beni Haroun,Algeria,2022-12-01,29.77,Sentinel-2,
+Beni Haroun,Algeria,2023-01-01,29.8,Sentinel-2,
 Beni Haroun,Algeria,2023-02-01,30.53,Sentinel-2,-0.121
 Beni Haroun,Algeria,2023-03-01,31.02,Sentinel-2,-0.116
-Beni Haroun,Algeria,2023-04-01,30.28,Sentinel-2,-0.124
-Beni Haroun,Algeria,2023-05-01,29.86,Sentinel-2,-0.143
-Beni Haroun,Algeria,2023-06-01,32.73,Sentinel-2,-0.054
+Beni Haroun,Algeria,2023-04-01,30.27,Sentinel-2,-0.124
+Beni Haroun,Algeria,2023-05-01,29.87,Sentinel-2,-0.142
+Beni Haroun,Algeria,2023-06-01,32.72,Sentinel-2,-0.054
 Beni Haroun,Algeria,2023-07-01,32.73,Sentinel-2,-0.056
 Beni Haroun,Algeria,2023-08-01,32.08,Sentinel-2,-0.06
 Beni Haroun,Algeria,2023-09-01,31.42,Sentinel-2,-0.077
 Beni Haroun,Algeria,2023-10-01,30.99,Sentinel-2,-0.109
-Beni Haroun,Algeria,2023-11-01,30.71,Sentinel-2,-0.11
+Beni Haroun,Algeria,2023-11-01,30.72,Sentinel-2,-0.109
 Beni Haroun,Algeria,2023-12-01,32.75,Sentinel-2,
-Beni Haroun,Algeria,2024-01-01,34.54,Sentinel-2,
+Beni Haroun,Algeria,2024-01-01,34.58,Sentinel-2,
 Beni Haroun,Algeria,2024-02-01,34.66,Sentinel-2,-0.002
 Beni Haroun,Algeria,2024-03-01,35.58,Sentinel-2,0.014
 Beni Haroun,Algeria,2024-04-01,35.24,Sentinel-2,0.02
 Beni Haroun,Algeria,2024-05-01,34.8,Sentinel-2,-0.001
-Beni Haroun,Algeria,2024-06-01,33.85,Sentinel-2,-0.022
-Beni Haroun,Algeria,2024-07-01,33.52,Sentinel-2,-0.033
+Beni Haroun,Algeria,2024-06-01,33.86,Sentinel-2,-0.022
+Beni Haroun,Algeria,2024-07-01,33.51,Sentinel-2,-0.033
 Beni Haroun,Algeria,2024-08-01,33.19,Sentinel-2,-0.027
-Beni Haroun,Algeria,2024-09-01,32.76,Sentinel-2,-0.037
+Beni Haroun,Algeria,2024-09-01,32.78,Sentinel-2,-0.037
 Beni Haroun,Algeria,2024-10-01,32.5,Sentinel-2,-0.066
 Beni Haroun,Algeria,2024-11-01,32.21,Sentinel-2,-0.066
-Beni Haroun,Algeria,2024-12-01,32.06,Sentinel-2,
+Beni Haroun,Algeria,2024-12-01,32.14,Sentinel-2,
 Beni Haroun,Algeria,2025-01-01,32.38,Sentinel-2,
-Beni Haroun,Algeria,2025-02-01,33.48,Sentinel-2,-0.036
-Beni Haroun,Algeria,2025-03-01,33.54,Sentinel-2,-0.044
+Beni Haroun,Algeria,2025-02-01,33.51,Sentinel-2,-0.035
+Beni Haroun,Algeria,2025-03-01,33.58,Sentinel-2,-0.043
 Beni Haroun,Algeria,2025-04-01,33.88,Sentinel-2,-0.019
 Beni Haroun,Algeria,2025-05-01,34.19,Sentinel-2,-0.018
-Beni Haroun,Algeria,2025-06-01,33.75,Sentinel-2,-0.025
-Beni Haroun,Algeria,2025-07-01,33.58,Sentinel-2,-0.031
+Beni Haroun,Algeria,2025-06-01,33.74,Sentinel-2,-0.025
+Beni Haroun,Algeria,2025-07-01,33.58,Sentinel-2,-0.032
 Beni Haroun,Algeria,2025-08-01,32.98,Sentinel-2,-0.033
-Beni Haroun,Algeria,2025-09-01,32.52,Sentinel-2,-0.044
-Beni Haroun,Algeria,2025-10-01,32.59,Sentinel-2,-0.063
-Beni Haroun,Algeria,2025-11-01,32.36,Sentinel-2,-0.062
+Beni Haroun,Algeria,2025-09-01,32.51,Sentinel-2,-0.044
+Beni Haroun,Algeria,2025-10-01,32.58,Sentinel-2,-0.063
+Beni Haroun,Algeria,2025-11-01,32.35,Sentinel-2,-0.062
 Beni Haroun,Algeria,2025-12-01,33.24,Sentinel-2,
-Beni Haroun,Algeria,2026-01-01,32.17,Sentinel-2,
+Beni Haroun,Algeria,2026-01-01,32.23,Sentinel-2,
 Beni Haroun,Algeria,2026-02-01,35.37,Sentinel-2,0.019
 Beni Haroun,Algeria,2026-04-01,34.98,Sentinel-2,0.013
 Beni Haroun,Algeria,2026-05-01,34.79,Sentinel-2,-0.001
-Beni Haroun,Algeria,2026-06-01,34.38,Sentinel-2,-0.006
+Beni Haroun,Algeria,2026-06-01,34.38,Sentinel-2,-0.007
 Beni Haroun,Algeria,2026-07-01,33.97,Sentinel-2,-0.02
 Beni Haroun,Algeria,2026-08-01,33.52,Sentinel-2,-0.018
 Beni Haroun,Algeria,2026-09-01,33.08,Sentinel-2,-0.028
@@ -746,24 +744,24 @@ Bin El Ouidane,Morocco,2021-08-01,15.61,Landsat (JRC),-0.382
 Bin El Ouidane,Morocco,2021-09-01,14.58,Landsat (JRC),-0.407
 Bin El Ouidane,Morocco,2021-10-01,13.86,Landsat (JRC),-0.421
 Bin El Ouidane,Morocco,2021-11-01,12.89,Landsat (JRC),-0.478
-Bin El Ouidane,Morocco,2022-01-01,12.73,Sentinel-2,-0.556
+Bin El Ouidane,Morocco,2022-01-01,12.75,Sentinel-2,-0.555
 Bin El Ouidane,Morocco,2022-02-01,12.74,Sentinel-2,-0.522
 Bin El Ouidane,Morocco,2022-03-01,12.44,Sentinel-2,-0.541
 Bin El Ouidane,Morocco,2022-04-01,12.15,Sentinel-2,-0.567
-Bin El Ouidane,Morocco,2022-05-01,11.19,Sentinel-2,-0.601
-Bin El Ouidane,Morocco,2022-06-01,10.44,Sentinel-2,-0.626
-Bin El Ouidane,Morocco,2022-07-01,10.49,Sentinel-2,-0.595
+Bin El Ouidane,Morocco,2022-05-01,11.2,Sentinel-2,-0.6
+Bin El Ouidane,Morocco,2022-06-01,10.54,Sentinel-2,-0.622
+Bin El Ouidane,Morocco,2022-07-01,10.51,Sentinel-2,-0.594
 Bin El Ouidane,Morocco,2022-08-01,9.68,Sentinel-2,-0.617
 Bin El Ouidane,Morocco,2022-09-01,9.97,Sentinel-2,-0.594
 Bin El Ouidane,Morocco,2022-10-01,9.32,Sentinel-2,-0.611
 Bin El Ouidane,Morocco,2022-11-01,9.39,Sentinel-2,-0.619
-Bin El Ouidane,Morocco,2022-12-01,10.5,Sentinel-2,
+Bin El Ouidane,Morocco,2022-12-01,10.49,Sentinel-2,
 Bin El Ouidane,Morocco,2023-01-01,10.86,Sentinel-2,-0.621
 Bin El Ouidane,Morocco,2023-02-01,11.01,Sentinel-2,-0.587
 Bin El Ouidane,Morocco,2023-03-01,12.89,Sentinel-2,-0.525
 Bin El Ouidane,Morocco,2023-04-01,13.94,Sentinel-2,-0.504
-Bin El Ouidane,Morocco,2023-05-01,14.0,Sentinel-2,-0.5
-Bin El Ouidane,Morocco,2023-06-01,11.05,Sentinel-2,-0.604
+Bin El Ouidane,Morocco,2023-05-01,14.01,Sentinel-2,-0.5
+Bin El Ouidane,Morocco,2023-06-01,11.19,Sentinel-2,-0.599
 Bin El Ouidane,Morocco,2023-07-01,11.73,Sentinel-2,-0.547
 Bin El Ouidane,Morocco,2023-08-01,11.82,Sentinel-2,-0.532
 Bin El Ouidane,Morocco,2023-09-01,11.06,Sentinel-2,-0.55
@@ -775,7 +773,7 @@ Bin El Ouidane,Morocco,2024-02-01,8.8,Sentinel-2,-0.67
 Bin El Ouidane,Morocco,2024-03-01,9.12,Sentinel-2,-0.664
 Bin El Ouidane,Morocco,2024-04-01,9.7,Sentinel-2,-0.655
 Bin El Ouidane,Morocco,2024-05-01,9.4,Sentinel-2,-0.665
-Bin El Ouidane,Morocco,2024-06-01,8.62,Sentinel-2,-0.691
+Bin El Ouidane,Morocco,2024-06-01,8.71,Sentinel-2,-0.688
 Bin El Ouidane,Morocco,2024-07-01,7.66,Sentinel-2,-0.704
 Bin El Ouidane,Morocco,2024-08-01,7.49,Sentinel-2,-0.703
 Bin El Ouidane,Morocco,2024-09-01,8.25,Sentinel-2,-0.664
@@ -787,22 +785,23 @@ Bin El Ouidane,Morocco,2025-02-01,7.72,Sentinel-2,-0.711
 Bin El Ouidane,Morocco,2025-03-01,9.82,Sentinel-2,-0.638
 Bin El Ouidane,Morocco,2025-04-01,11.29,Sentinel-2,-0.598
 Bin El Ouidane,Morocco,2025-05-01,13.06,Sentinel-2,-0.534
-Bin El Ouidane,Morocco,2025-06-01,12.33,Sentinel-2,-0.558
+Bin El Ouidane,Morocco,2025-06-01,12.41,Sentinel-2,-0.555
 Bin El Ouidane,Morocco,2025-07-01,12.83,Sentinel-2,-0.505
 Bin El Ouidane,Morocco,2025-08-01,12.88,Sentinel-2,-0.49
 Bin El Ouidane,Morocco,2025-09-01,13.15,Sentinel-2,-0.465
-Bin El Ouidane,Morocco,2025-10-01,13.2,Sentinel-2,-0.448
+Bin El Ouidane,Morocco,2025-10-01,13.21,Sentinel-2,-0.448
 Bin El Ouidane,Morocco,2025-11-01,12.45,Sentinel-2,-0.495
 Bin El Ouidane,Morocco,2025-12-01,12.0,Sentinel-2,
-Bin El Ouidane,Morocco,2026-01-01,17.02,Sentinel-2,-0.406
-Bin El Ouidane,Morocco,2026-02-01,28.57,Sentinel-2,0.071
+Bin El Ouidane,Morocco,2026-01-01,17.01,Sentinel-2,-0.406
+Bin El Ouidane,Morocco,2026-02-01,28.56,Sentinel-2,0.071
 Bin El Ouidane,Morocco,2026-03-01,33.61,Sentinel-2,0.239
 Bin El Ouidane,Morocco,2026-04-01,36.35,Sentinel-2,0.294
-Bin El Ouidane,Morocco,2026-05-01,34.1,Sentinel-2,0.217
-Bin El Ouidane,Morocco,2026-07-01,34.82,Sentinel-2,0.344
+Bin El Ouidane,Morocco,2026-05-01,34.85,Sentinel-2,0.243
+Bin El Ouidane,Morocco,2026-06-01,30.55,Sentinel-2,0.095
+Bin El Ouidane,Morocco,2026-07-01,34.84,Sentinel-2,0.345
 Bin El Ouidane,Morocco,2026-08-01,34.37,Sentinel-2,0.361
 Bin El Ouidane,Morocco,2026-09-01,33.75,Sentinel-2,0.374
-Bin El Ouidane,Morocco,2026-10-01,33.59,Sentinel-2,0.404
+Bin El Ouidane,Morocco,2026-10-01,33.6,Sentinel-2,0.404
 Bin El Ouidane,Morocco,2026-11-01,33.36,Sentinel-2,0.353
 Darbandikhan,Iraq,2002-04-01,74.16,Landsat (JRC),0.119
 Darbandikhan,Iraq,2002-05-01,82.2,Landsat (JRC),0.165
@@ -957,64 +956,64 @@ Darbandikhan,Iraq,2021-08-01,38.34,Landsat (JRC),-0.259
 Darbandikhan,Iraq,2021-09-01,37.8,Landsat (JRC),-0.153
 Darbandikhan,Iraq,2021-10-01,35.93,Landsat (JRC),-0.138
 Darbandikhan,Iraq,2021-11-01,35.15,Landsat (JRC),-0.139
-Darbandikhan,Iraq,2022-01-01,33.97,Sentinel-2,
-Darbandikhan,Iraq,2022-02-01,39.23,Sentinel-2,-0.24
+Darbandikhan,Iraq,2022-01-01,35.29,Sentinel-2,
+Darbandikhan,Iraq,2022-02-01,39.24,Sentinel-2,-0.24
 Darbandikhan,Iraq,2022-03-01,47.27,Sentinel-2,-0.123
-Darbandikhan,Iraq,2022-04-01,48.33,Sentinel-2,-0.271
+Darbandikhan,Iraq,2022-04-01,48.36,Sentinel-2,-0.27
 Darbandikhan,Iraq,2022-05-01,46.59,Sentinel-2,-0.34
-Darbandikhan,Iraq,2022-06-01,42.9,Sentinel-2,-0.375
+Darbandikhan,Iraq,2022-06-01,43.02,Sentinel-2,-0.373
 Darbandikhan,Iraq,2022-07-01,41.64,Sentinel-2,-0.352
-Darbandikhan,Iraq,2022-08-01,39.95,Sentinel-2,-0.228
-Darbandikhan,Iraq,2022-09-01,37.48,Sentinel-2,-0.16
-Darbandikhan,Iraq,2022-10-01,35.35,Sentinel-2,-0.152
-Darbandikhan,Iraq,2022-11-01,35.15,Sentinel-2,-0.139
+Darbandikhan,Iraq,2022-08-01,39.96,Sentinel-2,-0.228
+Darbandikhan,Iraq,2022-09-01,37.49,Sentinel-2,-0.16
+Darbandikhan,Iraq,2022-10-01,35.39,Sentinel-2,-0.151
+Darbandikhan,Iraq,2022-11-01,35.2,Sentinel-2,-0.138
 Darbandikhan,Iraq,2022-12-01,35.12,Sentinel-2,
-Darbandikhan,Iraq,2023-01-01,35.55,Sentinel-2,
-Darbandikhan,Iraq,2023-02-01,38.18,Sentinel-2,-0.261
-Darbandikhan,Iraq,2023-03-01,43.59,Sentinel-2,-0.191
-Darbandikhan,Iraq,2023-04-01,59.68,Sentinel-2,-0.1
+Darbandikhan,Iraq,2023-01-01,35.56,Sentinel-2,
+Darbandikhan,Iraq,2023-02-01,38.18,Sentinel-2,-0.26
+Darbandikhan,Iraq,2023-03-01,44.26,Sentinel-2,-0.179
+Darbandikhan,Iraq,2023-04-01,59.69,Sentinel-2,-0.099
 Darbandikhan,Iraq,2023-05-01,71.47,Sentinel-2,0.013
 Darbandikhan,Iraq,2023-06-01,77.05,Sentinel-2,0.123
 Darbandikhan,Iraq,2023-07-01,75.45,Sentinel-2,0.175
 Darbandikhan,Iraq,2023-08-01,74.9,Sentinel-2,0.447
-Darbandikhan,Iraq,2023-09-01,66.59,Sentinel-2,0.493
-Darbandikhan,Iraq,2023-10-01,54.71,Sentinel-2,0.313
+Darbandikhan,Iraq,2023-09-01,66.6,Sentinel-2,0.493
+Darbandikhan,Iraq,2023-10-01,54.74,Sentinel-2,0.313
 Darbandikhan,Iraq,2023-11-01,51.03,Sentinel-2,0.25
-Darbandikhan,Iraq,2023-12-01,45.79,Sentinel-2,
+Darbandikhan,Iraq,2023-12-01,49.85,Sentinel-2,
 Darbandikhan,Iraq,2024-01-01,55.12,Sentinel-2,
 Darbandikhan,Iraq,2024-02-01,67.05,Sentinel-2,0.299
-Darbandikhan,Iraq,2024-03-01,89.31,Sentinel-2,0.656
-Darbandikhan,Iraq,2024-04-01,104.08,Sentinel-2,0.57
-Darbandikhan,Iraq,2024-05-01,111.79,Sentinel-2,0.585
-Darbandikhan,Iraq,2024-06-01,110.1,Sentinel-2,0.605
-Darbandikhan,Iraq,2024-07-01,106.08,Sentinel-2,0.651
-Darbandikhan,Iraq,2024-08-01,95.96,Sentinel-2,0.854
-Darbandikhan,Iraq,2024-09-01,86.17,Sentinel-2,0.931
-Darbandikhan,Iraq,2024-10-01,75.61,Sentinel-2,0.814
-Darbandikhan,Iraq,2024-11-01,69.7,Sentinel-2,0.707
+Darbandikhan,Iraq,2024-03-01,89.31,Sentinel-2,0.657
+Darbandikhan,Iraq,2024-04-01,104.08,Sentinel-2,0.571
+Darbandikhan,Iraq,2024-05-01,111.8,Sentinel-2,0.585
+Darbandikhan,Iraq,2024-06-01,110.11,Sentinel-2,0.605
+Darbandikhan,Iraq,2024-07-01,106.09,Sentinel-2,0.652
+Darbandikhan,Iraq,2024-08-01,96.0,Sentinel-2,0.855
+Darbandikhan,Iraq,2024-09-01,86.17,Sentinel-2,0.932
+Darbandikhan,Iraq,2024-10-01,75.62,Sentinel-2,0.814
+Darbandikhan,Iraq,2024-11-01,69.71,Sentinel-2,0.708
 Darbandikhan,Iraq,2024-12-01,64.69,Sentinel-2,
-Darbandikhan,Iraq,2025-01-01,60.98,Sentinel-2,
+Darbandikhan,Iraq,2025-01-01,62.17,Sentinel-2,
 Darbandikhan,Iraq,2025-02-01,65.2,Sentinel-2,0.263
 Darbandikhan,Iraq,2025-03-01,69.48,Sentinel-2,0.289
 Darbandikhan,Iraq,2025-04-01,69.4,Sentinel-2,0.047
-Darbandikhan,Iraq,2025-05-01,69.67,Sentinel-2,-0.013
-Darbandikhan,Iraq,2025-06-01,65.47,Sentinel-2,-0.046
-Darbandikhan,Iraq,2025-07-01,58.25,Sentinel-2,-0.093
-Darbandikhan,Iraq,2025-08-01,54.48,Sentinel-2,0.052
-Darbandikhan,Iraq,2025-09-01,50.38,Sentinel-2,0.129
-Darbandikhan,Iraq,2025-10-01,45.82,Sentinel-2,0.099
+Darbandikhan,Iraq,2025-05-01,69.67,Sentinel-2,-0.012
+Darbandikhan,Iraq,2025-06-01,65.48,Sentinel-2,-0.046
+Darbandikhan,Iraq,2025-07-01,58.32,Sentinel-2,-0.092
+Darbandikhan,Iraq,2025-08-01,54.49,Sentinel-2,0.053
+Darbandikhan,Iraq,2025-09-01,50.39,Sentinel-2,0.129
+Darbandikhan,Iraq,2025-10-01,45.84,Sentinel-2,0.1
 Darbandikhan,Iraq,2025-11-01,43.4,Sentinel-2,0.063
-Darbandikhan,Iraq,2025-12-01,40.65,Sentinel-2,
-Darbandikhan,Iraq,2026-01-01,57.7,Sentinel-2,
-Darbandikhan,Iraq,2026-02-01,79.82,Sentinel-2,0.546
+Darbandikhan,Iraq,2025-12-01,45.01,Sentinel-2,
+Darbandikhan,Iraq,2026-01-01,57.83,Sentinel-2,
+Darbandikhan,Iraq,2026-02-01,79.84,Sentinel-2,0.546
 Darbandikhan,Iraq,2026-03-01,90.49,Sentinel-2,0.678
 Darbandikhan,Iraq,2026-04-01,110.35,Sentinel-2,0.665
-Darbandikhan,Iraq,2026-05-01,113.32,Sentinel-2,0.606
+Darbandikhan,Iraq,2026-05-01,113.33,Sentinel-2,0.606
 Darbandikhan,Iraq,2026-06-01,111.83,Sentinel-2,0.63
-Darbandikhan,Iraq,2026-07-01,102.03,Sentinel-2,0.588
-Darbandikhan,Iraq,2026-08-01,87.12,Sentinel-2,0.683
-Darbandikhan,Iraq,2026-09-01,72.82,Sentinel-2,0.632
-Darbandikhan,Iraq,2026-10-01,66.61,Sentinel-2,0.598
+Darbandikhan,Iraq,2026-07-01,102.04,Sentinel-2,0.589
+Darbandikhan,Iraq,2026-08-01,87.17,Sentinel-2,0.684
+Darbandikhan,Iraq,2026-09-01,72.83,Sentinel-2,0.632
+Darbandikhan,Iraq,2026-10-01,66.65,Sentinel-2,0.599
 Darbandikhan,Iraq,2026-11-01,60.22,Sentinel-2,0.475
 Dez,Iran,2002-02-01,52.15,Landsat (JRC),0.135
 Dez,Iran,2002-04-01,55.01,Landsat (JRC),0.068
@@ -1184,64 +1183,64 @@ Dez,Iran,2021-08-01,37.47,Landsat (JRC),-0.225
 Dez,Iran,2021-09-01,33.14,Landsat (JRC),-0.253
 Dez,Iran,2021-10-01,31.36,Landsat (JRC),-0.195
 Dez,Iran,2021-11-01,29.41,Landsat (JRC),-0.275
-Dez,Iran,2022-01-01,42.37,Sentinel-2,
-Dez,Iran,2022-02-01,45.63,Sentinel-2,-0.007
-Dez,Iran,2022-03-01,50.34,Sentinel-2,0.05
-Dez,Iran,2022-04-01,51.09,Sentinel-2,-0.008
-Dez,Iran,2022-05-01,52.43,Sentinel-2,0.01
-Dez,Iran,2022-06-01,50.42,Sentinel-2,-0.045
-Dez,Iran,2022-07-01,48.98,Sentinel-2,-0.042
-Dez,Iran,2022-08-01,46.91,Sentinel-2,-0.03
-Dez,Iran,2022-09-01,40.75,Sentinel-2,-0.082
-Dez,Iran,2022-10-01,35.44,Sentinel-2,-0.09
-Dez,Iran,2022-11-01,34.79,Sentinel-2,-0.143
-Dez,Iran,2022-12-01,37.84,Sentinel-2,
-Dez,Iran,2023-01-01,43.69,Sentinel-2,
-Dez,Iran,2023-02-01,49.54,Sentinel-2,0.078
-Dez,Iran,2023-03-01,52.15,Sentinel-2,0.088
-Dez,Iran,2023-04-01,62.18,Sentinel-2,0.208
-Dez,Iran,2023-05-01,63.9,Sentinel-2,0.231
-Dez,Iran,2023-06-01,61.01,Sentinel-2,0.156
-Dez,Iran,2023-07-01,57.59,Sentinel-2,0.127
-Dez,Iran,2023-08-01,52.12,Sentinel-2,0.078
-Dez,Iran,2023-09-01,44.63,Sentinel-2,0.006
-Dez,Iran,2023-10-01,34.79,Sentinel-2,-0.107
-Dez,Iran,2023-11-01,33.94,Sentinel-2,-0.164
-Dez,Iran,2023-12-01,37.01,Sentinel-2,
-Dez,Iran,2024-01-01,37.02,Sentinel-2,
-Dez,Iran,2024-02-01,38.87,Sentinel-2,-0.154
-Dez,Iran,2024-04-01,63.78,Sentinel-2,0.239
-Dez,Iran,2024-05-01,63.96,Sentinel-2,0.232
-Dez,Iran,2024-06-01,62.26,Sentinel-2,0.179
-Dez,Iran,2024-07-01,59.33,Sentinel-2,0.161
-Dez,Iran,2024-08-01,54.91,Sentinel-2,0.136
-Dez,Iran,2024-09-01,48.28,Sentinel-2,0.088
-Dez,Iran,2024-10-01,39.91,Sentinel-2,0.025
-Dez,Iran,2024-11-01,36.19,Sentinel-2,-0.109
-Dez,Iran,2024-12-01,36.7,Sentinel-2,
-Dez,Iran,2025-01-01,36.3,Sentinel-2,
-Dez,Iran,2025-02-01,34.23,Sentinel-2,-0.255
-Dez,Iran,2025-03-01,38.09,Sentinel-2,-0.206
-Dez,Iran,2025-04-01,52.93,Sentinel-2,0.028
-Dez,Iran,2025-05-01,56.86,Sentinel-2,0.095
-Dez,Iran,2025-06-01,49.35,Sentinel-2,-0.065
-Dez,Iran,2025-07-01,50.63,Sentinel-2,-0.009
-Dez,Iran,2025-08-01,48.21,Sentinel-2,-0.003
-Dez,Iran,2025-09-01,42.59,Sentinel-2,-0.04
-Dez,Iran,2025-10-01,35.64,Sentinel-2,-0.085
-Dez,Iran,2025-11-01,31.0,Sentinel-2,-0.236
-Dez,Iran,2025-12-01,35.41,Sentinel-2,
-Dez,Iran,2026-01-01,35.95,Sentinel-2,
-Dez,Iran,2026-02-01,44.74,Sentinel-2,-0.027
-Dez,Iran,2026-03-01,44.56,Sentinel-2,-0.071
-Dez,Iran,2026-04-01,60.71,Sentinel-2,0.179
-Dez,Iran,2026-05-01,63.62,Sentinel-2,0.225
-Dez,Iran,2026-06-01,59.99,Sentinel-2,0.136
-Dez,Iran,2026-07-01,58.63,Sentinel-2,0.147
-Dez,Iran,2026-08-01,54.93,Sentinel-2,0.136
-Dez,Iran,2026-09-01,45.72,Sentinel-2,0.03
-Dez,Iran,2026-10-01,36.75,Sentinel-2,-0.057
-Dez,Iran,2026-11-01,45.32,Sentinel-2,0.116
+Dez,Iran,2022-01-01,44.52,Sentinel-2,
+Dez,Iran,2022-02-01,45.71,Sentinel-2,-0.005
+Dez,Iran,2022-03-01,50.43,Sentinel-2,0.052
+Dez,Iran,2022-04-01,51.18,Sentinel-2,-0.006
+Dez,Iran,2022-05-01,52.51,Sentinel-2,0.011
+Dez,Iran,2022-06-01,52.14,Sentinel-2,-0.012
+Dez,Iran,2022-07-01,48.97,Sentinel-2,-0.042
+Dez,Iran,2022-08-01,46.94,Sentinel-2,-0.029
+Dez,Iran,2022-09-01,40.8,Sentinel-2,-0.081
+Dez,Iran,2022-10-01,35.5,Sentinel-2,-0.089
+Dez,Iran,2022-11-01,34.85,Sentinel-2,-0.142
+Dez,Iran,2022-12-01,37.9,Sentinel-2,
+Dez,Iran,2023-01-01,43.84,Sentinel-2,
+Dez,Iran,2023-02-01,49.64,Sentinel-2,0.08
+Dez,Iran,2023-03-01,52.25,Sentinel-2,0.09
+Dez,Iran,2023-04-01,62.29,Sentinel-2,0.21
+Dez,Iran,2023-05-01,64.16,Sentinel-2,0.236
+Dez,Iran,2023-06-01,62.22,Sentinel-2,0.179
+Dez,Iran,2023-07-01,57.77,Sentinel-2,0.13
+Dez,Iran,2023-08-01,52.21,Sentinel-2,0.08
+Dez,Iran,2023-09-01,44.69,Sentinel-2,0.007
+Dez,Iran,2023-10-01,34.83,Sentinel-2,-0.106
+Dez,Iran,2023-11-01,34.0,Sentinel-2,-0.163
+Dez,Iran,2023-12-01,37.1,Sentinel-2,
+Dez,Iran,2024-01-01,37.09,Sentinel-2,
+Dez,Iran,2024-02-01,38.94,Sentinel-2,-0.153
+Dez,Iran,2024-04-01,63.9,Sentinel-2,0.241
+Dez,Iran,2024-05-01,64.09,Sentinel-2,0.234
+Dez,Iran,2024-06-01,62.56,Sentinel-2,0.185
+Dez,Iran,2024-07-01,59.46,Sentinel-2,0.163
+Dez,Iran,2024-08-01,55.05,Sentinel-2,0.139
+Dez,Iran,2024-09-01,48.37,Sentinel-2,0.09
+Dez,Iran,2024-10-01,39.97,Sentinel-2,0.026
+Dez,Iran,2024-11-01,36.31,Sentinel-2,-0.106
+Dez,Iran,2024-12-01,36.78,Sentinel-2,
+Dez,Iran,2025-01-01,36.37,Sentinel-2,
+Dez,Iran,2025-02-01,34.29,Sentinel-2,-0.254
+Dez,Iran,2025-03-01,38.15,Sentinel-2,-0.204
+Dez,Iran,2025-04-01,53.02,Sentinel-2,0.03
+Dez,Iran,2025-05-01,57.09,Sentinel-2,0.099
+Dez,Iran,2025-06-01,52.46,Sentinel-2,-0.006
+Dez,Iran,2025-07-01,51.05,Sentinel-2,-0.001
+Dez,Iran,2025-08-01,48.29,Sentinel-2,-0.001
+Dez,Iran,2025-09-01,42.65,Sentinel-2,-0.039
+Dez,Iran,2025-10-01,35.69,Sentinel-2,-0.084
+Dez,Iran,2025-11-01,31.07,Sentinel-2,-0.235
+Dez,Iran,2025-12-01,35.48,Sentinel-2,
+Dez,Iran,2026-01-01,36.02,Sentinel-2,
+Dez,Iran,2026-02-01,44.82,Sentinel-2,-0.025
+Dez,Iran,2026-03-01,44.64,Sentinel-2,-0.069
+Dez,Iran,2026-04-01,60.82,Sentinel-2,0.181
+Dez,Iran,2026-05-01,63.74,Sentinel-2,0.228
+Dez,Iran,2026-06-01,61.11,Sentinel-2,0.158
+Dez,Iran,2026-07-01,58.8,Sentinel-2,0.15
+Dez,Iran,2026-08-01,55.05,Sentinel-2,0.139
+Dez,Iran,2026-09-01,45.76,Sentinel-2,0.031
+Dez,Iran,2026-10-01,36.78,Sentinel-2,-0.056
+Dez,Iran,2026-11-01,45.4,Sentinel-2,0.118
 Dukan,Iraq,2002-03-01,162.13,Landsat (JRC),-0.017
 Dukan,Iraq,2002-04-01,196.56,Landsat (JRC),0.106
 Dukan,Iraq,2002-05-01,209.63,Landsat (JRC),0.115
@@ -1427,30 +1426,30 @@ Dukan,Iraq,2021-11-01,142.49,Landsat (JRC),-0.037
 Dukan,Iraq,2022-01-01,140.07,Sentinel-2,
 Dukan,Iraq,2022-02-01,149.58,Sentinel-2,-0.017
 Dukan,Iraq,2022-03-01,165.65,Sentinel-2,0.004
-Dukan,Iraq,2022-04-01,166.84,Sentinel-2,-0.061
-Dukan,Iraq,2022-05-01,168.55,Sentinel-2,-0.103
-Dukan,Iraq,2022-06-01,167.59,Sentinel-2,-0.093
+Dukan,Iraq,2022-04-01,166.85,Sentinel-2,-0.061
+Dukan,Iraq,2022-05-01,168.57,Sentinel-2,-0.103
+Dukan,Iraq,2022-06-01,167.78,Sentinel-2,-0.092
 Dukan,Iraq,2022-07-01,166.16,Sentinel-2,-0.079
 Dukan,Iraq,2022-08-01,158.42,Sentinel-2,-0.033
 Dukan,Iraq,2022-09-01,148.41,Sentinel-2,-0.022
 Dukan,Iraq,2022-10-01,141.18,Sentinel-2,-0.037
 Dukan,Iraq,2022-11-01,137.11,Sentinel-2,-0.074
-Dukan,Iraq,2022-12-01,136.56,Sentinel-2,
+Dukan,Iraq,2022-12-01,136.58,Sentinel-2,
 Dukan,Iraq,2023-01-01,135.17,Sentinel-2,
 Dukan,Iraq,2023-02-01,143.98,Sentinel-2,-0.054
 Dukan,Iraq,2023-03-01,144.8,Sentinel-2,-0.122
-Dukan,Iraq,2023-04-01,161.09,Sentinel-2,-0.093
+Dukan,Iraq,2023-04-01,161.1,Sentinel-2,-0.093
 Dukan,Iraq,2023-05-01,169.19,Sentinel-2,-0.1
-Dukan,Iraq,2023-06-01,169.24,Sentinel-2,-0.084
+Dukan,Iraq,2023-06-01,169.26,Sentinel-2,-0.084
 Dukan,Iraq,2023-07-01,163.49,Sentinel-2,-0.094
 Dukan,Iraq,2023-08-01,153.59,Sentinel-2,-0.062
-Dukan,Iraq,2023-09-01,137.5,Sentinel-2,-0.094
-Dukan,Iraq,2023-10-01,117.73,Sentinel-2,-0.197
-Dukan,Iraq,2023-11-01,104.13,Sentinel-2,-0.297
-Dukan,Iraq,2023-12-01,100.9,Sentinel-2,
-Dukan,Iraq,2024-01-01,110.66,Sentinel-2,
-Dukan,Iraq,2024-02-01,152.6,Sentinel-2,0.002
-Dukan,Iraq,2024-03-01,160.72,Sentinel-2,-0.026
+Dukan,Iraq,2023-09-01,137.52,Sentinel-2,-0.094
+Dukan,Iraq,2023-10-01,117.78,Sentinel-2,-0.197
+Dukan,Iraq,2023-11-01,104.15,Sentinel-2,-0.296
+Dukan,Iraq,2023-12-01,101.93,Sentinel-2,
+Dukan,Iraq,2024-01-01,110.77,Sentinel-2,
+Dukan,Iraq,2024-02-01,153.02,Sentinel-2,0.005
+Dukan,Iraq,2024-03-01,160.74,Sentinel-2,-0.026
 Dukan,Iraq,2024-04-01,182.7,Sentinel-2,0.028
 Dukan,Iraq,2024-05-01,193.25,Sentinel-2,0.028
 Dukan,Iraq,2024-06-01,196.06,Sentinel-2,0.061
@@ -1458,29 +1457,29 @@ Dukan,Iraq,2024-07-01,193.39,Sentinel-2,0.072
 Dukan,Iraq,2024-08-01,186.39,Sentinel-2,0.138
 Dukan,Iraq,2024-09-01,177.02,Sentinel-2,0.167
 Dukan,Iraq,2024-10-01,167.83,Sentinel-2,0.145
-Dukan,Iraq,2024-11-01,158.22,Sentinel-2,0.069
-Dukan,Iraq,2024-12-01,149.39,Sentinel-2,
+Dukan,Iraq,2024-11-01,158.25,Sentinel-2,0.069
+Dukan,Iraq,2024-12-01,149.4,Sentinel-2,
 Dukan,Iraq,2025-01-01,139.83,Sentinel-2,
-Dukan,Iraq,2025-02-01,133.99,Sentinel-2,-0.12
+Dukan,Iraq,2025-02-01,134.0,Sentinel-2,-0.12
 Dukan,Iraq,2025-03-01,127.93,Sentinel-2,-0.225
 Dukan,Iraq,2025-04-01,122.55,Sentinel-2,-0.31
-Dukan,Iraq,2025-05-01,117.15,Sentinel-2,-0.377
-Dukan,Iraq,2025-06-01,107.61,Sentinel-2,-0.417
-Dukan,Iraq,2025-07-01,97.26,Sentinel-2,-0.461
+Dukan,Iraq,2025-05-01,117.16,Sentinel-2,-0.377
+Dukan,Iraq,2025-06-01,107.63,Sentinel-2,-0.417
+Dukan,Iraq,2025-07-01,97.28,Sentinel-2,-0.461
 Dukan,Iraq,2025-08-01,91.61,Sentinel-2,-0.441
 Dukan,Iraq,2025-09-01,84.69,Sentinel-2,-0.442
-Dukan,Iraq,2025-10-01,79.2,Sentinel-2,-0.46
-Dukan,Iraq,2025-11-01,75.44,Sentinel-2,-0.49
-Dukan,Iraq,2025-12-01,76.73,Sentinel-2,
-Dukan,Iraq,2026-01-01,94.8,Sentinel-2,
-Dukan,Iraq,2026-02-01,148.88,Sentinel-2,-0.022
-Dukan,Iraq,2026-03-01,163.28,Sentinel-2,-0.01
-Dukan,Iraq,2026-04-01,221.45,Sentinel-2,0.247
-Dukan,Iraq,2026-05-01,243.05,Sentinel-2,0.293
-Dukan,Iraq,2026-06-01,252.05,Sentinel-2,0.365
+Dukan,Iraq,2025-10-01,79.23,Sentinel-2,-0.46
+Dukan,Iraq,2025-11-01,75.45,Sentinel-2,-0.49
+Dukan,Iraq,2025-12-01,77.75,Sentinel-2,
+Dukan,Iraq,2026-01-01,95.69,Sentinel-2,
+Dukan,Iraq,2026-02-01,148.9,Sentinel-2,-0.022
+Dukan,Iraq,2026-03-01,163.29,Sentinel-2,-0.01
+Dukan,Iraq,2026-04-01,221.46,Sentinel-2,0.247
+Dukan,Iraq,2026-05-01,243.09,Sentinel-2,0.293
+Dukan,Iraq,2026-06-01,252.08,Sentinel-2,0.365
 Dukan,Iraq,2026-07-01,250.15,Sentinel-2,0.387
 Dukan,Iraq,2026-08-01,245.71,Sentinel-2,0.5
-Dukan,Iraq,2026-09-01,236.81,Sentinel-2,0.561
+Dukan,Iraq,2026-09-01,236.82,Sentinel-2,0.561
 Dukan,Iraq,2026-10-01,224.3,Sentinel-2,0.53
 Dukan,Iraq,2026-11-01,214.25,Sentinel-2,0.447
 Haditha (Qadisiyah),Iraq,2002-04-01,375.68,Landsat (JRC),0.028
@@ -1632,64 +1631,65 @@ Haditha (Qadisiyah),Iraq,2021-08-01,407.76,Landsat (JRC),0.25
 Haditha (Qadisiyah),Iraq,2021-09-01,387.59,Landsat (JRC),0.192
 Haditha (Qadisiyah),Iraq,2021-10-01,376.58,Landsat (JRC),0.095
 Haditha (Qadisiyah),Iraq,2021-11-01,362.36,Landsat (JRC),0.023
-Haditha (Qadisiyah),Iraq,2022-01-01,326.9,Sentinel-2,
-Haditha (Qadisiyah),Iraq,2022-02-01,314.41,Sentinel-2,-0.21
-Haditha (Qadisiyah),Iraq,2022-03-01,292.59,Sentinel-2,-0.271
-Haditha (Qadisiyah),Iraq,2022-04-01,220.69,Sentinel-2,-0.396
-Haditha (Qadisiyah),Iraq,2022-05-01,190.35,Sentinel-2,-0.496
-Haditha (Qadisiyah),Iraq,2022-07-01,245.87,Sentinel-2,-0.283
-Haditha (Qadisiyah),Iraq,2022-08-01,239.66,Sentinel-2,-0.265
-Haditha (Qadisiyah),Iraq,2022-09-01,227.56,Sentinel-2,-0.3
-Haditha (Qadisiyah),Iraq,2022-10-01,219.25,Sentinel-2,-0.363
-Haditha (Qadisiyah),Iraq,2022-11-01,209.14,Sentinel-2,-0.41
-Haditha (Qadisiyah),Iraq,2022-12-01,171.83,Sentinel-2,
-Haditha (Qadisiyah),Iraq,2023-01-01,192.07,Sentinel-2,
-Haditha (Qadisiyah),Iraq,2023-02-01,183.7,Sentinel-2,-0.538
-Haditha (Qadisiyah),Iraq,2023-03-01,162.44,Sentinel-2,-0.595
-Haditha (Qadisiyah),Iraq,2023-04-01,163.91,Sentinel-2,-0.552
-Haditha (Qadisiyah),Iraq,2023-05-01,158.59,Sentinel-2,-0.58
-Haditha (Qadisiyah),Iraq,2023-06-01,152.48,Sentinel-2,-0.586
-Haditha (Qadisiyah),Iraq,2023-07-01,150.33,Sentinel-2,-0.562
-Haditha (Qadisiyah),Iraq,2023-08-01,146.79,Sentinel-2,-0.55
-Haditha (Qadisiyah),Iraq,2023-09-01,144.21,Sentinel-2,-0.557
-Haditha (Qadisiyah),Iraq,2023-10-01,146.61,Sentinel-2,-0.574
-Haditha (Qadisiyah),Iraq,2023-11-01,143.11,Sentinel-2,-0.596
-Haditha (Qadisiyah),Iraq,2023-12-01,143.49,Sentinel-2,
-Haditha (Qadisiyah),Iraq,2024-01-01,141.76,Sentinel-2,
-Haditha (Qadisiyah),Iraq,2024-02-01,147.95,Sentinel-2,-0.628
-Haditha (Qadisiyah),Iraq,2024-03-01,181.8,Sentinel-2,-0.547
-Haditha (Qadisiyah),Iraq,2024-04-01,202.78,Sentinel-2,-0.445
-Haditha (Qadisiyah),Iraq,2024-05-01,183.89,Sentinel-2,-0.513
-Haditha (Qadisiyah),Iraq,2024-06-01,183.59,Sentinel-2,-0.501
-Haditha (Qadisiyah),Iraq,2024-07-01,178.37,Sentinel-2,-0.48
-Haditha (Qadisiyah),Iraq,2024-08-01,180.22,Sentinel-2,-0.447
-Haditha (Qadisiyah),Iraq,2024-09-01,176.41,Sentinel-2,-0.458
-Haditha (Qadisiyah),Iraq,2024-10-01,178.62,Sentinel-2,-0.481
-Haditha (Qadisiyah),Iraq,2024-11-01,191.34,Sentinel-2,-0.46
-Haditha (Qadisiyah),Iraq,2024-12-01,189.16,Sentinel-2,
-Haditha (Qadisiyah),Iraq,2025-01-01,210.28,Sentinel-2,
-Haditha (Qadisiyah),Iraq,2025-02-01,231.3,Sentinel-2,-0.419
-Haditha (Qadisiyah),Iraq,2025-03-01,259.99,Sentinel-2,-0.353
-Haditha (Qadisiyah),Iraq,2025-04-01,268.86,Sentinel-2,-0.265
-Haditha (Qadisiyah),Iraq,2025-05-01,259.19,Sentinel-2,-0.314
-Haditha (Qadisiyah),Iraq,2025-06-01,250.81,Sentinel-2,-0.319
-Haditha (Qadisiyah),Iraq,2025-07-01,233.0,Sentinel-2,-0.321
-Haditha (Qadisiyah),Iraq,2025-08-01,212.78,Sentinel-2,-0.348
-Haditha (Qadisiyah),Iraq,2025-09-01,190.12,Sentinel-2,-0.416
-Haditha (Qadisiyah),Iraq,2025-10-01,173.91,Sentinel-2,-0.494
-Haditha (Qadisiyah),Iraq,2025-11-01,146.01,Sentinel-2,-0.588
-Haditha (Qadisiyah),Iraq,2025-12-01,133.58,Sentinel-2,
-Haditha (Qadisiyah),Iraq,2026-01-01,139.48,Sentinel-2,
-Haditha (Qadisiyah),Iraq,2026-02-01,146.27,Sentinel-2,-0.632
-Haditha (Qadisiyah),Iraq,2026-03-01,151.96,Sentinel-2,-0.622
-Haditha (Qadisiyah),Iraq,2026-04-01,190.59,Sentinel-2,-0.479
-Haditha (Qadisiyah),Iraq,2026-05-01,220.34,Sentinel-2,-0.417
-Haditha (Qadisiyah),Iraq,2026-06-01,282.12,Sentinel-2,-0.234
-Haditha (Qadisiyah),Iraq,2026-07-01,349.01,Sentinel-2,0.017
-Haditha (Qadisiyah),Iraq,2026-08-01,358.21,Sentinel-2,0.098
-Haditha (Qadisiyah),Iraq,2026-09-01,388.62,Sentinel-2,0.195
-Haditha (Qadisiyah),Iraq,2026-10-01,446.43,Sentinel-2,0.298
-Haditha (Qadisiyah),Iraq,2026-11-01,455.51,Sentinel-2,0.286
+Haditha (Qadisiyah),Iraq,2022-01-01,326.62,Sentinel-2,
+Haditha (Qadisiyah),Iraq,2022-02-01,314.09,Sentinel-2,-0.211
+Haditha (Qadisiyah),Iraq,2022-03-01,292.38,Sentinel-2,-0.272
+Haditha (Qadisiyah),Iraq,2022-04-01,224.52,Sentinel-2,-0.386
+Haditha (Qadisiyah),Iraq,2022-05-01,222.63,Sentinel-2,-0.411
+Haditha (Qadisiyah),Iraq,2022-06-01,241.92,Sentinel-2,-0.343
+Haditha (Qadisiyah),Iraq,2022-07-01,246.7,Sentinel-2,-0.281
+Haditha (Qadisiyah),Iraq,2022-08-01,239.5,Sentinel-2,-0.266
+Haditha (Qadisiyah),Iraq,2022-09-01,227.42,Sentinel-2,-0.301
+Haditha (Qadisiyah),Iraq,2022-10-01,219.27,Sentinel-2,-0.362
+Haditha (Qadisiyah),Iraq,2022-11-01,210.14,Sentinel-2,-0.407
+Haditha (Qadisiyah),Iraq,2022-12-01,193.16,Sentinel-2,
+Haditha (Qadisiyah),Iraq,2023-01-01,191.97,Sentinel-2,
+Haditha (Qadisiyah),Iraq,2023-02-01,183.47,Sentinel-2,-0.539
+Haditha (Qadisiyah),Iraq,2023-03-01,166.31,Sentinel-2,-0.586
+Haditha (Qadisiyah),Iraq,2023-04-01,163.95,Sentinel-2,-0.552
+Haditha (Qadisiyah),Iraq,2023-05-01,158.85,Sentinel-2,-0.579
+Haditha (Qadisiyah),Iraq,2023-06-01,156.03,Sentinel-2,-0.576
+Haditha (Qadisiyah),Iraq,2023-07-01,150.68,Sentinel-2,-0.561
+Haditha (Qadisiyah),Iraq,2023-08-01,148.91,Sentinel-2,-0.543
+Haditha (Qadisiyah),Iraq,2023-09-01,145.85,Sentinel-2,-0.552
+Haditha (Qadisiyah),Iraq,2023-10-01,148.24,Sentinel-2,-0.569
+Haditha (Qadisiyah),Iraq,2023-11-01,143.31,Sentinel-2,-0.595
+Haditha (Qadisiyah),Iraq,2023-12-01,143.59,Sentinel-2,
+Haditha (Qadisiyah),Iraq,2024-01-01,143.01,Sentinel-2,
+Haditha (Qadisiyah),Iraq,2024-02-01,148.41,Sentinel-2,-0.627
+Haditha (Qadisiyah),Iraq,2024-03-01,181.67,Sentinel-2,-0.548
+Haditha (Qadisiyah),Iraq,2024-04-01,202.85,Sentinel-2,-0.445
+Haditha (Qadisiyah),Iraq,2024-05-01,207.58,Sentinel-2,-0.45
+Haditha (Qadisiyah),Iraq,2024-06-01,193.86,Sentinel-2,-0.473
+Haditha (Qadisiyah),Iraq,2024-07-01,183.04,Sentinel-2,-0.466
+Haditha (Qadisiyah),Iraq,2024-08-01,185.0,Sentinel-2,-0.433
+Haditha (Qadisiyah),Iraq,2024-09-01,179.5,Sentinel-2,-0.448
+Haditha (Qadisiyah),Iraq,2024-10-01,179.81,Sentinel-2,-0.477
+Haditha (Qadisiyah),Iraq,2024-11-01,191.69,Sentinel-2,-0.459
+Haditha (Qadisiyah),Iraq,2024-12-01,189.51,Sentinel-2,
+Haditha (Qadisiyah),Iraq,2025-01-01,210.19,Sentinel-2,
+Haditha (Qadisiyah),Iraq,2025-02-01,231.62,Sentinel-2,-0.418
+Haditha (Qadisiyah),Iraq,2025-03-01,260.03,Sentinel-2,-0.352
+Haditha (Qadisiyah),Iraq,2025-04-01,268.79,Sentinel-2,-0.265
+Haditha (Qadisiyah),Iraq,2025-05-01,259.5,Sentinel-2,-0.313
+Haditha (Qadisiyah),Iraq,2025-06-01,254.34,Sentinel-2,-0.309
+Haditha (Qadisiyah),Iraq,2025-07-01,233.73,Sentinel-2,-0.319
+Haditha (Qadisiyah),Iraq,2025-08-01,212.88,Sentinel-2,-0.347
+Haditha (Qadisiyah),Iraq,2025-09-01,190.53,Sentinel-2,-0.414
+Haditha (Qadisiyah),Iraq,2025-10-01,174.44,Sentinel-2,-0.493
+Haditha (Qadisiyah),Iraq,2025-11-01,146.28,Sentinel-2,-0.587
+Haditha (Qadisiyah),Iraq,2025-12-01,133.49,Sentinel-2,
+Haditha (Qadisiyah),Iraq,2026-01-01,139.35,Sentinel-2,
+Haditha (Qadisiyah),Iraq,2026-02-01,146.35,Sentinel-2,-0.632
+Haditha (Qadisiyah),Iraq,2026-03-01,151.85,Sentinel-2,-0.622
+Haditha (Qadisiyah),Iraq,2026-04-01,191.09,Sentinel-2,-0.477
+Haditha (Qadisiyah),Iraq,2026-05-01,220.86,Sentinel-2,-0.415
+Haditha (Qadisiyah),Iraq,2026-06-01,292.84,Sentinel-2,-0.204
+Haditha (Qadisiyah),Iraq,2026-07-01,349.14,Sentinel-2,0.018
+Haditha (Qadisiyah),Iraq,2026-08-01,357.95,Sentinel-2,0.098
+Haditha (Qadisiyah),Iraq,2026-09-01,388.4,Sentinel-2,0.194
+Haditha (Qadisiyah),Iraq,2026-10-01,445.92,Sentinel-2,0.297
+Haditha (Qadisiyah),Iraq,2026-11-01,455.13,Sentinel-2,0.285
 Karkheh,Iran,2002-02-01,71.04,Landsat (JRC),-0.248
 Karkheh,Iran,2002-04-01,81.12,Landsat (JRC),-0.144
 Karkheh,Iran,2002-05-01,95.68,Landsat (JRC),-0.007
@@ -1859,63 +1859,63 @@ Karkheh,Iran,2021-08-01,79.92,Landsat (JRC),-0.065
 Karkheh,Iran,2021-09-01,71.58,Landsat (JRC),-0.157
 Karkheh,Iran,2021-10-01,69.02,Landsat (JRC),-0.152
 Karkheh,Iran,2021-11-01,80.83,Landsat (JRC),-0.051
-Karkheh,Iran,2022-01-01,57.28,Sentinel-2,-0.39
-Karkheh,Iran,2022-03-01,50.01,Sentinel-2,-0.46
-Karkheh,Iran,2022-04-01,46.78,Sentinel-2,-0.507
-Karkheh,Iran,2022-05-01,46.16,Sentinel-2,-0.521
-Karkheh,Iran,2022-06-01,45.5,Sentinel-2,-0.511
-Karkheh,Iran,2022-07-01,41.3,Sentinel-2,-0.544
-Karkheh,Iran,2022-08-01,42.49,Sentinel-2,-0.503
-Karkheh,Iran,2022-09-01,42.23,Sentinel-2,-0.503
-Karkheh,Iran,2022-10-01,41.84,Sentinel-2,-0.486
-Karkheh,Iran,2022-11-01,39.87,Sentinel-2,-0.532
-Karkheh,Iran,2022-12-01,40.2,Sentinel-2,
-Karkheh,Iran,2023-01-01,45.15,Sentinel-2,-0.519
-Karkheh,Iran,2023-02-01,50.48,Sentinel-2,-0.466
+Karkheh,Iran,2022-01-01,57.76,Sentinel-2,-0.385
+Karkheh,Iran,2022-03-01,50.0,Sentinel-2,-0.46
+Karkheh,Iran,2022-04-01,46.85,Sentinel-2,-0.506
+Karkheh,Iran,2022-05-01,46.15,Sentinel-2,-0.521
+Karkheh,Iran,2022-06-01,45.51,Sentinel-2,-0.511
+Karkheh,Iran,2022-07-01,41.49,Sentinel-2,-0.541
+Karkheh,Iran,2022-08-01,42.89,Sentinel-2,-0.498
+Karkheh,Iran,2022-09-01,42.51,Sentinel-2,-0.499
+Karkheh,Iran,2022-10-01,41.93,Sentinel-2,-0.485
+Karkheh,Iran,2022-11-01,39.86,Sentinel-2,-0.532
+Karkheh,Iran,2022-12-01,40.19,Sentinel-2,
+Karkheh,Iran,2023-01-01,45.67,Sentinel-2,-0.513
+Karkheh,Iran,2023-02-01,50.47,Sentinel-2,-0.466
 Karkheh,Iran,2023-03-01,51.96,Sentinel-2,-0.439
-Karkheh,Iran,2023-04-01,73.8,Sentinel-2,-0.222
-Karkheh,Iran,2023-05-01,82.76,Sentinel-2,-0.141
-Karkheh,Iran,2023-06-01,85.2,Sentinel-2,-0.085
-Karkheh,Iran,2023-07-01,85.24,Sentinel-2,-0.058
-Karkheh,Iran,2023-08-01,83.33,Sentinel-2,-0.025
-Karkheh,Iran,2023-09-01,78.99,Sentinel-2,-0.07
-Karkheh,Iran,2023-10-01,72.83,Sentinel-2,-0.105
-Karkheh,Iran,2023-11-01,71.11,Sentinel-2,-0.165
-Karkheh,Iran,2023-12-01,70.55,Sentinel-2,
-Karkheh,Iran,2024-01-01,66.11,Sentinel-2,-0.296
+Karkheh,Iran,2023-04-01,73.78,Sentinel-2,-0.222
+Karkheh,Iran,2023-05-01,82.74,Sentinel-2,-0.142
+Karkheh,Iran,2023-06-01,85.18,Sentinel-2,-0.085
+Karkheh,Iran,2023-07-01,85.22,Sentinel-2,-0.058
+Karkheh,Iran,2023-08-01,83.31,Sentinel-2,-0.025
+Karkheh,Iran,2023-09-01,78.97,Sentinel-2,-0.07
+Karkheh,Iran,2023-10-01,72.82,Sentinel-2,-0.105
+Karkheh,Iran,2023-11-01,71.16,Sentinel-2,-0.165
+Karkheh,Iran,2023-12-01,70.6,Sentinel-2,
+Karkheh,Iran,2024-01-01,66.09,Sentinel-2,-0.296
 Karkheh,Iran,2024-02-01,62.65,Sentinel-2,-0.337
-Karkheh,Iran,2024-03-01,71.13,Sentinel-2,-0.231
-Karkheh,Iran,2024-04-01,84.09,Sentinel-2,-0.113
-Karkheh,Iran,2024-05-01,101.14,Sentinel-2,0.049
-Karkheh,Iran,2024-06-01,107.52,Sentinel-2,0.155
-Karkheh,Iran,2024-07-01,107.29,Sentinel-2,0.186
-Karkheh,Iran,2024-08-01,108.44,Sentinel-2,0.269
-Karkheh,Iran,2024-09-01,102.87,Sentinel-2,0.211
-Karkheh,Iran,2024-10-01,96.85,Sentinel-2,0.19
-Karkheh,Iran,2024-11-01,92.61,Sentinel-2,0.087
-Karkheh,Iran,2024-12-01,86.16,Sentinel-2,
-Karkheh,Iran,2025-01-01,82.19,Sentinel-2,-0.124
-Karkheh,Iran,2025-02-01,69.86,Sentinel-2,-0.26
+Karkheh,Iran,2024-03-01,71.37,Sentinel-2,-0.229
+Karkheh,Iran,2024-04-01,84.08,Sentinel-2,-0.113
+Karkheh,Iran,2024-05-01,101.12,Sentinel-2,0.049
+Karkheh,Iran,2024-06-01,107.51,Sentinel-2,0.155
+Karkheh,Iran,2024-07-01,107.27,Sentinel-2,0.186
+Karkheh,Iran,2024-08-01,108.41,Sentinel-2,0.269
+Karkheh,Iran,2024-09-01,102.84,Sentinel-2,0.211
+Karkheh,Iran,2024-10-01,96.83,Sentinel-2,0.19
+Karkheh,Iran,2024-11-01,92.59,Sentinel-2,0.087
+Karkheh,Iran,2024-12-01,86.15,Sentinel-2,
+Karkheh,Iran,2025-01-01,82.17,Sentinel-2,-0.125
+Karkheh,Iran,2025-02-01,70.25,Sentinel-2,-0.256
 Karkheh,Iran,2025-03-01,66.57,Sentinel-2,-0.281
-Karkheh,Iran,2025-04-01,62.42,Sentinel-2,-0.342
-Karkheh,Iran,2025-05-01,63.01,Sentinel-2,-0.346
-Karkheh,Iran,2025-06-01,58.13,Sentinel-2,-0.376
-Karkheh,Iran,2025-07-01,57.69,Sentinel-2,-0.362
-Karkheh,Iran,2025-08-01,64.79,Sentinel-2,-0.242
+Karkheh,Iran,2025-04-01,62.4,Sentinel-2,-0.342
+Karkheh,Iran,2025-05-01,63.05,Sentinel-2,-0.346
+Karkheh,Iran,2025-06-01,58.12,Sentinel-2,-0.376
+Karkheh,Iran,2025-07-01,57.71,Sentinel-2,-0.362
+Karkheh,Iran,2025-08-01,64.78,Sentinel-2,-0.242
 Karkheh,Iran,2025-09-01,60.83,Sentinel-2,-0.284
-Karkheh,Iran,2025-10-01,58.42,Sentinel-2,-0.282
-Karkheh,Iran,2025-11-01,55.91,Sentinel-2,-0.344
-Karkheh,Iran,2025-12-01,53.11,Sentinel-2,
-Karkheh,Iran,2026-01-01,51.69,Sentinel-2,-0.449
-Karkheh,Iran,2026-02-01,49.38,Sentinel-2,-0.477
-Karkheh,Iran,2026-03-01,49.79,Sentinel-2,-0.462
-Karkheh,Iran,2026-04-01,81.96,Sentinel-2,-0.136
-Karkheh,Iran,2026-05-01,92.35,Sentinel-2,-0.042
+Karkheh,Iran,2025-10-01,58.41,Sentinel-2,-0.282
+Karkheh,Iran,2025-11-01,55.9,Sentinel-2,-0.344
+Karkheh,Iran,2025-12-01,53.15,Sentinel-2,
+Karkheh,Iran,2026-01-01,51.85,Sentinel-2,-0.448
+Karkheh,Iran,2026-02-01,49.37,Sentinel-2,-0.477
+Karkheh,Iran,2026-03-01,49.8,Sentinel-2,-0.462
+Karkheh,Iran,2026-04-01,81.95,Sentinel-2,-0.136
+Karkheh,Iran,2026-05-01,92.52,Sentinel-2,-0.04
 Karkheh,Iran,2026-06-01,97.02,Sentinel-2,0.042
 Karkheh,Iran,2026-07-01,98.87,Sentinel-2,0.093
-Karkheh,Iran,2026-08-01,101.35,Sentinel-2,0.186
-Karkheh,Iran,2026-09-01,97.99,Sentinel-2,0.154
-Karkheh,Iran,2026-10-01,91.72,Sentinel-2,0.127
+Karkheh,Iran,2026-08-01,101.34,Sentinel-2,0.186
+Karkheh,Iran,2026-09-01,97.94,Sentinel-2,0.153
+Karkheh,Iran,2026-10-01,91.71,Sentinel-2,0.127
 Karkheh,Iran,2026-11-01,88.18,Sentinel-2,0.035
 Lake Assad (Tabqa),Syria,2002-03-01,674.43,Landsat (JRC),0.019
 Lake Assad (Tabqa),Syria,2002-05-01,669.08,Landsat (JRC),0.027
@@ -2085,63 +2085,64 @@ Lake Assad (Tabqa),Syria,2021-07-01,599.79,Landsat (JRC),-0.065
 Lake Assad (Tabqa),Syria,2021-08-01,588.01,Landsat (JRC),-0.076
 Lake Assad (Tabqa),Syria,2021-09-01,579.25,Landsat (JRC),-0.087
 Lake Assad (Tabqa),Syria,2021-10-01,571.86,Landsat (JRC),-0.104
-Lake Assad (Tabqa),Syria,2022-02-01,653.07,Sentinel-2,-0.006
-Lake Assad (Tabqa),Syria,2022-03-01,667.57,Sentinel-2,0.009
-Lake Assad (Tabqa),Syria,2022-04-01,671.45,Sentinel-2,0.023
-Lake Assad (Tabqa),Syria,2022-05-01,667.08,Sentinel-2,0.024
-Lake Assad (Tabqa),Syria,2022-06-01,653.11,Sentinel-2,0.012
-Lake Assad (Tabqa),Syria,2022-07-01,624.14,Sentinel-2,-0.027
-Lake Assad (Tabqa),Syria,2022-08-01,601.21,Sentinel-2,-0.055
-Lake Assad (Tabqa),Syria,2022-09-01,588.87,Sentinel-2,-0.071
-Lake Assad (Tabqa),Syria,2022-10-01,584.74,Sentinel-2,-0.084
-Lake Assad (Tabqa),Syria,2022-11-01,597.11,Sentinel-2,-0.079
-Lake Assad (Tabqa),Syria,2023-01-01,624.6,Sentinel-2,
-Lake Assad (Tabqa),Syria,2023-02-01,631.57,Sentinel-2,-0.038
-Lake Assad (Tabqa),Syria,2023-03-01,611.44,Sentinel-2,-0.076
-Lake Assad (Tabqa),Syria,2023-04-01,618.44,Sentinel-2,-0.058
-Lake Assad (Tabqa),Syria,2023-05-01,604.04,Sentinel-2,-0.073
-Lake Assad (Tabqa),Syria,2023-06-01,587.66,Sentinel-2,-0.089
-Lake Assad (Tabqa),Syria,2023-07-01,570.38,Sentinel-2,-0.111
-Lake Assad (Tabqa),Syria,2023-08-01,566.07,Sentinel-2,-0.11
-Lake Assad (Tabqa),Syria,2023-09-01,566.08,Sentinel-2,-0.107
-Lake Assad (Tabqa),Syria,2023-10-01,571.02,Sentinel-2,-0.105
-Lake Assad (Tabqa),Syria,2023-11-01,594.52,Sentinel-2,-0.083
-Lake Assad (Tabqa),Syria,2023-12-01,605.95,Sentinel-2,
-Lake Assad (Tabqa),Syria,2024-01-01,625.46,Sentinel-2,
-Lake Assad (Tabqa),Syria,2024-02-01,672.07,Sentinel-2,0.023
-Lake Assad (Tabqa),Syria,2024-03-01,682.65,Sentinel-2,0.032
-Lake Assad (Tabqa),Syria,2024-04-01,679.52,Sentinel-2,0.035
-Lake Assad (Tabqa),Syria,2024-05-01,669.51,Sentinel-2,0.028
-Lake Assad (Tabqa),Syria,2024-06-01,661.8,Sentinel-2,0.026
-Lake Assad (Tabqa),Syria,2024-07-01,651.77,Sentinel-2,0.016
-Lake Assad (Tabqa),Syria,2024-08-01,634.39,Sentinel-2,-0.003
-Lake Assad (Tabqa),Syria,2024-09-01,618.21,Sentinel-2,-0.025
-Lake Assad (Tabqa),Syria,2024-10-01,615.16,Sentinel-2,-0.036
-Lake Assad (Tabqa),Syria,2024-11-01,637.4,Sentinel-2,-0.017
-Lake Assad (Tabqa),Syria,2024-12-01,658.48,Sentinel-2,
-Lake Assad (Tabqa),Syria,2025-01-01,652.22,Sentinel-2,
-Lake Assad (Tabqa),Syria,2025-02-01,647.82,Sentinel-2,-0.014
-Lake Assad (Tabqa),Syria,2025-03-01,637.79,Sentinel-2,-0.036
-Lake Assad (Tabqa),Syria,2025-04-01,606.15,Sentinel-2,-0.077
-Lake Assad (Tabqa),Syria,2025-05-01,577.81,Sentinel-2,-0.113
-Lake Assad (Tabqa),Syria,2025-06-01,560.71,Sentinel-2,-0.131
-Lake Assad (Tabqa),Syria,2025-07-01,551.49,Sentinel-2,-0.14
-Lake Assad (Tabqa),Syria,2025-08-01,550.37,Sentinel-2,-0.135
-Lake Assad (Tabqa),Syria,2025-09-01,543.18,Sentinel-2,-0.143
-Lake Assad (Tabqa),Syria,2025-10-01,542.57,Sentinel-2,-0.15
-Lake Assad (Tabqa),Syria,2025-11-01,560.03,Sentinel-2,-0.136
-Lake Assad (Tabqa),Syria,2025-12-01,565.62,Sentinel-2,
-Lake Assad (Tabqa),Syria,2026-01-01,564.44,Sentinel-2,
-Lake Assad (Tabqa),Syria,2026-02-01,585.39,Sentinel-2,-0.109
-Lake Assad (Tabqa),Syria,2026-03-01,606.96,Sentinel-2,-0.083
-Lake Assad (Tabqa),Syria,2026-04-01,659.91,Sentinel-2,0.005
-Lake Assad (Tabqa),Syria,2026-05-01,675.49,Sentinel-2,0.037
-Lake Assad (Tabqa),Syria,2026-06-01,669.36,Sentinel-2,0.038
-Lake Assad (Tabqa),Syria,2026-07-01,661.9,Sentinel-2,0.032
-Lake Assad (Tabqa),Syria,2026-08-01,661.11,Sentinel-2,0.039
-Lake Assad (Tabqa),Syria,2026-09-01,657.0,Sentinel-2,0.036
-Lake Assad (Tabqa),Syria,2026-10-01,642.54,Sentinel-2,0.007
-Lake Assad (Tabqa),Syria,2026-11-01,649.86,Sentinel-2,0.002
+Lake Assad (Tabqa),Syria,2022-02-01,652.95,Sentinel-2,-0.006
+Lake Assad (Tabqa),Syria,2022-03-01,667.62,Sentinel-2,0.009
+Lake Assad (Tabqa),Syria,2022-04-01,671.37,Sentinel-2,0.023
+Lake Assad (Tabqa),Syria,2022-05-01,666.99,Sentinel-2,0.024
+Lake Assad (Tabqa),Syria,2022-06-01,653.04,Sentinel-2,0.012
+Lake Assad (Tabqa),Syria,2022-07-01,624.06,Sentinel-2,-0.027
+Lake Assad (Tabqa),Syria,2022-08-01,601.17,Sentinel-2,-0.055
+Lake Assad (Tabqa),Syria,2022-09-01,588.79,Sentinel-2,-0.072
+Lake Assad (Tabqa),Syria,2022-10-01,584.66,Sentinel-2,-0.084
+Lake Assad (Tabqa),Syria,2022-11-01,597.34,Sentinel-2,-0.079
+Lake Assad (Tabqa),Syria,2022-12-01,593.07,Sentinel-2,
+Lake Assad (Tabqa),Syria,2023-01-01,624.53,Sentinel-2,
+Lake Assad (Tabqa),Syria,2023-02-01,631.5,Sentinel-2,-0.038
+Lake Assad (Tabqa),Syria,2023-03-01,611.88,Sentinel-2,-0.075
+Lake Assad (Tabqa),Syria,2023-04-01,618.87,Sentinel-2,-0.057
+Lake Assad (Tabqa),Syria,2023-05-01,604.42,Sentinel-2,-0.072
+Lake Assad (Tabqa),Syria,2023-06-01,587.62,Sentinel-2,-0.089
+Lake Assad (Tabqa),Syria,2023-07-01,570.31,Sentinel-2,-0.111
+Lake Assad (Tabqa),Syria,2023-08-01,566.02,Sentinel-2,-0.11
+Lake Assad (Tabqa),Syria,2023-09-01,566.02,Sentinel-2,-0.107
+Lake Assad (Tabqa),Syria,2023-10-01,571.42,Sentinel-2,-0.105
+Lake Assad (Tabqa),Syria,2023-11-01,594.76,Sentinel-2,-0.083
+Lake Assad (Tabqa),Syria,2023-12-01,606.05,Sentinel-2,
+Lake Assad (Tabqa),Syria,2024-01-01,628.33,Sentinel-2,
+Lake Assad (Tabqa),Syria,2024-02-01,673.57,Sentinel-2,0.026
+Lake Assad (Tabqa),Syria,2024-03-01,682.6,Sentinel-2,0.032
+Lake Assad (Tabqa),Syria,2024-04-01,679.44,Sentinel-2,0.035
+Lake Assad (Tabqa),Syria,2024-05-01,669.43,Sentinel-2,0.028
+Lake Assad (Tabqa),Syria,2024-06-01,661.73,Sentinel-2,0.026
+Lake Assad (Tabqa),Syria,2024-07-01,651.67,Sentinel-2,0.016
+Lake Assad (Tabqa),Syria,2024-08-01,634.3,Sentinel-2,-0.003
+Lake Assad (Tabqa),Syria,2024-09-01,618.14,Sentinel-2,-0.025
+Lake Assad (Tabqa),Syria,2024-10-01,615.08,Sentinel-2,-0.036
+Lake Assad (Tabqa),Syria,2024-11-01,638.52,Sentinel-2,-0.015
+Lake Assad (Tabqa),Syria,2024-12-01,658.37,Sentinel-2,
+Lake Assad (Tabqa),Syria,2025-01-01,652.16,Sentinel-2,
+Lake Assad (Tabqa),Syria,2025-02-01,647.73,Sentinel-2,-0.014
+Lake Assad (Tabqa),Syria,2025-03-01,637.72,Sentinel-2,-0.036
+Lake Assad (Tabqa),Syria,2025-04-01,606.11,Sentinel-2,-0.077
+Lake Assad (Tabqa),Syria,2025-05-01,577.75,Sentinel-2,-0.113
+Lake Assad (Tabqa),Syria,2025-06-01,560.66,Sentinel-2,-0.131
+Lake Assad (Tabqa),Syria,2025-07-01,552.34,Sentinel-2,-0.139
+Lake Assad (Tabqa),Syria,2025-08-01,550.56,Sentinel-2,-0.134
+Lake Assad (Tabqa),Syria,2025-09-01,543.51,Sentinel-2,-0.143
+Lake Assad (Tabqa),Syria,2025-10-01,542.74,Sentinel-2,-0.15
+Lake Assad (Tabqa),Syria,2025-11-01,560.38,Sentinel-2,-0.136
+Lake Assad (Tabqa),Syria,2025-12-01,570.79,Sentinel-2,
+Lake Assad (Tabqa),Syria,2026-01-01,572.22,Sentinel-2,
+Lake Assad (Tabqa),Syria,2026-02-01,591.2,Sentinel-2,-0.1
+Lake Assad (Tabqa),Syria,2026-03-01,607.01,Sentinel-2,-0.083
+Lake Assad (Tabqa),Syria,2026-04-01,659.83,Sentinel-2,0.005
+Lake Assad (Tabqa),Syria,2026-05-01,675.45,Sentinel-2,0.037
+Lake Assad (Tabqa),Syria,2026-06-01,669.28,Sentinel-2,0.038
+Lake Assad (Tabqa),Syria,2026-07-01,661.8,Sentinel-2,0.032
+Lake Assad (Tabqa),Syria,2026-08-01,661.04,Sentinel-2,0.039
+Lake Assad (Tabqa),Syria,2026-09-01,656.93,Sentinel-2,0.036
+Lake Assad (Tabqa),Syria,2026-10-01,642.64,Sentinel-2,0.007
+Lake Assad (Tabqa),Syria,2026-11-01,650.05,Sentinel-2,0.003
 Lake Nasser,Egypt,2002-01-01,6614.58,Landsat (JRC),0.173
 Lake Nasser,Egypt,2002-02-01,6586.36,Landsat (JRC),0.175
 Lake Nasser,Egypt,2002-03-01,6357.36,Landsat (JRC),0.174
@@ -2354,65 +2355,65 @@ Lake Nasser,Egypt,2021-09-01,6876.91,Landsat (JRC),0.27
 Lake Nasser,Egypt,2021-10-01,6944.12,Landsat (JRC),0.249
 Lake Nasser,Egypt,2021-11-01,6958.6,Landsat (JRC),0.238
 Lake Nasser,Egypt,2021-12-01,6912.73,Landsat (JRC),0.22
-Lake Nasser,Egypt,2022-01-01,6948.59,Sentinel-2,0.233
-Lake Nasser,Egypt,2022-02-01,6896.71,Sentinel-2,0.23
-Lake Nasser,Egypt,2022-03-01,6822.15,Sentinel-2,0.26
-Lake Nasser,Egypt,2022-04-01,6730.42,Sentinel-2,0.285
-Lake Nasser,Egypt,2022-05-01,6159.27,Sentinel-2,0.191
-Lake Nasser,Egypt,2022-06-01,6306.89,Sentinel-2,0.266
-Lake Nasser,Egypt,2022-07-01,6278.98,Sentinel-2,0.266
-Lake Nasser,Egypt,2022-08-01,6210.21,Sentinel-2,0.238
-Lake Nasser,Egypt,2022-09-01,6827.98,Sentinel-2,0.261
-Lake Nasser,Egypt,2022-10-01,7066.79,Sentinel-2,0.271
-Lake Nasser,Egypt,2022-11-01,7084.92,Sentinel-2,0.26
-Lake Nasser,Egypt,2022-12-01,7013.81,Sentinel-2,0.238
-Lake Nasser,Egypt,2023-01-01,6984.98,Sentinel-2,0.239
-Lake Nasser,Egypt,2023-02-01,6990.46,Sentinel-2,0.247
-Lake Nasser,Egypt,2023-03-01,7002.24,Sentinel-2,0.294
-Lake Nasser,Egypt,2023-04-01,6916.99,Sentinel-2,0.321
-Lake Nasser,Egypt,2023-05-01,6506.71,Sentinel-2,0.258
-Lake Nasser,Egypt,2023-06-01,6103.79,Sentinel-2,0.226
-Lake Nasser,Egypt,2023-07-01,6311.08,Sentinel-2,0.273
-Lake Nasser,Egypt,2023-08-01,6309.36,Sentinel-2,0.258
-Lake Nasser,Egypt,2023-09-01,6562.81,Sentinel-2,0.212
-Lake Nasser,Egypt,2023-10-01,6609.25,Sentinel-2,0.189
-Lake Nasser,Egypt,2023-11-01,6742.52,Sentinel-2,0.199
-Lake Nasser,Egypt,2023-12-01,6888.12,Sentinel-2,0.216
-Lake Nasser,Egypt,2024-01-01,6931.96,Sentinel-2,0.23
-Lake Nasser,Egypt,2024-02-01,6936.38,Sentinel-2,0.237
-Lake Nasser,Egypt,2024-03-01,6885.22,Sentinel-2,0.272
-Lake Nasser,Egypt,2024-04-01,6677.41,Sentinel-2,0.275
-Lake Nasser,Egypt,2024-05-01,6199.73,Sentinel-2,0.199
-Lake Nasser,Egypt,2024-06-01,5674.75,Sentinel-2,0.139
-Lake Nasser,Egypt,2024-07-01,5946.48,Sentinel-2,0.199
-Lake Nasser,Egypt,2024-08-01,6225.96,Sentinel-2,0.241
-Lake Nasser,Egypt,2024-09-01,6652.87,Sentinel-2,0.229
-Lake Nasser,Egypt,2024-10-01,6906.19,Sentinel-2,0.242
-Lake Nasser,Egypt,2024-11-01,6985.25,Sentinel-2,0.242
-Lake Nasser,Egypt,2024-12-01,7030.26,Sentinel-2,0.241
-Lake Nasser,Egypt,2025-01-01,7015.41,Sentinel-2,0.244
-Lake Nasser,Egypt,2025-02-01,6910.04,Sentinel-2,0.233
-Lake Nasser,Egypt,2025-03-01,6768.34,Sentinel-2,0.25
-Lake Nasser,Egypt,2025-04-01,6631.91,Sentinel-2,0.267
-Lake Nasser,Egypt,2025-05-01,6347.33,Sentinel-2,0.228
-Lake Nasser,Egypt,2025-06-01,6231.7,Sentinel-2,0.251
-Lake Nasser,Egypt,2025-07-01,6213.23,Sentinel-2,0.253
-Lake Nasser,Egypt,2025-08-01,6289.1,Sentinel-2,0.254
-Lake Nasser,Egypt,2025-09-01,6666.44,Sentinel-2,0.232
-Lake Nasser,Egypt,2025-10-01,6954.76,Sentinel-2,0.251
-Lake Nasser,Egypt,2025-11-01,7083.05,Sentinel-2,0.26
-Lake Nasser,Egypt,2025-12-01,7015.83,Sentinel-2,0.238
-Lake Nasser,Egypt,2026-01-01,6996.4,Sentinel-2,0.241
-Lake Nasser,Egypt,2026-02-01,6969.23,Sentinel-2,0.243
-Lake Nasser,Egypt,2026-03-01,6903.42,Sentinel-2,0.275
-Lake Nasser,Egypt,2026-04-01,6676.33,Sentinel-2,0.275
-Lake Nasser,Egypt,2026-05-01,6387.94,Sentinel-2,0.235
-Lake Nasser,Egypt,2026-06-01,6334.55,Sentinel-2,0.272
-Lake Nasser,Egypt,2026-07-01,6300.26,Sentinel-2,0.271
-Lake Nasser,Egypt,2026-08-01,6411.9,Sentinel-2,0.278
-Lake Nasser,Egypt,2026-09-01,6486.49,Sentinel-2,0.198
-Lake Nasser,Egypt,2026-10-01,6532.3,Sentinel-2,0.175
-Lake Nasser,Egypt,2026-11-01,6568.36,Sentinel-2,0.168
+Lake Nasser,Egypt,2022-01-01,6941.95,Sentinel-2,0.231
+Lake Nasser,Egypt,2022-02-01,6889.91,Sentinel-2,0.229
+Lake Nasser,Egypt,2022-03-01,6815.43,Sentinel-2,0.259
+Lake Nasser,Egypt,2022-04-01,6726.89,Sentinel-2,0.285
+Lake Nasser,Egypt,2022-05-01,6347.21,Sentinel-2,0.228
+Lake Nasser,Egypt,2022-06-01,6360.27,Sentinel-2,0.277
+Lake Nasser,Egypt,2022-07-01,6347.75,Sentinel-2,0.28
+Lake Nasser,Egypt,2022-08-01,6218.97,Sentinel-2,0.24
+Lake Nasser,Egypt,2022-09-01,6821.33,Sentinel-2,0.26
+Lake Nasser,Egypt,2022-10-01,7059.85,Sentinel-2,0.27
+Lake Nasser,Egypt,2022-11-01,7078.03,Sentinel-2,0.259
+Lake Nasser,Egypt,2022-12-01,7006.9,Sentinel-2,0.236
+Lake Nasser,Egypt,2023-01-01,6978.02,Sentinel-2,0.238
+Lake Nasser,Egypt,2023-02-01,6983.46,Sentinel-2,0.246
+Lake Nasser,Egypt,2023-03-01,6995.38,Sentinel-2,0.292
+Lake Nasser,Egypt,2023-04-01,6916.56,Sentinel-2,0.321
+Lake Nasser,Egypt,2023-05-01,6551.97,Sentinel-2,0.267
+Lake Nasser,Egypt,2023-06-01,6290.22,Sentinel-2,0.263
+Lake Nasser,Egypt,2023-07-01,6405.5,Sentinel-2,0.292
+Lake Nasser,Egypt,2023-08-01,6350.3,Sentinel-2,0.266
+Lake Nasser,Egypt,2023-09-01,6556.58,Sentinel-2,0.211
+Lake Nasser,Egypt,2023-10-01,6602.78,Sentinel-2,0.187
+Lake Nasser,Egypt,2023-11-01,6735.93,Sentinel-2,0.198
+Lake Nasser,Egypt,2023-12-01,6881.35,Sentinel-2,0.214
+Lake Nasser,Egypt,2024-01-01,6925.12,Sentinel-2,0.228
+Lake Nasser,Egypt,2024-02-01,6929.68,Sentinel-2,0.236
+Lake Nasser,Egypt,2024-03-01,6878.59,Sentinel-2,0.271
+Lake Nasser,Egypt,2024-04-01,6671.71,Sentinel-2,0.274
+Lake Nasser,Egypt,2024-05-01,6322.92,Sentinel-2,0.223
+Lake Nasser,Egypt,2024-06-01,5954.19,Sentinel-2,0.196
+Lake Nasser,Egypt,2024-07-01,6121.12,Sentinel-2,0.234
+Lake Nasser,Egypt,2024-08-01,6228.58,Sentinel-2,0.242
+Lake Nasser,Egypt,2024-09-01,6646.38,Sentinel-2,0.228
+Lake Nasser,Egypt,2024-10-01,6899.39,Sentinel-2,0.241
+Lake Nasser,Egypt,2024-11-01,6978.36,Sentinel-2,0.241
+Lake Nasser,Egypt,2024-12-01,7023.33,Sentinel-2,0.239
+Lake Nasser,Egypt,2025-01-01,7008.5,Sentinel-2,0.243
+Lake Nasser,Egypt,2025-02-01,6903.22,Sentinel-2,0.232
+Lake Nasser,Egypt,2025-03-01,6761.67,Sentinel-2,0.249
+Lake Nasser,Egypt,2025-04-01,6625.82,Sentinel-2,0.265
+Lake Nasser,Egypt,2025-05-01,6395.91,Sentinel-2,0.237
+Lake Nasser,Egypt,2025-06-01,6316.37,Sentinel-2,0.268
+Lake Nasser,Egypt,2025-07-01,6327.87,Sentinel-2,0.276
+Lake Nasser,Egypt,2025-08-01,6284.24,Sentinel-2,0.253
+Lake Nasser,Egypt,2025-09-01,6659.93,Sentinel-2,0.23
+Lake Nasser,Egypt,2025-10-01,6947.9,Sentinel-2,0.249
+Lake Nasser,Egypt,2025-11-01,7076.18,Sentinel-2,0.259
+Lake Nasser,Egypt,2025-12-01,7008.97,Sentinel-2,0.237
+Lake Nasser,Egypt,2026-01-01,6989.52,Sentinel-2,0.24
+Lake Nasser,Egypt,2026-02-01,6962.36,Sentinel-2,0.242
+Lake Nasser,Egypt,2026-03-01,6896.62,Sentinel-2,0.274
+Lake Nasser,Egypt,2026-04-01,6671.39,Sentinel-2,0.274
+Lake Nasser,Egypt,2026-05-01,6473.72,Sentinel-2,0.252
+Lake Nasser,Egypt,2026-06-01,6401.26,Sentinel-2,0.285
+Lake Nasser,Egypt,2026-07-01,6338.64,Sentinel-2,0.278
+Lake Nasser,Egypt,2026-08-01,6414.18,Sentinel-2,0.279
+Lake Nasser,Egypt,2026-09-01,6480.29,Sentinel-2,0.197
+Lake Nasser,Egypt,2026-10-01,6526.11,Sentinel-2,0.174
+Lake Nasser,Egypt,2026-11-01,6561.92,Sentinel-2,0.167
 Merowe,Sudan,2009-01-01,719.72,Landsat (JRC),-0.058
 Merowe,Sudan,2009-02-01,714.73,Landsat (JRC),-0.032
 Merowe,Sudan,2009-03-01,708.63,Landsat (JRC),0.02
@@ -2558,64 +2559,64 @@ Merowe,Sudan,2021-09-01,758.25,Landsat (JRC),0.062
 Merowe,Sudan,2021-10-01,787.98,Landsat (JRC),0.005
 Merowe,Sudan,2021-11-01,787.91,Landsat (JRC),0.007
 Merowe,Sudan,2021-12-01,782.59,Landsat (JRC),0.004
-Merowe,Sudan,2022-01-01,832.14,Sentinel-2,0.089
-Merowe,Sudan,2022-02-01,825.01,Sentinel-2,0.118
-Merowe,Sudan,2022-03-01,761.97,Sentinel-2,0.097
-Merowe,Sudan,2022-04-01,661.17,Sentinel-2,0.024
-Merowe,Sudan,2022-05-01,527.94,Sentinel-2,-0.145
-Merowe,Sudan,2022-06-01,451.26,Sentinel-2,-0.1
-Merowe,Sudan,2022-07-01,493.6,Sentinel-2,0.121
-Merowe,Sudan,2022-08-01,451.7,Sentinel-2,-0.012
-Merowe,Sudan,2022-09-01,693.66,Sentinel-2,-0.029
-Merowe,Sudan,2022-10-01,796.86,Sentinel-2,0.016
-Merowe,Sudan,2022-11-01,825.37,Sentinel-2,0.055
-Merowe,Sudan,2022-12-01,831.67,Sentinel-2,0.067
-Merowe,Sudan,2023-01-01,828.58,Sentinel-2,0.085
-Merowe,Sudan,2023-02-01,832.08,Sentinel-2,0.127
-Merowe,Sudan,2023-03-01,813.6,Sentinel-2,0.171
-Merowe,Sudan,2023-04-01,729.62,Sentinel-2,0.13
-Merowe,Sudan,2023-05-01,530.24,Sentinel-2,-0.141
-Merowe,Sudan,2023-06-01,608.14,Sentinel-2,0.214
-Merowe,Sudan,2023-07-01,565.81,Sentinel-2,0.284
-Merowe,Sudan,2023-08-01,348.38,Sentinel-2,-0.238
-Merowe,Sudan,2023-09-01,689.6,Sentinel-2,-0.034
-Merowe,Sudan,2023-10-01,797.12,Sentinel-2,0.017
-Merowe,Sudan,2023-11-01,811.2,Sentinel-2,0.037
-Merowe,Sudan,2023-12-01,812.7,Sentinel-2,0.043
-Merowe,Sudan,2024-01-01,811.48,Sentinel-2,0.062
-Merowe,Sudan,2024-02-01,810.89,Sentinel-2,0.099
-Merowe,Sudan,2024-03-01,769.81,Sentinel-2,0.108
-Merowe,Sudan,2024-04-01,709.35,Sentinel-2,0.099
-Merowe,Sudan,2024-05-01,629.08,Sentinel-2,0.019
-Merowe,Sudan,2024-07-01,543.98,Sentinel-2,0.235
-Merowe,Sudan,2024-08-01,535.72,Sentinel-2,0.172
-Merowe,Sudan,2024-09-01,588.38,Sentinel-2,-0.176
-Merowe,Sudan,2024-10-01,761.47,Sentinel-2,-0.029
-Merowe,Sudan,2024-11-01,821.47,Sentinel-2,0.05
-Merowe,Sudan,2024-12-01,814.74,Sentinel-2,0.045
-Merowe,Sudan,2025-01-01,789.71,Sentinel-2,0.034
-Merowe,Sudan,2025-02-01,787.75,Sentinel-2,0.067
-Merowe,Sudan,2025-03-01,785.46,Sentinel-2,0.131
-Merowe,Sudan,2025-04-01,754.63,Sentinel-2,0.169
-Merowe,Sudan,2025-05-01,550.43,Sentinel-2,-0.109
-Merowe,Sudan,2025-06-01,637.61,Sentinel-2,0.272
-Merowe,Sudan,2025-07-01,591.53,Sentinel-2,0.343
-Merowe,Sudan,2025-08-01,518.13,Sentinel-2,0.134
-Merowe,Sudan,2025-09-01,691.76,Sentinel-2,-0.031
-Merowe,Sudan,2025-10-01,743.63,Sentinel-2,-0.051
-Merowe,Sudan,2025-11-01,779.6,Sentinel-2,-0.003
-Merowe,Sudan,2025-12-01,773.56,Sentinel-2,-0.008
-Merowe,Sudan,2026-01-01,764.64,Sentinel-2,0.001
-Merowe,Sudan,2026-02-01,746.55,Sentinel-2,0.011
-Merowe,Sudan,2026-03-01,717.33,Sentinel-2,0.033
-Merowe,Sudan,2026-04-01,699.26,Sentinel-2,0.083
-Merowe,Sudan,2026-05-01,544.94,Sentinel-2,-0.118
-Merowe,Sudan,2026-06-01,554.07,Sentinel-2,0.106
-Merowe,Sudan,2026-07-01,597.6,Sentinel-2,0.357
-Merowe,Sudan,2026-08-01,644.93,Sentinel-2,0.411
-Merowe,Sudan,2026-09-01,726.79,Sentinel-2,0.018
-Merowe,Sudan,2026-10-01,786.41,Sentinel-2,0.003
-Merowe,Sudan,2026-11-01,769.96,Sentinel-2,-0.016
+Merowe,Sudan,2022-01-01,832.29,Sentinel-2,0.09
+Merowe,Sudan,2022-02-01,824.99,Sentinel-2,0.118
+Merowe,Sudan,2022-03-01,761.96,Sentinel-2,0.097
+Merowe,Sudan,2022-04-01,661.16,Sentinel-2,0.024
+Merowe,Sudan,2022-05-01,527.93,Sentinel-2,-0.145
+Merowe,Sudan,2022-06-01,451.28,Sentinel-2,-0.099
+Merowe,Sudan,2022-07-01,493.74,Sentinel-2,0.121
+Merowe,Sudan,2022-08-01,451.75,Sentinel-2,-0.012
+Merowe,Sudan,2022-09-01,694.33,Sentinel-2,-0.028
+Merowe,Sudan,2022-10-01,796.85,Sentinel-2,0.016
+Merowe,Sudan,2022-11-01,825.35,Sentinel-2,0.055
+Merowe,Sudan,2022-12-01,831.66,Sentinel-2,0.067
+Merowe,Sudan,2023-01-01,828.56,Sentinel-2,0.085
+Merowe,Sudan,2023-02-01,832.06,Sentinel-2,0.127
+Merowe,Sudan,2023-03-01,813.58,Sentinel-2,0.171
+Merowe,Sudan,2023-04-01,729.61,Sentinel-2,0.13
+Merowe,Sudan,2023-05-01,532.25,Sentinel-2,-0.138
+Merowe,Sudan,2023-06-01,608.2,Sentinel-2,0.214
+Merowe,Sudan,2023-07-01,565.84,Sentinel-2,0.285
+Merowe,Sudan,2023-08-01,348.37,Sentinel-2,-0.238
+Merowe,Sudan,2023-09-01,689.67,Sentinel-2,-0.034
+Merowe,Sudan,2023-10-01,797.1,Sentinel-2,0.017
+Merowe,Sudan,2023-11-01,811.18,Sentinel-2,0.037
+Merowe,Sudan,2023-12-01,812.68,Sentinel-2,0.043
+Merowe,Sudan,2024-01-01,811.46,Sentinel-2,0.062
+Merowe,Sudan,2024-02-01,810.87,Sentinel-2,0.099
+Merowe,Sudan,2024-03-01,769.79,Sentinel-2,0.108
+Merowe,Sudan,2024-04-01,709.33,Sentinel-2,0.099
+Merowe,Sudan,2024-05-01,629.11,Sentinel-2,0.019
+Merowe,Sudan,2024-07-01,544.06,Sentinel-2,0.235
+Merowe,Sudan,2024-08-01,536.41,Sentinel-2,0.174
+Merowe,Sudan,2024-09-01,592.28,Sentinel-2,-0.171
+Merowe,Sudan,2024-10-01,761.46,Sentinel-2,-0.029
+Merowe,Sudan,2024-11-01,821.45,Sentinel-2,0.05
+Merowe,Sudan,2024-12-01,814.73,Sentinel-2,0.045
+Merowe,Sudan,2025-01-01,789.69,Sentinel-2,0.034
+Merowe,Sudan,2025-02-01,787.73,Sentinel-2,0.067
+Merowe,Sudan,2025-03-01,785.44,Sentinel-2,0.131
+Merowe,Sudan,2025-04-01,754.62,Sentinel-2,0.169
+Merowe,Sudan,2025-05-01,550.45,Sentinel-2,-0.109
+Merowe,Sudan,2025-06-01,637.69,Sentinel-2,0.272
+Merowe,Sudan,2025-07-01,591.52,Sentinel-2,0.343
+Merowe,Sudan,2025-08-01,518.19,Sentinel-2,0.134
+Merowe,Sudan,2025-09-01,691.78,Sentinel-2,-0.031
+Merowe,Sudan,2025-10-01,743.61,Sentinel-2,-0.051
+Merowe,Sudan,2025-11-01,779.58,Sentinel-2,-0.003
+Merowe,Sudan,2025-12-01,773.54,Sentinel-2,-0.008
+Merowe,Sudan,2026-01-01,764.63,Sentinel-2,0.001
+Merowe,Sudan,2026-02-01,746.53,Sentinel-2,0.011
+Merowe,Sudan,2026-03-01,717.31,Sentinel-2,0.033
+Merowe,Sudan,2026-04-01,699.25,Sentinel-2,0.083
+Merowe,Sudan,2026-05-01,544.93,Sentinel-2,-0.118
+Merowe,Sudan,2026-06-01,554.06,Sentinel-2,0.106
+Merowe,Sudan,2026-07-01,597.64,Sentinel-2,0.357
+Merowe,Sudan,2026-08-01,644.95,Sentinel-2,0.411
+Merowe,Sudan,2026-09-01,726.78,Sentinel-2,0.018
+Merowe,Sudan,2026-10-01,786.4,Sentinel-2,0.003
+Merowe,Sudan,2026-11-01,769.94,Sentinel-2,-0.016
 Mosul,Iraq,2002-04-01,332.45,Landsat (JRC),0.214
 Mosul,Iraq,2002-05-01,340.85,Landsat (JRC),0.158
 Mosul,Iraq,2002-08-01,324.8,Landsat (JRC),0.191
@@ -2772,65 +2773,65 @@ Mosul,Iraq,2021-08-01,296.14,Landsat (JRC),0.086
 Mosul,Iraq,2021-09-01,286.27,Landsat (JRC),0.122
 Mosul,Iraq,2021-10-01,273.19,Landsat (JRC),0.13
 Mosul,Iraq,2021-11-01,260.84,Landsat (JRC),0.134
-Mosul,Iraq,2022-01-01,228.9,Sentinel-2,
-Mosul,Iraq,2022-02-01,235.22,Sentinel-2,-0.001
-Mosul,Iraq,2022-03-01,236.72,Sentinel-2,-0.052
-Mosul,Iraq,2022-04-01,243.83,Sentinel-2,-0.109
-Mosul,Iraq,2022-05-01,251.98,Sentinel-2,-0.144
-Mosul,Iraq,2022-06-01,250.5,Sentinel-2,-0.132
-Mosul,Iraq,2022-07-01,246.59,Sentinel-2,-0.127
-Mosul,Iraq,2022-08-01,240.89,Sentinel-2,-0.117
-Mosul,Iraq,2022-09-01,235.27,Sentinel-2,-0.078
-Mosul,Iraq,2022-10-01,217.13,Sentinel-2,-0.102
-Mosul,Iraq,2022-11-01,193.03,Sentinel-2,-0.161
-Mosul,Iraq,2022-12-01,169.79,Sentinel-2,
-Mosul,Iraq,2023-01-01,156.36,Sentinel-2,
-Mosul,Iraq,2023-02-01,150.45,Sentinel-2,-0.361
-Mosul,Iraq,2023-03-01,141.79,Sentinel-2,-0.432
-Mosul,Iraq,2023-04-01,162.23,Sentinel-2,-0.407
-Mosul,Iraq,2023-05-01,178.61,Sentinel-2,-0.393
-Mosul,Iraq,2023-06-01,185.16,Sentinel-2,-0.358
-Mosul,Iraq,2023-07-01,170.04,Sentinel-2,-0.398
-Mosul,Iraq,2023-08-01,161.39,Sentinel-2,-0.408
-Mosul,Iraq,2023-09-01,151.76,Sentinel-2,-0.405
-Mosul,Iraq,2023-10-01,136.88,Sentinel-2,-0.434
-Mosul,Iraq,2023-11-01,122.9,Sentinel-2,-0.466
-Mosul,Iraq,2023-12-01,126.57,Sentinel-2,
-Mosul,Iraq,2024-01-01,141.63,Sentinel-2,
-Mosul,Iraq,2024-02-01,194.65,Sentinel-2,-0.173
-Mosul,Iraq,2024-03-01,219.75,Sentinel-2,-0.12
-Mosul,Iraq,2024-04-01,280.12,Sentinel-2,0.023
-Mosul,Iraq,2024-05-01,332.32,Sentinel-2,0.129
-Mosul,Iraq,2024-06-01,319.23,Sentinel-2,0.107
-Mosul,Iraq,2024-07-01,332.83,Sentinel-2,0.178
-Mosul,Iraq,2024-08-01,320.1,Sentinel-2,0.173
-Mosul,Iraq,2024-09-01,302.16,Sentinel-2,0.184
-Mosul,Iraq,2024-10-01,285.89,Sentinel-2,0.183
-Mosul,Iraq,2024-11-01,268.91,Sentinel-2,0.169
-Mosul,Iraq,2024-12-01,247.05,Sentinel-2,
-Mosul,Iraq,2025-01-01,223.94,Sentinel-2,
-Mosul,Iraq,2025-02-01,203.71,Sentinel-2,-0.135
-Mosul,Iraq,2025-03-01,186.45,Sentinel-2,-0.253
-Mosul,Iraq,2025-04-01,168.11,Sentinel-2,-0.386
-Mosul,Iraq,2025-05-01,164.7,Sentinel-2,-0.44
-Mosul,Iraq,2025-06-01,150.6,Sentinel-2,-0.478
-Mosul,Iraq,2025-07-01,136.9,Sentinel-2,-0.516
-Mosul,Iraq,2025-08-01,125.89,Sentinel-2,-0.538
-Mosul,Iraq,2025-09-01,110.05,Sentinel-2,-0.569
-Mosul,Iraq,2025-10-01,93.77,Sentinel-2,-0.612
-Mosul,Iraq,2025-11-01,90.81,Sentinel-2,-0.605
-Mosul,Iraq,2025-12-01,90.94,Sentinel-2,
-Mosul,Iraq,2026-01-01,95.21,Sentinel-2,
-Mosul,Iraq,2026-02-01,126.88,Sentinel-2,-0.461
+Mosul,Iraq,2022-01-01,238.61,Sentinel-2,
+Mosul,Iraq,2022-02-01,234.52,Sentinel-2,-0.004
+Mosul,Iraq,2022-03-01,236.05,Sentinel-2,-0.055
+Mosul,Iraq,2022-04-01,243.1,Sentinel-2,-0.112
+Mosul,Iraq,2022-05-01,251.64,Sentinel-2,-0.145
+Mosul,Iraq,2022-06-01,251.92,Sentinel-2,-0.127
+Mosul,Iraq,2022-07-01,247.14,Sentinel-2,-0.126
+Mosul,Iraq,2022-08-01,240.17,Sentinel-2,-0.12
+Mosul,Iraq,2022-09-01,234.56,Sentinel-2,-0.081
+Mosul,Iraq,2022-10-01,216.66,Sentinel-2,-0.104
+Mosul,Iraq,2022-11-01,192.43,Sentinel-2,-0.164
+Mosul,Iraq,2022-12-01,170.34,Sentinel-2,
+Mosul,Iraq,2023-01-01,155.91,Sentinel-2,
+Mosul,Iraq,2023-02-01,150.04,Sentinel-2,-0.363
+Mosul,Iraq,2023-03-01,141.37,Sentinel-2,-0.434
+Mosul,Iraq,2023-04-01,161.75,Sentinel-2,-0.409
+Mosul,Iraq,2023-05-01,178.08,Sentinel-2,-0.395
+Mosul,Iraq,2023-06-01,185.05,Sentinel-2,-0.359
+Mosul,Iraq,2023-07-01,169.8,Sentinel-2,-0.399
+Mosul,Iraq,2023-08-01,160.91,Sentinel-2,-0.41
+Mosul,Iraq,2023-09-01,151.31,Sentinel-2,-0.407
+Mosul,Iraq,2023-10-01,136.59,Sentinel-2,-0.435
+Mosul,Iraq,2023-11-01,122.53,Sentinel-2,-0.467
+Mosul,Iraq,2023-12-01,129.72,Sentinel-2,
+Mosul,Iraq,2024-01-01,141.5,Sentinel-2,
+Mosul,Iraq,2024-02-01,194.2,Sentinel-2,-0.175
+Mosul,Iraq,2024-03-01,219.18,Sentinel-2,-0.122
+Mosul,Iraq,2024-04-01,279.29,Sentinel-2,0.02
+Mosul,Iraq,2024-05-01,331.35,Sentinel-2,0.126
+Mosul,Iraq,2024-06-01,334.45,Sentinel-2,0.159
+Mosul,Iraq,2024-07-01,331.91,Sentinel-2,0.174
+Mosul,Iraq,2024-08-01,319.15,Sentinel-2,0.17
+Mosul,Iraq,2024-09-01,301.27,Sentinel-2,0.18
+Mosul,Iraq,2024-10-01,285.04,Sentinel-2,0.179
+Mosul,Iraq,2024-11-01,268.45,Sentinel-2,0.167
+Mosul,Iraq,2024-12-01,246.42,Sentinel-2,
+Mosul,Iraq,2025-01-01,223.66,Sentinel-2,
+Mosul,Iraq,2025-02-01,203.14,Sentinel-2,-0.137
+Mosul,Iraq,2025-03-01,185.88,Sentinel-2,-0.256
+Mosul,Iraq,2025-04-01,167.7,Sentinel-2,-0.387
+Mosul,Iraq,2025-05-01,164.22,Sentinel-2,-0.442
+Mosul,Iraq,2025-06-01,150.36,Sentinel-2,-0.479
+Mosul,Iraq,2025-07-01,136.5,Sentinel-2,-0.517
+Mosul,Iraq,2025-08-01,125.55,Sentinel-2,-0.54
+Mosul,Iraq,2025-09-01,109.75,Sentinel-2,-0.57
+Mosul,Iraq,2025-10-01,93.59,Sentinel-2,-0.613
+Mosul,Iraq,2025-11-01,90.56,Sentinel-2,-0.606
+Mosul,Iraq,2025-12-01,90.75,Sentinel-2,
+Mosul,Iraq,2026-01-01,94.98,Sentinel-2,
+Mosul,Iraq,2026-02-01,126.58,Sentinel-2,-0.462
 Mosul,Iraq,2026-03-01,177.03,Sentinel-2,-0.291
-Mosul,Iraq,2026-04-01,283.79,Sentinel-2,0.037
-Mosul,Iraq,2026-05-01,296.87,Sentinel-2,0.009
-Mosul,Iraq,2026-06-01,305.33,Sentinel-2,0.058
-Mosul,Iraq,2026-07-01,307.62,Sentinel-2,0.089
-Mosul,Iraq,2026-08-01,301.99,Sentinel-2,0.107
-Mosul,Iraq,2026-09-01,287.94,Sentinel-2,0.128
-Mosul,Iraq,2026-10-01,278.17,Sentinel-2,0.151
-Mosul,Iraq,2026-11-01,278.81,Sentinel-2,0.212
+Mosul,Iraq,2026-04-01,282.97,Sentinel-2,0.034
+Mosul,Iraq,2026-05-01,296.01,Sentinel-2,0.006
+Mosul,Iraq,2026-06-01,305.97,Sentinel-2,0.061
+Mosul,Iraq,2026-07-01,306.92,Sentinel-2,0.086
+Mosul,Iraq,2026-08-01,301.1,Sentinel-2,0.104
+Mosul,Iraq,2026-09-01,287.09,Sentinel-2,0.125
+Mosul,Iraq,2026-10-01,277.38,Sentinel-2,0.147
+Mosul,Iraq,2026-11-01,277.98,Sentinel-2,0.208
 Sidi Salem,Tunisia,2002-02-01,38.67,Landsat (JRC),-0.047
 Sidi Salem,Tunisia,2002-03-01,38.66,Landsat (JRC),-0.044
 Sidi Salem,Tunisia,2002-05-01,34.48,Landsat (JRC),-0.118
@@ -2986,63 +2987,63 @@ Sidi Salem,Tunisia,2021-07-01,25.2,Landsat (JRC),-0.304
 Sidi Salem,Tunisia,2021-08-01,22.7,Landsat (JRC),-0.332
 Sidi Salem,Tunisia,2021-09-01,22.5,Landsat (JRC),-0.294
 Sidi Salem,Tunisia,2021-10-01,20.21,Landsat (JRC),-0.376
-Sidi Salem,Tunisia,2022-01-01,25.28,Sentinel-2,
-Sidi Salem,Tunisia,2022-03-01,27.17,Sentinel-2,-0.328
-Sidi Salem,Tunisia,2022-04-01,27.37,Sentinel-2,-0.302
-Sidi Salem,Tunisia,2022-05-01,26.66,Sentinel-2,-0.318
+Sidi Salem,Tunisia,2022-01-01,25.27,Sentinel-2,
+Sidi Salem,Tunisia,2022-03-01,27.16,Sentinel-2,-0.328
+Sidi Salem,Tunisia,2022-04-01,27.36,Sentinel-2,-0.302
+Sidi Salem,Tunisia,2022-05-01,26.65,Sentinel-2,-0.318
 Sidi Salem,Tunisia,2022-06-01,24.74,Sentinel-2,-0.341
 Sidi Salem,Tunisia,2022-07-01,22.81,Sentinel-2,-0.37
 Sidi Salem,Tunisia,2022-08-01,20.48,Sentinel-2,-0.397
-Sidi Salem,Tunisia,2022-09-01,18.5,Sentinel-2,-0.42
-Sidi Salem,Tunisia,2022-10-01,18.16,Sentinel-2,-0.44
-Sidi Salem,Tunisia,2022-11-01,18.01,Sentinel-2,-0.511
+Sidi Salem,Tunisia,2022-09-01,18.49,Sentinel-2,-0.42
+Sidi Salem,Tunisia,2022-10-01,18.15,Sentinel-2,-0.44
+Sidi Salem,Tunisia,2022-11-01,18.0,Sentinel-2,-0.511
 Sidi Salem,Tunisia,2022-12-01,18.49,Sentinel-2,
-Sidi Salem,Tunisia,2023-01-01,18.28,Sentinel-2,
-Sidi Salem,Tunisia,2023-02-01,18.35,Sentinel-2,-0.548
-Sidi Salem,Tunisia,2023-03-01,18.29,Sentinel-2,-0.548
+Sidi Salem,Tunisia,2023-01-01,18.27,Sentinel-2,
+Sidi Salem,Tunisia,2023-02-01,18.34,Sentinel-2,-0.548
+Sidi Salem,Tunisia,2023-03-01,18.28,Sentinel-2,-0.548
 Sidi Salem,Tunisia,2023-04-01,18.34,Sentinel-2,-0.532
-Sidi Salem,Tunisia,2023-05-01,18.92,Sentinel-2,-0.516
-Sidi Salem,Tunisia,2023-06-01,26.16,Sentinel-2,-0.303
-Sidi Salem,Tunisia,2023-07-01,26.83,Sentinel-2,-0.259
+Sidi Salem,Tunisia,2023-05-01,18.93,Sentinel-2,-0.516
+Sidi Salem,Tunisia,2023-06-01,26.15,Sentinel-2,-0.303
+Sidi Salem,Tunisia,2023-07-01,26.82,Sentinel-2,-0.259
 Sidi Salem,Tunisia,2023-08-01,25.42,Sentinel-2,-0.252
-Sidi Salem,Tunisia,2023-09-01,24.23,Sentinel-2,-0.24
-Sidi Salem,Tunisia,2023-10-01,23.82,Sentinel-2,-0.265
-Sidi Salem,Tunisia,2023-11-01,23.31,Sentinel-2,-0.367
-Sidi Salem,Tunisia,2023-12-01,25.08,Sentinel-2,
-Sidi Salem,Tunisia,2024-02-01,26.18,Sentinel-2,-0.355
-Sidi Salem,Tunisia,2024-03-01,27.72,Sentinel-2,-0.315
-Sidi Salem,Tunisia,2024-04-01,27.2,Sentinel-2,-0.306
-Sidi Salem,Tunisia,2024-05-01,25.74,Sentinel-2,-0.342
+Sidi Salem,Tunisia,2023-09-01,24.22,Sentinel-2,-0.24
+Sidi Salem,Tunisia,2023-10-01,23.81,Sentinel-2,-0.265
+Sidi Salem,Tunisia,2023-11-01,23.3,Sentinel-2,-0.367
+Sidi Salem,Tunisia,2023-12-01,25.07,Sentinel-2,
+Sidi Salem,Tunisia,2024-02-01,26.2,Sentinel-2,-0.354
+Sidi Salem,Tunisia,2024-03-01,27.71,Sentinel-2,-0.315
+Sidi Salem,Tunisia,2024-04-01,27.19,Sentinel-2,-0.306
+Sidi Salem,Tunisia,2024-05-01,25.73,Sentinel-2,-0.342
 Sidi Salem,Tunisia,2024-06-01,23.53,Sentinel-2,-0.373
 Sidi Salem,Tunisia,2024-07-01,21.24,Sentinel-2,-0.413
 Sidi Salem,Tunisia,2024-08-01,18.92,Sentinel-2,-0.443
-Sidi Salem,Tunisia,2024-09-01,17.53,Sentinel-2,-0.45
-Sidi Salem,Tunisia,2024-10-01,17.42,Sentinel-2,-0.462
+Sidi Salem,Tunisia,2024-09-01,17.52,Sentinel-2,-0.45
+Sidi Salem,Tunisia,2024-10-01,17.41,Sentinel-2,-0.463
 Sidi Salem,Tunisia,2024-11-01,17.28,Sentinel-2,-0.531
-Sidi Salem,Tunisia,2024-12-01,17.27,Sentinel-2,
-Sidi Salem,Tunisia,2025-01-01,19.09,Sentinel-2,
+Sidi Salem,Tunisia,2024-12-01,17.28,Sentinel-2,
+Sidi Salem,Tunisia,2025-01-01,19.15,Sentinel-2,
 Sidi Salem,Tunisia,2025-02-01,20.57,Sentinel-2,-0.493
-Sidi Salem,Tunisia,2025-03-01,19.95,Sentinel-2,-0.507
-Sidi Salem,Tunisia,2025-04-01,20.9,Sentinel-2,-0.467
-Sidi Salem,Tunisia,2025-05-01,24.05,Sentinel-2,-0.385
-Sidi Salem,Tunisia,2025-06-01,26.01,Sentinel-2,-0.307
-Sidi Salem,Tunisia,2025-07-01,24.28,Sentinel-2,-0.329
+Sidi Salem,Tunisia,2025-03-01,19.94,Sentinel-2,-0.507
+Sidi Salem,Tunisia,2025-04-01,20.92,Sentinel-2,-0.466
+Sidi Salem,Tunisia,2025-05-01,24.04,Sentinel-2,-0.385
+Sidi Salem,Tunisia,2025-06-01,26.0,Sentinel-2,-0.307
+Sidi Salem,Tunisia,2025-07-01,24.29,Sentinel-2,-0.329
 Sidi Salem,Tunisia,2025-08-01,22.97,Sentinel-2,-0.324
-Sidi Salem,Tunisia,2025-09-01,21.38,Sentinel-2,-0.329
-Sidi Salem,Tunisia,2025-10-01,21.56,Sentinel-2,-0.335
+Sidi Salem,Tunisia,2025-09-01,21.37,Sentinel-2,-0.329
+Sidi Salem,Tunisia,2025-10-01,21.6,Sentinel-2,-0.333
 Sidi Salem,Tunisia,2025-11-01,20.8,Sentinel-2,-0.435
-Sidi Salem,Tunisia,2025-12-01,20.08,Sentinel-2,
+Sidi Salem,Tunisia,2025-12-01,20.68,Sentinel-2,
 Sidi Salem,Tunisia,2026-01-01,20.43,Sentinel-2,
 Sidi Salem,Tunisia,2026-02-01,25.08,Sentinel-2,-0.382
-Sidi Salem,Tunisia,2026-03-01,28.13,Sentinel-2,-0.305
+Sidi Salem,Tunisia,2026-03-01,28.15,Sentinel-2,-0.304
 Sidi Salem,Tunisia,2026-04-01,31.61,Sentinel-2,-0.194
-Sidi Salem,Tunisia,2026-05-01,33.57,Sentinel-2,-0.141
-Sidi Salem,Tunisia,2026-06-01,32.53,Sentinel-2,-0.134
+Sidi Salem,Tunisia,2026-05-01,33.57,Sentinel-2,-0.142
+Sidi Salem,Tunisia,2026-06-01,32.52,Sentinel-2,-0.134
 Sidi Salem,Tunisia,2026-07-01,30.99,Sentinel-2,-0.144
 Sidi Salem,Tunisia,2026-08-01,29.45,Sentinel-2,-0.133
-Sidi Salem,Tunisia,2026-09-01,28.53,Sentinel-2,-0.105
-Sidi Salem,Tunisia,2026-10-01,28.18,Sentinel-2,-0.13
-Sidi Salem,Tunisia,2026-11-01,27.7,Sentinel-2,-0.248
+Sidi Salem,Tunisia,2026-09-01,28.52,Sentinel-2,-0.105
+Sidi Salem,Tunisia,2026-10-01,28.17,Sentinel-2,-0.131
+Sidi Salem,Tunisia,2026-11-01,27.77,Sentinel-2,-0.246
 Tharthar,Iraq,2002-03-01,1611.47,Landsat (JRC),-0.089
 Tharthar,Iraq,2002-04-01,1669.0,Landsat (JRC),-0.081
 Tharthar,Iraq,2002-05-01,1713.42,Landsat (JRC),-0.077
@@ -3221,60 +3222,60 @@ Tharthar,Iraq,2021-08-01,1807.47,Landsat (JRC),0.009
 Tharthar,Iraq,2021-09-01,1775.02,Landsat (JRC),0.002
 Tharthar,Iraq,2021-10-01,1740.94,Landsat (JRC),-0.01
 Tharthar,Iraq,2021-11-01,1710.21,Landsat (JRC),-0.016
-Tharthar,Iraq,2022-01-01,1688.02,Sentinel-2,
-Tharthar,Iraq,2022-02-01,1679.26,Sentinel-2,-0.028
-Tharthar,Iraq,2022-03-01,1651.64,Sentinel-2,-0.066
-Tharthar,Iraq,2022-04-01,1653.13,Sentinel-2,-0.09
-Tharthar,Iraq,2022-06-01,1625.64,Sentinel-2,-0.121
-Tharthar,Iraq,2022-07-01,1612.05,Sentinel-2,-0.105
-Tharthar,Iraq,2022-08-01,1605.77,Sentinel-2,-0.103
-Tharthar,Iraq,2022-09-01,1597.34,Sentinel-2,-0.098
-Tharthar,Iraq,2022-10-01,1589.32,Sentinel-2,-0.096
-Tharthar,Iraq,2022-11-01,1583.96,Sentinel-2,-0.088
-Tharthar,Iraq,2023-01-01,1579.81,Sentinel-2,
-Tharthar,Iraq,2023-02-01,1579.14,Sentinel-2,-0.086
-Tharthar,Iraq,2023-03-01,1573.82,Sentinel-2,-0.11
-Tharthar,Iraq,2023-04-01,1576.3,Sentinel-2,-0.132
-Tharthar,Iraq,2023-05-01,1584.54,Sentinel-2,-0.146
-Tharthar,Iraq,2023-06-01,1570.67,Sentinel-2,-0.151
-Tharthar,Iraq,2023-07-01,1560.67,Sentinel-2,-0.133
-Tharthar,Iraq,2023-08-01,1551.04,Sentinel-2,-0.134
-Tharthar,Iraq,2023-09-01,1542.03,Sentinel-2,-0.13
-Tharthar,Iraq,2023-10-01,1536.09,Sentinel-2,-0.127
-Tharthar,Iraq,2023-11-01,1528.04,Sentinel-2,-0.12
-Tharthar,Iraq,2023-12-01,1523.41,Sentinel-2,
-Tharthar,Iraq,2024-01-01,1519.01,Sentinel-2,
-Tharthar,Iraq,2024-02-01,1524.41,Sentinel-2,-0.117
-Tharthar,Iraq,2024-03-01,1518.8,Sentinel-2,-0.141
-Tharthar,Iraq,2024-04-01,1552.83,Sentinel-2,-0.145
-Tharthar,Iraq,2024-05-01,1595.4,Sentinel-2,-0.14
-Tharthar,Iraq,2024-06-01,1617.7,Sentinel-2,-0.126
-Tharthar,Iraq,2024-07-01,1611.03,Sentinel-2,-0.105
-Tharthar,Iraq,2024-08-01,1601.66,Sentinel-2,-0.106
-Tharthar,Iraq,2024-09-01,1593.88,Sentinel-2,-0.1
-Tharthar,Iraq,2024-10-01,1587.75,Sentinel-2,-0.097
-Tharthar,Iraq,2024-11-01,1583.95,Sentinel-2,-0.088
-Tharthar,Iraq,2024-12-01,1576.32,Sentinel-2,
-Tharthar,Iraq,2025-01-01,1565.56,Sentinel-2,
-Tharthar,Iraq,2025-02-01,1560.3,Sentinel-2,-0.097
-Tharthar,Iraq,2025-03-01,1550.34,Sentinel-2,-0.123
-Tharthar,Iraq,2025-04-01,1536.57,Sentinel-2,-0.154
-Tharthar,Iraq,2025-05-01,1523.73,Sentinel-2,-0.179
-Tharthar,Iraq,2025-06-01,1513.47,Sentinel-2,-0.182
-Tharthar,Iraq,2025-07-01,1498.53,Sentinel-2,-0.168
-Tharthar,Iraq,2025-08-01,1487.96,Sentinel-2,-0.169
-Tharthar,Iraq,2025-09-01,1476.52,Sentinel-2,-0.166
-Tharthar,Iraq,2025-10-01,1466.89,Sentinel-2,-0.166
-Tharthar,Iraq,2025-11-01,1458.72,Sentinel-2,-0.16
-Tharthar,Iraq,2025-12-01,1454.68,Sentinel-2,
-Tharthar,Iraq,2026-01-01,1453.38,Sentinel-2,
-Tharthar,Iraq,2026-02-01,1454.67,Sentinel-2,-0.158
-Tharthar,Iraq,2026-03-01,1461.65,Sentinel-2,-0.174
-Tharthar,Iraq,2026-04-01,1545.46,Sentinel-2,-0.149
-Tharthar,Iraq,2026-05-01,1680.38,Sentinel-2,-0.094
-Tharthar,Iraq,2026-06-01,1762.62,Sentinel-2,-0.047
-Tharthar,Iraq,2026-07-01,1766.68,Sentinel-2,-0.019
-Tharthar,Iraq,2026-08-01,1758.71,Sentinel-2,-0.018
-Tharthar,Iraq,2026-09-01,1759.47,Sentinel-2,-0.007
-Tharthar,Iraq,2026-10-01,1752.94,Sentinel-2,-0.003
-Tharthar,Iraq,2026-11-01,1759.74,Sentinel-2,0.013
+Tharthar,Iraq,2022-01-01,1687.95,Sentinel-2,
+Tharthar,Iraq,2022-02-01,1679.14,Sentinel-2,-0.028
+Tharthar,Iraq,2022-03-01,1652.16,Sentinel-2,-0.066
+Tharthar,Iraq,2022-04-01,1653.24,Sentinel-2,-0.09
+Tharthar,Iraq,2022-06-01,1624.93,Sentinel-2,-0.122
+Tharthar,Iraq,2022-07-01,1612.36,Sentinel-2,-0.105
+Tharthar,Iraq,2022-08-01,1605.75,Sentinel-2,-0.103
+Tharthar,Iraq,2022-09-01,1597.32,Sentinel-2,-0.098
+Tharthar,Iraq,2022-10-01,1589.34,Sentinel-2,-0.096
+Tharthar,Iraq,2022-11-01,1584.39,Sentinel-2,-0.088
+Tharthar,Iraq,2023-01-01,1583.75,Sentinel-2,
+Tharthar,Iraq,2023-02-01,1579.15,Sentinel-2,-0.086
+Tharthar,Iraq,2023-03-01,1575.7,Sentinel-2,-0.109
+Tharthar,Iraq,2023-04-01,1576.27,Sentinel-2,-0.132
+Tharthar,Iraq,2023-05-01,1584.6,Sentinel-2,-0.146
+Tharthar,Iraq,2023-06-01,1570.74,Sentinel-2,-0.151
+Tharthar,Iraq,2023-07-01,1560.86,Sentinel-2,-0.133
+Tharthar,Iraq,2023-08-01,1552.86,Sentinel-2,-0.133
+Tharthar,Iraq,2023-09-01,1543.45,Sentinel-2,-0.129
+Tharthar,Iraq,2023-10-01,1538.43,Sentinel-2,-0.125
+Tharthar,Iraq,2023-11-01,1530.63,Sentinel-2,-0.119
+Tharthar,Iraq,2023-12-01,1525.26,Sentinel-2,
+Tharthar,Iraq,2024-01-01,1520.15,Sentinel-2,
+Tharthar,Iraq,2024-02-01,1542.21,Sentinel-2,-0.107
+Tharthar,Iraq,2024-03-01,1518.91,Sentinel-2,-0.141
+Tharthar,Iraq,2024-04-01,1554.15,Sentinel-2,-0.144
+Tharthar,Iraq,2024-05-01,1595.73,Sentinel-2,-0.14
+Tharthar,Iraq,2024-06-01,1617.66,Sentinel-2,-0.126
+Tharthar,Iraq,2024-07-01,1610.96,Sentinel-2,-0.105
+Tharthar,Iraq,2024-08-01,1601.93,Sentinel-2,-0.105
+Tharthar,Iraq,2024-09-01,1594.21,Sentinel-2,-0.1
+Tharthar,Iraq,2024-10-01,1588.41,Sentinel-2,-0.097
+Tharthar,Iraq,2024-11-01,1585.99,Sentinel-2,-0.087
+Tharthar,Iraq,2024-12-01,1576.53,Sentinel-2,
+Tharthar,Iraq,2025-01-01,1565.53,Sentinel-2,
+Tharthar,Iraq,2025-02-01,1560.27,Sentinel-2,-0.097
+Tharthar,Iraq,2025-03-01,1550.33,Sentinel-2,-0.123
+Tharthar,Iraq,2025-04-01,1536.72,Sentinel-2,-0.154
+Tharthar,Iraq,2025-05-01,1524.13,Sentinel-2,-0.179
+Tharthar,Iraq,2025-06-01,1511.56,Sentinel-2,-0.183
+Tharthar,Iraq,2025-07-01,1499.76,Sentinel-2,-0.167
+Tharthar,Iraq,2025-08-01,1489.05,Sentinel-2,-0.168
+Tharthar,Iraq,2025-09-01,1477.13,Sentinel-2,-0.166
+Tharthar,Iraq,2025-10-01,1467.72,Sentinel-2,-0.165
+Tharthar,Iraq,2025-11-01,1459.27,Sentinel-2,-0.16
+Tharthar,Iraq,2025-12-01,1462.91,Sentinel-2,
+Tharthar,Iraq,2026-01-01,1453.41,Sentinel-2,
+Tharthar,Iraq,2026-02-01,1455.23,Sentinel-2,-0.157
+Tharthar,Iraq,2026-03-01,1461.66,Sentinel-2,-0.174
+Tharthar,Iraq,2026-04-01,1552.28,Sentinel-2,-0.145
+Tharthar,Iraq,2026-05-01,1680.87,Sentinel-2,-0.094
+Tharthar,Iraq,2026-06-01,1762.69,Sentinel-2,-0.047
+Tharthar,Iraq,2026-07-01,1766.57,Sentinel-2,-0.019
+Tharthar,Iraq,2026-08-01,1758.65,Sentinel-2,-0.018
+Tharthar,Iraq,2026-09-01,1759.43,Sentinel-2,-0.007
+Tharthar,Iraq,2026-10-01,1752.87,Sentinel-2,-0.003
+Tharthar,Iraq,2026-11-01,1759.71,Sentinel-2,0.013

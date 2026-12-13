@@ -9,13 +9,13 @@ Water-surface area of the region's major reservoirs in the latest month, against
 | Near normal | Merowe | Sudan | 770 | -2% | +4% |
 | Near normal | Al Massira | Morocco | 75 | 0% | -16% |
 | Near normal | Lake Assad (Tabqa) | Syria | 650 | 0% | -2% |
-| Near normal | Tharthar | Iraq | 1,760 | +1% | -9% |
+| Near normal | Tharthar | Iraq | 1,760 | +1% | -8% |
 | Near normal | Karkheh | Iran | 88 | +4% | -12% |
 | Above normal | Dez | Iran | 45 | +12% | +3% |
-| Above normal | Lake Nasser | Egypt | 6,568 | +17% | +23% |
+| Above normal | Lake Nasser | Egypt | 6,562 | +17% | +24% |
 | Above normal | Al Wahda | Morocco | 103 | +20% | +14% |
-| Above normal | Mosul | Iraq | 279 | +21% | -11% |
-| **Well above normal** | Haditha (Qadisiyah) | Iraq | 456 | +29% | -25% |
+| Above normal | Mosul | Iraq | 278 | +21% | -11% |
+| **Well above normal** | Haditha (Qadisiyah) | Iraq | 455 | +28% | -24% |
 | **Well above normal** | Bin El Ouidane | Morocco | 33 | +35% | +15% |
 | **Well above normal** | Dukan | Iraq | 214 | +45% | +19% |
 | **Well above normal** | Darbandikhan | Iraq | 60 | +48% | +48% |
@@ -39,13 +39,13 @@ Full record, methods and checks: [README](README.md). Tables: [area_series.csv](
 | قريب من المعتاد | سد مروي | السودان | 770 | -2% | +4% |
 | قريب من المعتاد | سد المسيرة | المغرب | 75 | 0% | -16% |
 | قريب من المعتاد | بحيرة الأسد (الطبقة) | سوريا | 650 | 0% | -2% |
-| قريب من المعتاد | بحيرة الثرثار | العراق | 1,760 | +1% | -9% |
+| قريب من المعتاد | بحيرة الثرثار | العراق | 1,760 | +1% | -8% |
 | قريب من المعتاد | سد الكرخة | إيران | 88 | +4% | -12% |
 | أعلى من المعتاد | سد دز | إيران | 45 | +12% | +3% |
-| أعلى من المعتاد | بحيرة ناصر | مصر | 6,568 | +17% | +23% |
+| أعلى من المعتاد | بحيرة ناصر | مصر | 6,562 | +17% | +24% |
 | أعلى من المعتاد | سد الوحدة | المغرب | 103 | +20% | +14% |
-| أعلى من المعتاد | سد الموصل | العراق | 279 | +21% | -11% |
-| **أعلى بكثير من المعتاد** | سد حديثة (بحيرة القادسية) | العراق | 456 | +29% | -25% |
+| أعلى من المعتاد | سد الموصل | العراق | 278 | +21% | -11% |
+| **أعلى بكثير من المعتاد** | سد حديثة (بحيرة القادسية) | العراق | 455 | +28% | -24% |
 | **أعلى بكثير من المعتاد** | سد بين الويدان | المغرب | 33 | +35% | +15% |
 | **أعلى بكثير من المعتاد** | سد دوكان | العراق | 214 | +45% | +19% |
 | **أعلى بكثير من المعتاد** | سد دربندخان | العراق | 60 | +48% | +48% |

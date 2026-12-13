@@ -1,16 +1,16 @@
 name,months_both,correlation,scale_factor,median_abs_difference_pct
 Al Massira,41,0.995,1.003,1.0
 Al Wahda,47,0.967,0.989,0.8
-Beni Haroun,44,0.521,0.961,1.1
+Beni Haroun,44,0.52,0.961,1.1
 Bin El Ouidane,48,0.968,1.009,2.3
-Darbandikhan,43,0.991,0.988,2.8
-Dez,47,0.968,0.996,5.7
-Dukan,45,0.987,1.008,1.3
-Haditha (Qadisiyah),44,0.993,1.012,2.1
-Karkheh,43,0.976,0.996,4.4
-Lake Assad (Tabqa),41,0.987,1.0,0.6
-Lake Nasser,57,0.98,1.013,1.2
+Darbandikhan,43,0.991,0.988,2.7
+Dez,47,0.973,0.998,5.5
+Dukan,45,0.994,1.008,1.3
+Haditha (Qadisiyah),44,0.995,1.011,2.1
+Karkheh,43,0.978,0.996,4.3
+Lake Assad (Tabqa),41,0.988,1.0,0.6
+Lake Nasser,57,0.986,1.012,1.1
 Merowe,57,0.912,1.058,5.8
-Mosul,43,0.939,1.011,2.1
-Sidi Salem,42,0.985,1.008,2.2
+Mosul,43,0.95,1.008,1.8
+Sidi Salem,42,0.985,1.007,2.2
 Tharthar,47,0.993,1.006,0.5
