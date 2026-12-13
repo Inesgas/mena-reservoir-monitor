@@ -71,7 +71,9 @@ def s2_months(geom, scale, start, end):
     feats = []
     for m in months:
         s, e = m.strftime("%Y-%m-%d"), (m + pd.offsets.MonthBegin(1)).strftime("%Y-%m-%d")
-        med = s2.filterDate(s, e).map(clean).median()
+        # a fully masked placeholder keeps a month with no scenes valid: it is counted as unseen
+        empty = ee.ImageCollection([ee.Image.constant(0).toFloat().rename("mndwi").updateMask(ee.Image(0))])
+        med = s2.filterDate(s, e).map(clean).merge(empty).median()
         water = med.gt(0)
         a = ee.Image.cat([water.rename("water"), water.mask().rename("seen"), ee.Image(1).rename("all")]).unmask(0).multiply(ee.Image.pixelArea())
         st = a.reduceRegion(ee.Reducer.sum(), geom, scale, maxPixels=1e11, tileScale=4)
@@ -84,25 +86,41 @@ def main():
     connect()
     res = pd.read_csv(ROOT / "data" / "reservoirs.csv")
     end = (pd.Timestamp.today().to_period("M") - 1).to_timestamp()
-    out, shapes = [], []
+    areas_f, shapes_f = ROOT / "data" / "areas_monthly.csv", ROOT / "data" / "outlines.csv"
+    cols = ["name", "source", "date", "water_km2", "seen_share"]
+    # earlier months are kept; the Landsat record is complete and Sentinel-2 is extended from the
+    # last month on file, with the two latest months taken again in case scenes arrived late
+    done = pd.read_csv(areas_f, parse_dates=["date"]) if areas_f.exists() else pd.DataFrame(columns=cols)
+    shapes = pd.read_csv(shapes_f) if shapes_f.exists() else pd.DataFrame(columns=["name", "outline_km2"])
     for r in res.itertuples():
+        mine = done[done.name == r.name]
+        jrc_done = (mine.source == "JRC").sum() >= 200
+        s2_last = mine[mine.source == "Sentinel-2"].date.max()
+        s2_from = pd.Timestamp("2017-04-01") if pd.isna(s2_last) else s2_last - pd.DateOffset(months=1)
+        if jrc_done and s2_from > end:
+            continue
         geom = outline(r)
         big = r.half_width_deg > 1
-        shapes.append({"name": r.name, "outline_km2": round(geom.area(100).divide(1e6).getInfo(), 1)})
+        if r.name not in set(shapes.name):
+            shapes.loc[len(shapes)] = [r.name, round(geom.area(100).divide(1e6).getInfo(), 1)]
+        new = []
         # one year per request keeps the number of parallel sums within Earth Engine's limit
-        for y in range(2002, 2022):
-            rows = fetch(jrc_months(geom, 60 if big else 30, f"{y}-01-01", f"{y + 1}-01-01"))
-            out.append(pd.DataFrame(rows).assign(name=r.name, source="JRC"))
-        for y in range(2017, end.year + 1):
-            a, b = max(pd.Timestamp(f"{y}-01-01"), pd.Timestamp("2017-04-01")), min(pd.Timestamp(f"{y}-12-01"), end)
+        if not jrc_done:
+            for y in range(2002, 2022):
+                rows = fetch(jrc_months(geom, 60 if big else 30, f"{y}-01-01", f"{y + 1}-01-01"))
+                new.append(pd.DataFrame(rows).assign(name=r.name, source="JRC"))
+        for y in range(s2_from.year, end.year + 1):
+            a, b = max(pd.Timestamp(f"{y}-01-01"), s2_from), min(pd.Timestamp(f"{y}-12-01"), end)
             if a > b:
                 continue
             rows = fetch(s2_months(geom, 60 if big else 20, a, b))
-            out.append(pd.DataFrame(rows).assign(name=r.name, source="Sentinel-2"))
-        print(r.name, shapes[-1]["outline_km2"], flush=True)
-    t = pd.concat(out, ignore_index=True)[["name", "source", "date", "water_km2", "seen_share"]]
-    t.round(3).to_csv(ROOT / "data" / "areas_monthly.csv", index=False)
-    pd.DataFrame(shapes).to_csv(ROOT / "data" / "outlines.csv", index=False)
+            new.append(pd.DataFrame(rows).assign(name=r.name, source="Sentinel-2"))
+        add = pd.concat(new, ignore_index=True)
+        add["date"] = pd.to_datetime(add.date)
+        done = pd.concat([done, add[cols]], ignore_index=True).drop_duplicates(["name", "source", "date"], keep="last")
+        done.sort_values(["name", "source", "date"]).round(3).to_csv(areas_f, index=False, date_format="%Y-%m-%d")
+        shapes.to_csv(shapes_f, index=False)
+        print(r.name, f"{len(add)} months", flush=True)
 
 
 if __name__ == "__main__":
