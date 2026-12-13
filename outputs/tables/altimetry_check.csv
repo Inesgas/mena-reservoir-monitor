@@ -1,8 +1,8 @@
 name,altimeter,area_source,months,spearman_r,spearman_r_before_gap_correction
-Beni Haroun,Sentinel-3B,all,69,0.713,
+Beni Haroun,Sentinel-3B,all,69,0.712,
 Beni Haroun,Sentinel-3B,Landsat (JRC),19,-0.061,-0.244
 Beni Haroun,Sentinel-3B,Sentinel-2,50,0.848,
-Darbandikhan,Sentinel-3B,all,66,0.963,
+Darbandikhan,Sentinel-3B,all,66,0.962,
 Darbandikhan,Sentinel-3B,Landsat (JRC),16,0.956,0.838
 Darbandikhan,Sentinel-3B,Sentinel-2,50,0.958,
 Dez,Envisat,all,47,0.919,
