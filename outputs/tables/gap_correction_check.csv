@@ -1,6 +1,7 @@
-method,months,median_error_pct,median_abs_error_pct,share_within_10pct,chosen
-uncorrected,34,-17.5,17.5,0.235,False
-"corrected, 5th percentile",34,-4.2,6.9,0.618,True
-"corrected, 10th percentile",34,-6.2,8.0,0.559,False
-"corrected, 20th percentile",34,-8.1,9.7,0.529,False
-"corrected, 30th percentile",34,-8.3,10.3,0.471,False
+method,months,reservoirs,median_error_pct,median_abs_error_pct,share_within_10pct,used
+uncorrected,34,13,-16.2,16.2,0.324,False
+"corrected, percentile 2",34,13,-0.6,4.9,0.618,True
+"corrected, percentile 5",34,13,-2.8,6.9,0.618,False
+"corrected, percentile 10",34,13,-4.5,7.5,0.618,False
+"corrected, percentile 20",34,13,-6.6,9.2,0.529,False
+chosen without the reservoir tested,34,13,-0.6,4.9,0.618,False

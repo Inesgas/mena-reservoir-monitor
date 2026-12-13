@@ -8,7 +8,8 @@ as water. Pixels never or rarely water (occurrence under 5%) are never filled.
 
 The percentile is chosen on the 2017-2021 overlap, where the same months were observed by Landsat
 (JRC) and Sentinel-2: for partly seen Landsat months, the corrected area is compared with the
-Sentinel-2 area of a well-observed month. The Landsat and Sentinel-2 records are then joined by a
+Sentinel-2 area of a well-observed month. Its out-of-sample error is measured by choosing the
+percentile without the reservoir being tested, one reservoir at a time. The Landsat and Sentinel-2 records are then joined by a
 single scale factor per reservoir, the median ratio of the two over months both observed well, so
 that 2022 onward continues the 2002-2021 record without a jump. A ratio keeps the size of the
 month-to-month changes; a fitted line would shrink them wherever the two records agree less closely.
@@ -37,7 +38,7 @@ TAB = ROOT / "outputs" / "tables"
 TAB.mkdir(parents=True, exist_ok=True)
 WELL_SEEN = 0.9      # a month counts as fully observed above this share
 MIN_SEEN = 0.5       # below this, too little is seen for the correction to be trusted
-PERCENTILES = [5, 10, 20, 30]
+PERCENTILES = [2, 5, 10, 20]
 
 a = pd.read_csv(ROOT / "data" / "areas_monthly.csv", parse_dates=["date"])
 res = pd.read_csv(ROOT / "data" / "reservoirs.csv").set_index("name")
@@ -47,24 +48,30 @@ for p in PERCENTILES:
     a[f"filled_{p}"] = [corrected_area(r.water_km2, r.hist_water, r.hist_unseen, p) for r in a.itertuples()]
 
 # --- choose the percentile on the 2017-2021 overlap --------------------------------------------
+# Reference: Sentinel-2 area of a month it saw almost entirely, on the Landsat scale (median ratio
+# over months both saw well, as used to join the records). Test: Landsat months seen only in part.
 both = a[a.source == "JRC"].merge(a[a.source == "Sentinel-2"], on=["name", "date"], suffixes=("_j", "_s"))
 fit_rows = both[(both.seen_share_j >= WELL_SEEN) & (both.seen_share_s >= WELL_SEEN)]
-lines = {}
-for name, g in fit_rows.groupby("name"):
-    if len(g) >= 12:
-        lines[name] = np.polyfit(g.water_km2_s, g.water_km2_j, 1)
+ratio = {n: float((g.water_km2_j / g.water_km2_s).median()) for n, g in fit_rows.groupby("name") if len(g) >= 12}
 test = both[(both.seen_share_s >= 0.95) & both.seen_share_j.between(MIN_SEEN, WELL_SEEN, inclusive="left")
-            & both.name.isin(lines)].copy()
-test["ref"] = [np.polyval(lines[n], s) for n, s in zip(test.name, test.water_km2_s)]
-check = []
-for label, col in [("uncorrected", "water_km2_j")] + [(f"corrected, {p}th percentile", f"filled_{p}_j") for p in PERCENTILES]:
-    err = (test[col] - test.ref) / test.ref
-    check.append({"method": label, "months": len(test), "median_error_pct": round(100 * err.median(), 1),
-                  "median_abs_error_pct": round(100 * err.abs().median(), 1),
-                  "share_within_10pct": round((err.abs() <= 0.10).mean(), 3)})
-check = pd.DataFrame(check)
-best = min(PERCENTILES, key=lambda p: check.set_index("method").loc[f"corrected, {p}th percentile", "median_abs_error_pct"])
-check["chosen"] = check.method == f"corrected, {best}th percentile"
+            & both.name.isin(ratio)].copy()
+test["ref"] = [ratio[n] * s for n, s in zip(test.name, test.water_km2_s)]
+err = {"uncorrected": (test.water_km2_j - test.ref) / test.ref}
+for p in PERCENTILES:
+    err[p] = (test[f"filled_{p}_j"] - test.ref) / test.ref
+# out of sample: for each reservoir, the percentile is chosen on the other reservoirs only
+loro = []
+for name in test.name.unique():
+    rest = test.name != name
+    pick = min(PERCENTILES, key=lambda p: err[p][rest].abs().median())
+    loro.append(err[pick][~rest])
+err["chosen without the reservoir tested"] = pd.concat(loro)
+check = pd.DataFrame([{"method": k if isinstance(k, str) else f"corrected, percentile {k}", "months": len(e),
+                       "reservoirs": test.name.nunique(), "median_error_pct": round(100 * e.median(), 1),
+                       "median_abs_error_pct": round(100 * e.abs().median(), 1),
+                       "share_within_10pct": round((e.abs() <= 0.10).mean(), 3)} for k, e in err.items()])
+best = min(PERCENTILES, key=lambda p: err[p].abs().median())
+check["used"] = check.method == f"corrected, percentile {best}"
 check.to_csv(TAB / "gap_correction_check.csv", index=False)
 a["area"] = a[f"filled_{best}"]
 a = a[a.seen_share >= MIN_SEEN]

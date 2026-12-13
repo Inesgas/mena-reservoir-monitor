@@ -28,12 +28,13 @@ jobs:
       - run: python scripts/build_series.py
       - run: python scripts/storage_check.py
       - run: python scripts/make_figures.py
+      - run: python scripts/status_page.py
       - name: Save
         if: always()
         run: |
           git config user.name "Inesgas"
           git config user.email "gasmi-ines@hotmail.fr"
-          for f in data/areas_monthly.csv data/outlines.csv outputs; do
+          for f in data/areas_monthly.csv data/outlines.csv outputs STATUS.md; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
           git diff --cached --quiet || git commit -m "Monthly update: reservoir areas"
