@@ -114,7 +114,9 @@ of the variance at Mosul and Tharthar). On twelve-month averages, from the high 
 to the low of 2023–24, Mosul and Tharthar alone lost 31 km³ (±0.1 km³ from refitting the area–level relation; offsets of a few centimetres
 between successive Jason altimeters add at most a few tenths) while Iraq's total storage fell by 46
 km³: the two reservoirs account for about two-thirds of the decline, and since GRACE can register a
-concentrated mass at up to twice its size, possibly for most of what it recorded. This is a longer
+concentrated mass at up to twice its size, possibly for most of what it recorded. Over the whole
+Tigris–Euphrates basin, reservoirs took about 40% of the water regained after the 2019 floods
+(Abdelmohsen et al., 2022), a share of the same order. This is a longer
 span, and a different measure, than the water bill's 15 km³ for the 2021–22 drought itself, which
 counts only the loss beyond the earlier trend. Year by year, over the years both reservoirs were
 measured (2002 and 2008–2024), their combined volume follows Iraq's GRACE storage with r = 0.85. The
@@ -139,7 +141,11 @@ agreement in 11 of the 13 Landsat comparisons (at Merowe by only 0.001), most at
 
 ## How this relates to existing records
 
-Reservoir area from satellites is an established field. The Global Reservoir Surface Area Dataset
+Reservoir area from satellites is an established field, including in this region. Landsat has
+followed Mosul and Haditha through war and drought since the 1980s (Hasan et al., 2019); imagery and
+altimetry together have tracked the Tigris–Euphrates reservoirs over 2018–2022 (Narin et al., 2025);
+and GRACE has shown how the basin's dams buffered the 2007–2018 drought and caught about 40% of the
+water it regained in 2019 (Abdelmohsen et al., 2022). The Global Reservoir Surface Area Dataset
 (Zhao and Gao, 2018) gives monthly area for more than 7,000 reservoirs from 1984 to 2020, from the
 same Landsat water maps and with the gap correction used here; storage has been derived from it with
 reservoir bathymetry (Li et al., 2023). Global Water Watch (Donchyts et al., 2022) publishes area and
@@ -158,6 +164,36 @@ each reservoir against satellite water levels and GRACE water storage, turns are
 a long altimetry record allows, tests the newer Dynamic World and Sentinel-1 water maps against the
 Landsat record for arid-zone reservoirs, and reads alongside the drought outlook and the water bill
 of the two companion studies.
+
+## For drought plans and shared rivers
+
+Reservoir storage is where a hydrological drought turns into decisions: irrigation allocations are
+cut, drinking water is rationed, releases downstream are renegotiated. In integrated drought
+management, which rests on monitoring and early warning, impact and risk assessment, and
+mitigation, preparedness and response (WMO and GWP, Integrated Drought Management Programme), this
+record belongs to the first pillar and is meant to serve the third.
+
+* **Drought stages.** Drought plans often declare their stages from reservoir levels. The monthly
+  status classes in `STATUS.md` rank each reservoir against the same month of 2002–2021, with a
+  guard against measurement noise, so they can act as an independent and comparable stage indicator
+  across countries whose official bulletins differ in method and timing, or are not published. Al
+  Massira shows what is at stake: irrigation from it had already been stopped in 2021, and by
+  October 2024 its surface was under 5% of its 2010–2015 average.
+* **Shared rivers.** Mosul, Haditha, Tharthar and Lake Assad lie on the Tigris and the Euphrates;
+  Merowe and Lake Nasser on the Nile. One method, open code and a monthly update give every riparian
+  state the same baseline for discussing releases and drought-sharing, one that does not depend on
+  any single country's data.
+* **Storage is not supply in a long drought.** Morocco's National Programme for Drinking Water Supply
+  and Irrigation 2020–2027, now budgeted at MAD 143 billion, combines new dams with desalination
+  (Morocco World News, 2023). The record shows the limit of storage alone: after six years of drought Al
+  Massira held almost no water, and it refilled in 2026 because the rain returned. Dams and
+  desalination answer different risks, and a drought plan needs to know which reservoirs fail first.
+* **Adaptation reporting.** Under the Paris Agreement, the UAE Framework for Global Climate Resilience
+  sets a target of significantly reducing climate-induced water scarcity (decision 2/CMA.5), and the
+  59 Belém Adaptation Indicators adopted in 2025 include the level of water stress accounting for
+  climate hazards (UNFCCC, 2025). Reservoir anomalies against a fixed baseline are a monthly,
+  comparable measure of how climate hazards reach water supply, which national adaptation plans can
+  use for their drought component.
 
 ## How the record is built
 
@@ -286,7 +322,19 @@ Merowe enters the record from 2009, once it was filled, and Beni Haroun from 201
 * `outputs/tables/storage_check.csv`: the comparison with GRACE storage.
 * `outputs/tables/trend_check.csv`: change over 2002–2025 by reservoir.
 
+Sources and credit. Landsat water maps: JRC Global Surface Water v1.4 (Pekel et al., 2016; EC
+JRC/Google). Sentinel-2 water: Dynamic World V1 (Brown et al., 2022; CC BY 4.0) with the Sentinel-2
+cloud-probability layer; contains modified Copernicus Sentinel data (2015–2026). The radar comparison
+uses Sentinel-1, also modified Copernicus Sentinel data. Water levels: G-REALM, USDA Foreign
+Agricultural Service and NASA (Birkett et al., 2011). GRACE: JPL mascons RL06.3Mv04 (Watkins et al.,
+2015; Wiese et al., 2023); GRACE land data are available at https://grace.jpl.nasa.gov, supported by
+the NASA MEaSUREs Program. Third-party data remain under their providers' terms.
+
 ## References
+
+Abdelmohsen, K., Sultan, M., Save, H., Abotalib, A. Z., Yan, E., & Zahran, K. H. (2022). Buffering the
+impacts of extreme climate variability in the highly engineered Tigris Euphrates river system.
+*Scientific Reports*, 12, 4178.
 
 Birkett, C. M., Reynolds, C., Beckley, B., & Doorn, B. (2011). From research to operations: the
 USDA global reservoir and lake monitor. In S. Vignudelli et al. (Eds.), *Coastal Altimetry*
@@ -302,6 +350,9 @@ Donchyts, G., Winsemius, H., Baart, F., Dahm, R., Schellekens, J., Gorelick, N.,
 Drusch, M., Del Bello, U., Carlier, S., et al. (2012). Sentinel-2: ESA's optical high-resolution
 mission for GMES operational services. *Remote Sensing of Environment*, 120, 25–36.
 
+Hasan, M., Moody, A., Benninger, L., & Hedlund, H. (2019). How war, drought, and dam management impact
+water supply in the Tigris and Euphrates Rivers. *Ambio*, 48, 264–279.
+
 Li, Y., Zhao, G., Allen, G. H., & Gao, H. (2023). Diminishing storage returns of reservoir
 construction. *Nature Communications*, 14, 3203.
 
@@ -312,6 +363,13 @@ estimates for the Middle East and other regions with significant reservoir and l
 Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for
 Sentinel-2. *Proceedings of SPIE*, 10427, 1042704.
 
+Morocco World News (2023, 9 May). King Mohammed VI instructs government to invest $14.3 billion
+additional budget to address water crisis.
+
+Narin, O. G., Lindenbergh, R., & Abdikan, S. (2025). Temporal analysis of reservoirs, lakes, and rivers
+in the Euphrates–Tigris basin from multi-sensor data between 2018 and 2022. *Remote Sensing*, 17,
+2913.
+
 Pekel, J.-F., Cottam, A., Gorelick, N., & Belward, A. S. (2016). High-resolution mapping of global
 surface water and its long-term changes. *Nature*, 540, 418–422.
 
@@ -321,9 +379,19 @@ water surfaces of lakes and reservoirs based on Landsat and Sentinel-2. *Remote 
 Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. *Journal of the
 American Statistical Association*, 63, 1379–1389.
 
+UNFCCC (2023). Decision 2/CMA.5, Global goal on adaptation (UAE Framework for Global Climate
+Resilience). UNFCCC (2025). Belém Adaptation Indicators, adopted at CMA 7.
+
 Watkins, M. M., Wiese, D. N., Yuan, D.-N., Boening, C., & Landerer, F. W. (2015). Improved methods for
 observing Earth's time variable mass distribution with GRACE using spherical cap mascons. *Journal
 of Geophysical Research: Solid Earth*, 120, 2648–2671.
+
+Wiese, D. N., Yuan, D.-N., Boening, C., Landerer, F. W., & Watkins, M. M. (2023). JPL GRACE and
+GRACE-FO Mascon Ocean, Ice, and Hydrology Equivalent Water Height CRI Filtered, RL06.3Mv04. PO.DAAC.
+https://doi.org/10.5067/TEMSC-3JC634
+
+WMO and GWP. Integrated Drought Management Programme.
+https://wmo.int/activities/integrated-drought-management-programme-idmp/integrated-drought-management-programme
 
 Xu, H. (2006). Modification of normalised difference water index (NDWI) to enhance open water
 features in remotely sensed imagery. *International Journal of Remote Sensing*, 27, 3025–3033.
@@ -358,5 +426,8 @@ The text, figures and derived results are licensed under
 [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) (see
 [LICENSE-CONTENT.md](LICENSE-CONTENT.md)); the code is under the [MIT licence](LICENSE). Both
 require the copyright notice to be kept. Citation metadata is in [CITATION.cff](CITATION.cff).
+
+Dr. Ines Gasmi works on climate adaptation and resilience, drought management and agricultural
+science, and on turning satellite and climate data into evidence for policy.
 
 Dr. Ines Gasmi · [ines-gasmi.netlify.app](https://ines-gasmi.netlify.app)
