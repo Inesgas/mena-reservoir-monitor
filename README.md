@@ -143,7 +143,9 @@ agreement in 11 of the 13 Landsat comparisons (at Merowe by only 0.001), most at
 
 Reservoir area from satellites is an established field, including in this region. Landsat has
 followed Mosul and Haditha through war and drought since the 1980s (Hasan et al., 2019); imagery and
-altimetry together have tracked the Tigris–Euphrates reservoirs over 2018–2022 (Narin et al., 2025);
+altimetry together have tracked the Tigris–Euphrates reservoirs over 2018–2022 (Narin et al., 2025),
+and Landsat, Sentinel-2 and Sentinel-1 the area, level and storage of Mosul, Dukan and Darbandikhan
+over 2000–2025 (Mohammed, 2026);
 and GRACE has shown how the basin's dams buffered the 2007–2018 drought and caught about 40% of the
 water it regained in 2019 (Abdelmohsen et al., 2022). The Global Reservoir Surface Area Dataset
 (Zhao and Gao, 2018) gives monthly area for more than 7,000 reservoirs from 1984 to 2020, from the
@@ -158,7 +160,7 @@ altimetry-based volumes of DAHITI and Hydroweb, are the better source.
 
 None of the methods used here is new. This record does something narrower. It follows the
 reservoirs that matter most for drought in the Middle East and North Africa, one method for all of them, and keeps them current to last month, so
-that it covers the 2022–2025 crisis and the 2026 recovery that the long research archives end
+that it covers the 2026 recovery as well as the 2022–2025 crisis, which most research archives end
 before. It joins Sentinel-2 to Landsat with a gap correction whose out-of-sample error is stated, sets
 each reservoir against satellite water levels and GRACE water storage, turns area into volume where
 a long altimetry record allows, tests the newer Dynamic World and Sentinel-1 water maps against the
@@ -362,6 +364,9 @@ estimates for the Middle East and other regions with significant reservoir and l
 
 Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for
 Sentinel-2. *Proceedings of SPIE*, 10427, 1042704.
+
+Mohammed, N. (2026). Satellite record of surface area, level and storage change for the Mosul, Dukan
+and Darbandikhan reservoirs, Iraq (2000–2025). Zenodo, doi:10.5281/zenodo.24378957.
 
 Morocco World News (2023, 9 May). King Mohammed VI instructs government to invest $14.3 billion
 additional budget to address water crisis.
